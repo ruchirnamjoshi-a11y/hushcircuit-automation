@@ -1,0 +1,65 @@
+{
+  "id": "the-high-cliff-hike",
+  "title": "The High Cliff Hike",
+  "description": "A woman tackles a challenging mountain trail alone, proving her own endurance to herself.",
+  "tags": [
+    "hiking",
+    "mountains",
+    "solitude",
+    "strength",
+    "nature"
+  ],
+  "character_reference": "a woman with braided blonde hair, wearing a sturdy green waterproof jacket and worn hiking boots",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Everyone told her the ridge trail was far too steep for a solo weekend trek.",
+      "on_screen_text": "THE DOUBTERS",
+      "duration_hint": 12.6,
+      "visual": "low angle shot of a steep rocky mountain trail disappearing into swirling morning mist under gray skies"
+    },
+    {
+      "narration": "She tightened her bootlaces, hoisted her pack, and took the first steady step upward.",
+      "on_screen_text": "FIRST STEP",
+      "duration_hint": 12.6,
+      "visual": "close up of hands pulling and knotting the durable yellow laces of a dusty hiking boot on a rock"
+    },
+    {
+      "narration": "The wind grew fierce as the tree line fell away, testing every muscle in her legs.",
+      "on_screen_text": "THE ASCENT",
+      "duration_hint": 13.0,
+      "visual": "medium shot of a hiker leaning into a strong mountain wind on an exposed alpine ridge with rocky terrain"
+    },
+    {
+      "narration": "When doubt whispered in her ear, she matched her breathing to the rhythm of her stride.",
+      "on_screen_text": "FINDING RHYTHM",
+      "duration_hint": 13.5,
+      "visual": "close up of trekking poles striking firmly against granite rocks with white lichen clinging to the stone"
+    },
+    {
+      "narration": "Reaching the summit cairn, the vast valley opened up below in breathtaking silence.",
+      "on_screen_text": "THE PEAK",
+      "duration_hint": 12.6,
+      "visual": "wide panoramic view from a mountain summit overlooking deep green valleys and distant cloud layers at noon"
+    },
+    {
+      "narration": "She didn't need a witness to validate the climb. The victory belonged entirely to her.",
+      "on_screen_text": "OWNING THE SUMMIT",
+      "duration_hint": 13.5,
+      "visual": "medium portrait of a hiker standing triumphantly on a peak with the wind catching her braided hair"
+    },
+    {
+      "narration": "True resilience is measured by the mountains you climb for your own peace of mind.",
+      "on_screen_text": "INNER STRENGTH",
+      "duration_hint": 13.0,
+      "visual": "close up of a canteen being unscrewed against a backdrop of sunlit mountain ranges and blue sky"
+    },
+    {
+      "narration": "For more inspiring journeys of personal triumph, hit subscribe and follow along.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 13.5,
+      "visual": "silhouette of a lone hiker looking out over a vast horizon during a vibrant golden hour sunset"
+    }
+  ]
+}

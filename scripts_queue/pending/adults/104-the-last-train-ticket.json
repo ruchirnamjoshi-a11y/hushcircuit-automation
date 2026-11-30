@@ -1,0 +1,65 @@
+{
+  "id": "the-last-train-ticket",
+  "title": "The Last Train Ticket",
+  "description": "A man who missed a crucial train twenty years ago finally boards the evening commuter line to visit an old friend.",
+  "tags": [
+    "travel",
+    "friendship",
+    "time",
+    "reconciliation",
+    "journey"
+  ],
+  "character_reference": "a tall man in his fifties with silver-rimmed glasses, a neatly packed canvas rucksack, and a wool overcoat",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The station platform smelled of creosote and diesel fuel, exactly as it did the rainy night I missed the 8:15 train.",
+      "on_screen_text": "THE PLATFORM",
+      "duration_hint": 13.0,
+      "visual": "wide shot of an old brick railway platform under vintage iron lamps during a light evening drizzle"
+    },
+    {
+      "narration": "That missed connection cost me a partnership, a relocation, and the only person who truly understood my ambitions.",
+      "on_screen_text": "THE MISSED CHANCE",
+      "duration_hint": 12.0,
+      "visual": "close-up of shiny railway tracks reflecting the red amber glow of distant station signals in the damp air"
+    },
+    {
+      "narration": "For two decades, I avoided this terminal, convincing myself that missed trains were warnings from a cautious fate.",
+      "on_screen_text": "THE AVOIDANCE",
+      "duration_hint": 12.0,
+      "visual": "medium shot looking down a long echoing concrete tunnel beneath the tracks with tiled walls and flickering fluorescent lights"
+    },
+    {
+      "narration": "Today, a postcard arrived in the mail with just four words: 'The kettle is still warm.'",
+      "on_screen_text": "THE POSTCARD",
+      "duration_hint": 11.0,
+      "visual": "extreme close-up of aged handwriting on the back of a vintage postcard resting on a dark wooden table"
+    },
+    {
+      "narration": "I didn't hesitate this time. I walked straight up to the ticket window and asked for a one-way trip north.",
+      "on_screen_text": "THE TICKET WINDOW",
+      "duration_hint": 12.0,
+      "visual": "shot through a brass ticket wicket of hands exchanging a crisp paper train ticket and silver coins"
+    },
+    {
+      "narration": "Stepping onto the silver carriage, the heavy iron doors slid shut behind me with a solid, reassuring thud.",
+      "on_screen_text": "BOARDING",
+      "duration_hint": 12.0,
+      "visual": "medium shot stepping through the sliding metal doors of a warm, softly lit passenger train interior"
+    },
+    {
+      "narration": "As the train jerked forward into the twilight, I watched the old station lights fade into the evening fog.",
+      "on_screen_text": "MOVING FORWARD",
+      "duration_hint": 12.0,
+      "visual": "shot looking through a rain-splattered train window at platform lights blurring into long streaks of golden light"
+    },
+    {
+      "narration": "If you love stories about mending old journeys, follow along for daily tales.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "warm portrait shot sitting comfortably by a train window with soft countryside passing in the blurred background"
+    }
+  ]
+}

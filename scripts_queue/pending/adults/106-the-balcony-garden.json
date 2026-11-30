@@ -1,0 +1,65 @@
+{
+  "id": "the-balcony-garden",
+  "title": "The Balcony Garden",
+  "description": "An urban architect replaces her concrete balcony with a lush vegetable patch to rediscover nature.",
+  "tags": [
+    "nature",
+    "city",
+    "burnout",
+    "plants",
+    "slow-living"
+  ],
+  "character_reference": "a woman in her late forties with dark curly hair tied in a clip, a mud-stained green utility jacket, and sturdy gardening gloves",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Twenty stories above the concrete grid of the city, my balcony was a graveyard of dead plastic flower pots.",
+      "on_screen_text": "THE CONCRETE BOX",
+      "duration_hint": 13.0,
+      "visual": "wide shot from inside a high-rise glass window looking out at a gray empty concrete apartment balcony against city skyscrapers"
+    },
+    {
+      "narration": "Skyscrapers and blue-light monitors had replaced green fields in my life for as long as I could remember.",
+      "on_screen_text": "THE SCREEN",
+      "duration_hint": 12.0,
+      "visual": "close-up of glowing architectural CAD drawings on a large desktop monitor reflecting in tired eyes"
+    },
+    {
+      "narration": "When the burnout finally arrived with chest tightness and sleepless nights, I knew the blueprints had to change.",
+      "on_screen_text": "THE BREAK",
+      "duration_hint": 12.0,
+      "visual": "medium shot sitting at a kitchen island holding a warm ceramic mug with both hands, staring out at the city skyline"
+    },
+    {
+      "narration": ": I hauled fifty bags of rich organic compost up the elevator, shocking my neighbors in their suits.",
+      "on_screen_text": "THE SOIL",
+      "duration_hint": 11.0,
+      "visual": "shot of heavy brown soil being poured from a burlap sack into a long wooden planter box on a sunny balcony"
+    },
+    {
+      "narration": "Tiny green tomato seedlings went into the earth alongside sweet basil and stubborn rosemary roots.",
+      "on_screen_text": "THE PLANTING",
+      "duration_hint": 12.0,
+      "visual": "close-up of gloved fingers gently pressing dark soil around the base of a small green plant stem"
+    },
+    {
+      "narration": "Every morning at dawn, I watered the soil before checking emails, letting mud get under my fingernails.",
+      "on_screen_text": "MORNING RITUAL",
+      "duration_hint": 12.0,
+      "visual": "shot of a brass watering can pouring a gentle stream of water over vibrant green leaves in the early morning sun"
+    },
+    {
+      "narration": "Watching the first tiny red tomato ripen against the backdrop of glass towers felt like winning a quiet war.",
+      "on_screen_text": "THE HARVEST",
+      "duration_hint": 13.0,
+      "visual": "extreme close-up of a vibrant red ripe tomato hanging from a green vine in the warm morning light"
+    },
+    {
+      "narration": "For more stories about finding green spaces in unexpected places, follow along.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "warm portrait shot on a sunlit balcony surrounded by lush green potted plants with a calm, happy expression"
+    }
+  ]
+}

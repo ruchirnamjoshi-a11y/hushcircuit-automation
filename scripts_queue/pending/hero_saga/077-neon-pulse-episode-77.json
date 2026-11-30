@@ -1,0 +1,65 @@
+{
+  "id": "neon-pulse-episode-77",
+  "title": "Neon Pulse — Episode 77: The Deep Descent",
+  "description": "Kael descends into the hidden subterranean facility, uncovering the true depths of the zenith network before a massive security lockdown traps him inside.",
+  "tags": [
+    "cyberpunk",
+    "action",
+    "sci-fi",
+    "thriller",
+    "superhero"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 77,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Stepping past the hidden threshold, the secret elevator shaft drops down into absolute darkness. The air grows cold and thick with the hum of unseen heavy machinery.",
+      "on_screen_text": "THE DESCENT",
+      "duration_hint": 10.4,
+      "visual": "Wide interior shot of a dark industrial elevator shaft descending rapidly, metal beams blurring past, moody blue ambient lighting from recessed floor grates, low angle looking up"
+    },
+    {
+      "narration": "At the bottom, a sprawling subterranean complex opens up before the glow of countless glowing monitors. Technicians scatter in panic as the security alarm begins to blare.",
+      "on_screen_text": "COMMAND CENTER",
+      "duration_hint": 11.3,
+      "visual": "Medium wide shot inside a vast high-tech control room with towering curved banks of glowing computer screens, shadowy figures scrambling in the background, harsh red emergency lights flashing"
+    },
+    {
+      "narration": "Kael surges forward, channeling the ambient energy into his hands. A sharp discharge of amber light shatters the primary reinforced glass partition.",
+      "on_screen_text": "BREACHING THE CORE",
+      "duration_hint": 10.0,
+      "visual": "Dynamic medium close-up of hands unleashing a crackling wave of bright amber energy against a thick glass wall, shattering impact frozen in mid-air, dramatic low angle perspective"
+    },
+    {
+      "narration": "The classified data drive connects effortlessly to the master terminal, flooding the local displays with restricted organizational architecture. The true scale of the zenith network is finally exposed.",
+      "on_screen_text": "ACCESS GRANTED",
+      "duration_hint": 11.7,
+      "visual": "Close-up shot of a glowing futuristic computer interface displaying complex architectural schematics and cascading data streams, amber illumination reflecting off dark metallic surfaces"
+    },
+    {
+      "narration": "A deep mechanical rumble shakes the foundations beneath the floorboards. Heavy blast doors begin sliding closed from every direction, sealing off all escape routes.",
+      "on_screen_text": "SYSTEM LOCKDOWN",
+      "duration_hint": 10.9,
+      "visual": "Wide angle interior shot of massive steel bulkhead doors slamming shut simultaneously along a long concrete corridor, dust and sparks flying from automated heavy hinges"
+    },
+    {
+      "narration": "Footsteps echo heavily from the upper catwalks as a heavily armed elite squad deploys tactical suppression gear. There is no way back the way he came.",
+      "on_screen_text": "CORNERED",
+      "duration_hint": 10.0,
+      "visual": "Low angle shot looking up at a metal overhead walkway where multiple armed figures in heavy black combat armor aim weapons downward, misty atmospheric haze catching searchlights"
+    },
+    {
+      "narration": "With the perimeter entirely compromised, Kael leaps over the central console toward a ventilation shaft shaft deep in the shadow. This is only the beginning of what lies beneath.",
+      "on_screen_text": "THE ONLY WAY",
+      "duration_hint": 11.3,
+      "visual": "Medium action shot of a running figure diving headfirst into a dark rectangular maintenance vent high on a concrete wall, motion blur, dramatic side lighting casting long shadows"
+    },
+    {
+      "narration": "Follow along for more of the Original Hero Saga every single week.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.2,
+      "visual": "Centered cinematic close-up of glowing amber circuitry pulsing rhythmically against dark fabric, soft atmospheric lens flare, clean minimalist background with no words or logos"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "the-ceramic-glaze",
+  "title": "The Ceramic Glaze",
+  "description": "A potter breaks away from conventional pastel styles to experiment with bold, raw earth tones.",
+  "tags": [
+    "pottery",
+    "ceramics",
+    "creativity",
+    "art",
+    "expression"
+  ],
+  "character_reference": "a woman in her late twenties with dark curly hair dusted with gray clay, wearing an oversized denim shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The market demanded delicate pinks and quiet whites, but her spirit craved raw volcanic black.",
+      "on_screen_text": "SAFE PALETTES",
+      "duration_hint": 13.5,
+      "visual": "close up of uniform pastel ceramic bowls lined up neatly on wooden drying shelves in a brightly lit studio"
+    },
+    {
+      "narration": "She cleared the shelves of commercial glazes and mixed her own iron-rich mineral washes.",
+      "on_screen_text": "THE NEW MIX",
+      "duration_hint": 13.0,
+      "visual": "hands using a wooden spoon to stir dark, gritty mineral powder inside a speckled ceramic bowl"
+    },
+    {
+      "narration": "Centering the heavy clay on the wheel, she let go of perfection and chased raw texture.",
+      "on_screen_text": "MUD AND INSTINCT",
+      "duration_hint": 13.5,
+      "visual": "close up of wet terracotta clay spinning rapidly on a potter's wheel while hands shape a jagged vessel"
+    },
+    {
+      "narration": "The kiln roared to life, reaching temperatures that would test every piece she created.",
+      "on_screen_text": "THE FIRE",
+      "duration_hint": 12.2,
+      "visual": "orange glow reflecting through the small peephole of a heavy industrial ceramic kiln in a dim room"
+    },
+    {
+      "narration": "Unloading the cooling chamber, she uncovered surfaces scarred with unpredictable fiery beauty.",
+      "on_screen_text": "UNPREDICTABLE BEAUTY",
+      "duration_hint": 13.5,
+      "visual": "medium shot of potter carefully lifting a dark, textured vase out from a brick kiln shelf"
+    },
+    {
+      "narration": "Imperfection isn't a flaw. It is the signature of authenticity and real courage.",
+      "on_screen_text": "TRUE TEXTURE",
+      "duration_hint": 12.6,
+      "visual": "close up of fingers tracing rough, crystalline patches across the surface of a dark handmade ceramic pot"
+    },
+    {
+      "narration": "Create from the depth of who you are, not the surface of what is popular.",
+      "on_screen_text": "CREATE BOLDLY",
+      "duration_hint": 12.6,
+      "visual": "wide shot of various dark, earthy ceramic vessels arranged artfully on a rustic wooden table"
+    },
+    {
+      "narration": "Follow along for daily reminders to embrace your unfiltered creative voice. Subscribe now.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 14.3,
+      "visual": "soft focus portrait of the potter smiling warmly in her sunlit studio surrounded by drying clay pieces"
+    }
+  ]
+}

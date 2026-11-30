@@ -1,0 +1,59 @@
+{
+  "id": "the-bouldering-beta",
+  "title": "The Bouldering Beta",
+  "description": "A climber overcomes a difficult overhang route by changing their foot placement instead of relying on brute arm strength.",
+  "tags": [
+    "climbing",
+    "bouldering",
+    "sports",
+    "focus",
+    "comeback"
+  ],
+  "character_reference": "an athletic young adult with short braided auburn hair, chalk dust on forearms, and a colorful patterned climbing harness",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "I had fallen off the same overhang move five times in a row, my forearms completely pumped out.",
+      "on_screen_text": "THE CRUX",
+      "duration_hint": 11.0,
+      "visual": "medium shot of a climber dangling by chalk-covered fingers from an indoor artificial rock wall with orange holds"
+    },
+    {
+      "narration": "My instinct was to pull harder with my arms, but that only burned out my energy faster.",
+      "on_screen_text": "PULLING HARDER",
+      "duration_hint": 10.0,
+      "visual": "close-up of strained muscles and white chalk puffing off gripping fingers slipping off a smooth resin hold"
+    },
+    {
+      "narration": "An experienced climber on the mats suggested dropping my heel and using my hips closer to the wall.",
+      "on_screen_text": "THE NEW BETA",
+      "duration_hint": 11.0,
+      "visual": "over-the-shoulder shot pointing down at rubber climbing shoes stepping precisely onto tiny angled plastic footholds"
+    },
+    {
+      "narration": "I sat on the padded floor for ten minutes, visualizing the sequence until it felt automatic.",
+      "on_screen_text": "VISUALIZING THE MOVE",
+      "duration_hint": 11.0,
+      "visual": "profile shot of the climber resting on colorful gym mats with eyes closed and hands chalking up"
+    },
+    {
+      "narration": "When I pulled back on the wall, the new foot hook made the entire sequence feel weightless.",
+      "on_screen_text": "THE SEND",
+      "duration_hint": 11.0,
+      "visual": "action shot of a climber dynamically reaching upward toward a large top finishing hold on a steep wooden wall"
+    },
+    {
+      "narration": "Clipping the top chain, I realized strength wasn't about raw power—it was about leverage and balance.",
+      "on_screen_text": "THE TOP OUT",
+      "duration_hint": 11.0,
+      "visual": "close-up of chalky hands slapping the final top ledge of a bouldering wall in celebration"
+    },
+    {
+      "narration": "Follow along for more stories about solving tough problems by trying a different angle.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 10.0,
+      "visual": "portrait of the smiling climber standing in front of a climbing gym with colorful holds in the background"
+    }
+  ]
+}

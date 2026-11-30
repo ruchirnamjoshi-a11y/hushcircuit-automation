@@ -1,0 +1,59 @@
+{
+  "id": "the-ceramic-glaze",
+  "title": "The Ceramic Glaze",
+  "description": "An aspiring ceramicist ruins their favorite vase, only to discover a stunning accidental finish in the second kiln firing.",
+  "tags": [
+    "ceramics",
+    "art",
+    "mistake",
+    "glaze",
+    "pottery"
+  ],
+  "character_reference": "a young artist with smudges of dry white clay across both cheeks, short bleached blonde hair, and a utility apron over a faded t-shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "I spent three weeks shaping that porcelain bowl, only to watch it crack right down the middle during the bisque firing.",
+      "on_screen_text": "THE BROKEN PIECE",
+      "duration_hint": 12.0,
+      "visual": "close-up of hands holding two halves of a fractured white ceramic bowl with a jagged fissure running across the surface"
+    },
+    {
+      "narration": "Instead of throwing the shards away, I gathered the pieces and decided to experiment with a high-iron experimental glaze.",
+      "on_screen_text": "A NEW APPROACH",
+      "duration_hint": 11.0,
+      "visual": "overhead shot of mixing dark liquid minerals in a small ceramic bowl using a wooden spatula on a stained workbench"
+    },
+    {
+      "narration": "My mentor warned me the combination would bubble and run, ruining the kiln shelves completely.",
+      "on_screen_text": "THE WARNING",
+      "duration_hint": 10.0,
+      "visual": "side profile of the potter listening intently with a thoughtful expression while holding a damp sponge"
+    },
+    {
+      "narration": "I loaded it into the bottom tier anyway, holding my breath as the heavy iron door slammed shut.",
+      "on_screen_text": "INTO THE KILN",
+      "duration_hint": 10.0,
+      "visual": "medium shot pushing heavy refractory bricks and metal kiln doors closed in a sunlit art studio workshop"
+    },
+    {
+      "narration": "When the kiln cooled twenty-four hours later, the surface had melted into a deep, crystalline midnight blue.",
+      "on_screen_text": "THE UNLOADING",
+      "duration_hint": 11.0,
+      "visual": "close-up of gloved hands lifting a glossy, sparkling dark blue ceramic vessel out from a dark kiln interior"
+    },
+    {
+      "narration": "The flaw didn't ruin the piece; it gave it a texture I never could have planned on purpose.",
+      "on_screen_text": "THE SURPRISE FINISH",
+      "duration_hint": 11.0,
+      "visual": "macro shot of light catching glossy iridescent metallic patterns swirl across curved pottery under bright studio lamps"
+    },
+    {
+      "narration": "Follow along for more stories about turning unexpected mistakes into creative breakthroughs.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 10.0,
+      "visual": "portrait of the smiling ceramicist holding a finished shiny bowl proudly in a sunlit art room"
+    }
+  ]
+}

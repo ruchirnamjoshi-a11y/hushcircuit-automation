@@ -1,0 +1,65 @@
+{
+  "id": "the-overgrown-greenhouse",
+  "title": "The Overgrown Greenhouse",
+  "description": "A retired carpenter inherits his mother's overgrown greenhouse and discovers a lost project inside.",
+  "tags": [
+    "gardening",
+    "inheritance",
+    "family",
+    "memory",
+    "patience"
+  ],
+  "character_reference": "a stocky older man with thick calloused hands, deep laugh lines, and a coarse wool work jacket",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The glass panes of my mother’s greenhouse had turned green with moss and decades of unheeded rain.",
+      "on_screen_text": "THE OVERGROWN GLASS",
+      "duration_hint": 12.0,
+      "visual": "exterior close-up of ivy crawling up the rusted iron framework of a weathered glass garden structure under overcast skies"
+    },
+    {
+      "narration": "She spent her entire retirement coaxing orchids from stubborn bulbs while I spent mine building houses for other people.",
+      "on_screen_text": "TWO PATHS",
+      "duration_hint": 13.0,
+      "visual": "medium shot pushing open a squeaking wooden door choked by wild blackberry vines and tall overgrown weeds"
+    },
+    {
+      "narration": "Inside, the air smelled of damp cedar, wet soil, and the sweet decay of plants that grew beyond their boundaries.",
+      "on_screen_text": "THE DAMP AIR",
+      "duration_hint": 12.0,
+      "visual": "shot looking down a narrow aisle between wooden benches crowded with wild ferns and twisting ivy tendrils"
+    },
+    {
+      "narration": "Beneath a massive tangle of jasmine vines at the back bench, I found a half-built wooden cold frame.",
+      "on_screen_text": "THE HIDDEN PROJECT",
+      "duration_hint": 12.0,
+      "visual": "close-up of calloused fingers brushing away dry leaves and dirt from an unfinished pine wood frame resting on a bench"
+    },
+    {
+      "narration": "It was pegged together with the exact joinery my grandfather taught me when I was just a boy with oversized tools.",
+      "on_screen_text": "THE JOINERY",
+      "duration_hint": 12.0,
+      "visual": "extreme close-up of dovetail wooden joints cut with meticulous care, catching a shaft of dusty sunlight through the glass"
+    },
+    {
+      "narration": "She had left it unfinished, waiting for the day I might finally put down my contractor's blueprints and pick up a hobby.",
+      "on_screen_text": "HER INVITATION",
+      "duration_hint": 13.0,
+      "visual": "shot of weathered hands tracing the unfinished edge of the wood with a tender, melancholic expression"
+    },
+    {
+      "narration": "I pulled a chisel from my pocket, cleared away the vines, and went to work on completing her final design.",
+      "on_screen_text": "THE REPAIR",
+      "duration_hint": 12.0,
+      "visual": "action shot of a steel wood chisel tapping gently into a pine joint with small wood shavings curling away"
+    },
+    {
+      "narration": "For more heartfelt stories about reconnecting with what matters, follow along.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "warm portrait shot standing inside the sunlit greenhouse with green leaves framing the shot and a gentle smile"
+    }
+  ]
+}

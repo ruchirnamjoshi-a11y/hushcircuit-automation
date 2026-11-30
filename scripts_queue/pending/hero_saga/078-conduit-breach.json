@@ -1,0 +1,65 @@
+{
+  "id": "conduit-breach",
+  "title": "Neon Pulse — Episode 78: Conduit Breach",
+  "description": "Kael navigates the deep ventilation network of the subterranean facility while dodging elite strike teams, leading to a shocking confrontation.",
+  "tags": [
+    "action",
+    "scifi",
+    "superhero",
+    "thriller",
+    "original"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 78,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Hot air hissed from the rusted vent grates as Kael crawled deeper into the dark machinery of the underground complex. Every movement risked exposing his position to the hunters closing in below.",
+      "on_screen_text": "THE VENTILATION MAZE",
+      "duration_hint": 14.0,
+      "visual": "Low angle tracking shot inside a cramped metal air duct, grimy panels and pulsing emergency red lights reflecting off wet metallic surfaces, claustrophobic atmosphere"
+    },
+    {
+      "narration": "Below him, boots slammed against the grated metal walkway. The strike team was systematically sweeping every junction, cutting off his escape routes one by one.",
+      "on_screen_text": "ELITE SWEEP",
+      "duration_hint": 12.0,
+      "visual": "Overhead looking down through floor grates, heavy combat boots stomping past in tactical formation, blue beam flashlights cutting through swirling dust motes in darkness"
+    },
+    {
+      "narration": "He pressed his palm against a sealed service hatch, channeling the surging energy from the data drive directly into the locking mechanism.",
+      "on_screen_text": "FORCED OVERRIDE",
+      "duration_hint": 11.0,
+      "visual": "Close up on a hand touching a blast door panel, bright golden sparks flying outward in a sharp arc, metallic scorch marks forming around glowing mechanical levers"
+    },
+    {
+      "narration": "The heavy steel door slammed open, revealing a vast subterranean reactor chamber glowing with an unnatural, pulsating violet illumination.",
+      "on_screen_text": "THE REACTOR CORE",
+      "duration_hint": 12.0,
+      "visual": "Wide interior shot of a massive circular industrial chamber, towering vertical energy cylinders humming with violet plasma light, catwalks spanning a dizzying drop"
+    },
+    {
+      "narration": "A heavy footstep echoed from the gantry behind him. Kael spun around, raising his hands as the ambient light caught the silhouette of an unexpected commander.",
+      "on_screen_text": "UNEXPECTED FOE",
+      "duration_hint": 13.0,
+      "visual": "Medium shot turning sharply around on a metal walkway, defensive stance with glowing amber sleeves catching lens flare, tense silhouette against bright background"
+    },
+    {
+      "narration": "The figure stepped out of the shadows, revealing a face Kael thought he would never see again. The betrayal cut deeper than any blade could.",
+      "on_screen_text": "THE BETRAYAL",
+      "duration_hint": 12.0,
+      "visual": "Dramatic close up on shocked facial expression, amber illumination reflecting in wide eyes, deep shadows casting high contrast across the rugged jawline"
+    },
+    {
+      "narration": "Before he could demand answers, the entire chamber shook violently. Emergency klaxons wailed as the core began destabilizing into a catastrophic meltdown.",
+      "on_screen_text": "CORE MELTDOWN",
+      "duration_hint": 13.0,
+      "visual": "Shaking handheld camera angle, metallic debris raining down from overhead girders, blinding strobe alarms flashing brilliant crimson across industrial machinery"
+    },
+    {
+      "narration": "With the floor collapsing beneath them, the truth slipped away into the abyss. Follow along for more chapters in the ongoing saga.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "Dynamic action shot of a leap across a fracturing platform, glowing energy trails stretching through midair, smoke billowing from a massive structural collapse"
+    }
+  ]
+}

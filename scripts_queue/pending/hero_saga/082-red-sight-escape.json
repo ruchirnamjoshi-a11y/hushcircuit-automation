@@ -1,0 +1,71 @@
+{
+  "id": "red-sight-escape",
+  "title": "Neon Pulse — Episode 82: Red Sight Escape",
+  "description": "Kael faces a lethal ambush in the subterranean ruins as the automated defense forces close in.",
+  "tags": [
+    "action",
+    "sci-fi",
+    "hero",
+    "chase",
+    "suspense"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 82,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Red laser dots paint the damp concrete walls as heavy boots echo down the narrow corridor. There is nowhere left to run.",
+      "on_screen_text": "CORNERED IN THE DARK",
+      "duration_hint": 6.5,
+      "visual": "close-up of multiple red laser dots dancing across a dark concrete wall with rising dust illuminated by a harsh amber emergency strobe light"
+    },
+    {
+      "narration": "A barrage of plasma fire shatters the stone pillar beside my head, sending stinging debris flying through the smoky air.",
+      "on_screen_text": "HEAVY FIRE",
+      "duration_hint": 7.0,
+      "visual": "low angle shot of heavy plasma fire exploding against a crumbling stone pillar in a subterranean corridor with intense sparks flying"
+    },
+    {
+      "narration": "I tap the glowing amber interface on my sleeve, routing emergency power straight into the neural link of the stolen star map.",
+      "on_screen_text": "OVERCHARGING THE LINK",
+      "duration_hint": 6.8,
+      "visual": "extreme close-up on glowing amber circuitry flaring with bright energy as a hand interacts with a sleek digital data drive"
+    },
+    {
+      "narration": "A blinding shockwave pulses from my hands, overloading the approaching security drones and plunging the entire sector into darkness.",
+      "on_screen_text": "EMERGENCY PULSE",
+      "duration_hint": 7.2,
+      "visual": "wide action shot of a powerful shockwave of bright amber light blasting outward through a dark industrial corridor disabling hovering mechanical drones"
+    },
+    {
+      "narration": "I leap through the shattered observation window, tumbling into a deep ventilation shaft just as the secondary blast doors slam shut.",
+      "on_screen_text": "NARROW ESCAPE",
+      "duration_hint": 7.0,
+      "visual": "dynamic mid-shot of a person diving headfirst through a broken glass window into a dark metal ventilation shaft while heavy steel doors seal behind them"
+    },
+    {
+      "narration": "Crawling through the ventilation labyrinth, the stolen star map begins projecting a holographic warning that points to a much bigger threat.",
+      "on_screen_text": "HIDDEN WARNING",
+      "duration_hint": 7.5,
+      "visual": "medium close-up inside a cramped metal vent with soft blue and amber holographic light illuminating a worried face staring at floating data projections"
+    },
+    {
+      "narration": "The map reveals that this facility was only a decoy, and the primary activation beacon is already broadcasting from deep inside the orbital station.",
+      "on_screen_text": "THE REAL TARGET",
+      "duration_hint": 7.8,
+      "visual": "macro shot of floating holographic star maps displaying complex orbital schematics and glowing coordinate points inside a narrow metallic tunnel"
+    },
+    {
+      "narration": "To stop whatever is coming next, I have to hijack an ascending supply shuttle before the entire complex self-destructs.",
+      "on_screen_text": "TIME IS RUNNING OUT",
+      "duration_hint": 6.9,
+      "visual": "wide shot looking up a massive vertical cargo shaft with a glowing lift platform rising toward distant light against absolute darkness"
+    },
+    {
+      "narration": "Follow along for more of the Neon Pulse saga as the battle for the stars continues.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "cinematic hero portrait looking upward with intense determination while amber energy pulses softly along the sleeves of a tactical jacket"
+    }
+  ]
+}

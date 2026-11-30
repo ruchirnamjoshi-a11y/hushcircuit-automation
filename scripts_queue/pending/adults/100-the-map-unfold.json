@@ -1,0 +1,65 @@
+{
+  "id": "the-map-unfold",
+  "title": "The Map Unfold",
+  "description": "A middle-aged accountant realizes he has spent thirty years balancing books for dreams he never lived.",
+  "tags": [
+    "career",
+    "regret",
+    "middle-age",
+    "decision",
+    "hope"
+  ],
+  "character_reference": "a middle-aged man with thinning gray-streaked hair, wire-rimmed glasses, and a worn tweed vest over a crisp white shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Thirty years of balancing columns taught me that every number eventually finds its zero. Yet my own ledger remained terribly out of balance.",
+      "on_screen_text": "THE FINAL COLUMN",
+      "duration_hint": 14.0,
+      "visual": "close-up shot of hands holding a fountain pen over a yellowed ledger filled with dense rows of ink numbers, soft moody office lighting"
+    },
+    {
+      "narration": "The drawer at the back of the mahogany desk held an old travel brochure I tucked away when Ronald Reagan was still in office.",
+      "on_screen_text": "THE FORGOTTEN DRAWER",
+      "duration_hint": 13.0,
+      "visual": "low angle shot pulling open a heavy wooden drawer revealing a faded folded pamphlet beneath a stack of paperclips"
+    },
+    {
+      "narration": "I never bought the plane ticket. Instead, I bought a suburban mortgage, a reliable sedan, and the quiet comfort of routine.",
+      "on_screen_text": "THE SAFE PATH",
+      "duration_hint": 12.0,
+      "visual": "side profile shot looking out a rain-streaked window at a quiet suburban driveway under heavy gray afternoon skies"
+    },
+    {
+      "narration": "My colleagues toasted my retirement with cheap champagne and cake, speaking kindly of decades of loyal, invisible service.",
+      "on_screen_text": "THE FAREWELL CAKE",
+      "duration_hint": 12.0,
+      "visual": "over-the-shoulder view of a dimly lit breakroom table with a half-eaten sheet cake on a paper plate and plastic cups"
+    },
+    {
+      "narration": "Driving home for the last time, the silence in the car felt less like an ending and more like an open runway.",
+      "on_screen_text": "THE EMPTY ROAD",
+      "duration_hint": 11.0,
+      "visual": "dashboard camera view looking through the windshield at a long winding asphalt road stretching toward distant rolling hills"
+    },
+    {
+      "narration": "I finally unfolded that faded map on the kitchen table, tracing the winding roads to a coastline I swore I would visit.",
+      "on_screen_text": "THE OLD MAP",
+      "duration_hint": 12.0,
+      "visual": "top-down shot of weathered hands smoothing out a large colorful topographical road map on a warm wooden dining table"
+    },
+    {
+      "narration": "It is terrifying to realize that the only person keeping you inside the cage was the one holding the keys.",
+      "on_screen_text": "THE AWAKENING",
+      "duration_hint": 12.0,
+      "visual": "medium shot looking down at a heavy brass key resting on top of a packed leather suitcase beside the front doorway"
+    },
+    {
+      "narration": "If you are standing at your own crossroads, follow along for more stories of quiet second chances.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "warm cinematic portrait shot looking directly toward the camera with a gentle hopeful smile in the golden light of dusk"
+    }
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "id": "reactor-betrayal",
+  "title": "Neon Pulse — Episode 79: Reactor Betrayal",
+  "description": "Kael faces a shocking betrayal inside the collapsing zenith facility reactor core.",
+  "tags": [
+    "action",
+    "sci-fi",
+    "superhero",
+    "animation",
+    "thriller"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 79,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The blade hovered inches from my chest, held by the one person I trusted most in this facility.",
+      "on_screen_text": "THE BLADE",
+      "duration_hint": 9.1,
+      "visual": "Low angle close up of a glowing energy blade pointed directly at the camera inside a crumbling industrial reactor chamber with sparks flying everywhere"
+    },
+    {
+      "narration": "Alarms screamed overhead as the reactor casing began to fracture and spew blinding blue radiation.",
+      "on_screen_text": "CORE BREACH",
+      "duration_hint": 8.7,
+      "visual": "Wide panoramic shot of massive steel pillars buckling inward while emerald green plasma leaks from cracked coolant pipes in a subterranean control room"
+    },
+    {
+      "narration": "I dodged left as a searing blast of energy melted the metal grating right beneath my boots.",
+      "on_screen_text": "NARROW DODGE",
+      "duration_hint": 8.3,
+      "visual": "Dynamic side tracking shot showing the protagonist diving sideways through the air as a scorching beam of light explodes against the metal floor"
+    },
+    {
+      "narration": "We traded blows amidst the falling debris, every strike sending shockwaves through the failing structural supports.",
+      "on_screen_text": "FIERCE CLASH",
+      "duration_hint": 8.7,
+      "visual": "Medium action shot of two combatants grappling fiercely amidst a cascade of falling concrete chunks and chaotic smoke plumes"
+    },
+    {
+      "narration": "A massive concrete slab sheared loose from the ceiling, plunging directly down between us like a falling guillotine.",
+      "on_screen_text": "FALLING SLAB",
+      "duration_hint": 9.6,
+      "visual": "Dramatic upward perspective of a giant monolithic block of concrete crashing down hard into the center of the walkway, splitting the room in two"
+    },
+    {
+      "narration": "Through the thick dust and smoke, my former ally vanished into the emergency evacuation shaft.",
+      "on_screen_text": "THE ESCAPE",
+      "duration_hint": 8.3,
+      "visual": "Silhouette of a figure disappearing into a brightly lit vertical escape hatch while heavy industrial smoke billows across the foreground"
+    },
+    {
+      "narration": "The entire lower tier groaned under immense pressure, forcing me to make a split second leap across the abyss.",
+      "on_screen_text": "DESPERATE LEAP",
+      "duration_hint": 9.6,
+      "visual": "Wide action shot of a lone figure launching themselves across a massive fiery chasm toward a crumbling exit platform"
+    },
+    {
+      "narration": "As the facility finally went dark, a new distress signal blinked to life on my encrypted wrist terminal.",
+      "on_screen_text": "NEW SIGNAL",
+      "duration_hint": 9.1,
+      "visual": "Extreme close up of a glowing amber wrist display flashing a mysterious incoming coordinate map inside total darkness"
+    },
+    {
+      "narration": "Follow along for more of the Original Hero Saga.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 7.8,
+      "visual": "Cinematic wide shot of a lone hero standing at the edge of a mountain cliff looking out toward a distant futuristic skyline under a stormy night sky"
+    }
+  ]
+}

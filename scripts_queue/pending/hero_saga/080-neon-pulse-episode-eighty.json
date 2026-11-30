@@ -1,0 +1,71 @@
+{
+  "id": "neon-pulse-episode-eighty",
+  "title": "Neon Pulse — Episode 80: Signals in the Dark",
+  "description": "Kael tracks a mysterious distress signal following a devastating betrayal, leading him into the heart of an uncharted sector.",
+  "tags": [
+    "action",
+    "scifi",
+    "superhero",
+    "original",
+    "adventure"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 80,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The flashing amber light on my wrist terminal demands immediate attention. I ignore the pain in my ribs and tap the holographic interface, watching the coordinates resolve into a mapping of the lower subterranean sectors.",
+      "on_screen_text": "THE DISTRESS SIGNAL",
+      "duration_hint": 14.0,
+      "visual": "close-up of glowing amber holographic map projected from a wrist terminal in a dark underground corridor, dramatic blue rim lighting, low angle shot"
+    },
+    {
+      "narration": "Whoever sent this signal is broadcasting from deep beneath the ruined facility. It could be a trap left behind by my former ally, but I have no other leads to follow.",
+      "on_screen_text": "A DANGEROUS PATH",
+      "duration_hint": 13.5,
+      "visual": "man staring intently down a steep, rusted industrial staircase plunging into absolute darkness, flickering emergency lights casting long shadows, atmospheric fog"
+    },
+    {
+      "narration": "Descending into the lower levels, the ambient hum of technology fades into an eerie silence. The circuitry on my jacket flares brighter in response to some unknown energy field pulsing through the walls.",
+      "on_screen_text": "SUBTERRANEAN DEPTHS",
+      "duration_hint": 15.0,
+      "visual": "man walking cautiously through a massive abandoned industrial cavern filled with tangled cables and massive steel pillars, dramatic backlighting from hidden energy sources"
+    },
+    {
+      "narration": "Footsteps echo ahead of me in the damp corridor. I pull my hand back as jagged arcs of electrical energy snap across the floor, cutting off the path forward.",
+      "on_screen_text": "UNEXPECTED OBSTACLE",
+      "duration_hint": 13.0,
+      "visual": "man dodging violently to the side as bright blue electrical arcs strike the concrete floor, sending sparks flying in all directions, dynamic action pose"
+    },
+    {
+      "narration": "Through the smoke and crackling energy, a heavily armored drone emerges from the shadows. Its central optical sensor locks onto my position with a piercing crimson gaze.",
+      "on_screen_text": "AUTOMATED DEFENSE",
+      "duration_hint": 14.0,
+      "visual": "suspicious mechanical combat drone with a glowing red central lens hovering aggressively in a narrow concrete corridor, smoky atmosphere"
+    },
+    {
+      "narration": "I channel the energy from my jacket into my palms, letting the amber circuits blaze with intense power. With a sharp exhale, I unleash a concussive blast straight at the machine.",
+      "on_screen_text": "COUNTER ATTACK",
+      "duration_hint": 13.5,
+      "visual": "man thrusting both hands forward, unleashing a brilliant shockwave of glowing amber energy that illuminates the dark tunnel, high contrast lighting"
+    },
+    {
+      "narration": "The drone shatters into a shower of burning metallic debris upon impact. As the smoke clears, a hidden blast door grinds open, revealing the true source of the signal.",
+      "on_screen_text": "REVEALING THE SOURCE",
+      "duration_hint": 14.0,
+      "visual": "heavy steel bulkhead door slowly parting in the center to reveal a brightly lit inner chamber glowing with mysterious blue light, rising dust particles"
+    },
+    {
+      "narration": "Inside the chamber, an old holographic console flickers to life, displaying a star map I have never seen before. A familiar voice begins to play from the static, changing everything.",
+      "on_screen_text": "THE HIDDEN MESSAGE",
+      "duration_hint": 15.0,
+      "visual": "man standing before a massive floating holographic star map in a high-tech circular room, staring in astonishment as complex data streams reflect in his eyes"
+    },
+    {
+      "narration": "The journey is far from over and the greatest threats still lie ahead. Follow along for more chapters of Neon Pulse as the mystery unravels.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 12.0,
+      "visual": "cinematic wide shot of a lone figure standing inside a vast futuristic control room looking out at a sprawling subterranean horizon, epic moody atmosphere"
+    }
+  ]
+}

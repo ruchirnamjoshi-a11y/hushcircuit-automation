@@ -1,0 +1,59 @@
+{
+  "id": "the-calligraphy-stroke",
+  "title": "The Calligraphy Stroke",
+  "description": "A design student learns to let go of perfectionism while mastering traditional brush lettering.",
+  "tags": [
+    "art",
+    "design",
+    "calligraphy",
+    "ink",
+    "practice"
+  ],
+  "character_reference": "a young woman with an asymmetric dark bob, wearing an oversized black linen smock and ink-stained fingers",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "My ink lines kept wobbling because my grip was too tight. Every stroke looked anxious and stiff.",
+      "on_screen_text": "THE WOBBLING INK",
+      "duration_hint": 11.0,
+      "visual": "close-up of a bamboo brush trembling slightly while dragging a jagged, uneven black ink line across textured cream paper"
+    },
+    {
+      "narration": "My instructor told me to drop my shoulders and breathe out before touching the brush to the page.",
+      "on_screen_text": "DROP YOUR SHOULDERS",
+      "duration_hint": 11.0,
+      "visual": "medium shot of the artist closing her eyes and taking a deep breath while holding a traditional calligraphy brush upright"
+    },
+    {
+      "narration": "Ink is honest. It records hesitation immediately, pooling wherever your hand second-guesses itself.",
+      "on_screen_text": "HONEST INK",
+      "duration_hint": 11.0,
+      "visual": "macro shot of black sumi ink bleeding outward into damp rice paper fibers under a desk lamp"
+    },
+    {
+      "narration": "I stopped trying to copy the textbook examples and started writing at the speed of my natural heartbeat.",
+      "on_screen_text": "FINDING THE RHYTHM",
+      "duration_hint": 11.0,
+      "visual": "over-the-shoulder shot of fluent brushstrokes flowing smoothly across a long scroll of calligraphy paper"
+    },
+    {
+      "narration": "The characters started to breathe, balancing heavy dark strokes with thin, delicate trails of grey.",
+      "on_screen_text": "THE BALANCE",
+      "duration_hint": 10.0,
+      "visual": "close-up of finished Chinese characters displaying dramatic contrast between thick wet black strokes and dry wispy tails"
+    },
+    {
+      "narration": "Perfection was boring anyway. The slight asymmetry gave the whole piece character and life.",
+      "on_screen_text": "EMBRACING FLAWS",
+      "duration_hint": 11.0,
+      "visual": "profile shot of the designer smiling down at a completed sheet of expressive ink lettering"
+    },
+    {
+      "narration": "Follow along for more stories about finding your own style through steady repetition.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 10.0,
+      "visual": "portrait of the artist holding up a finished ink scroll in a brightly lit minimalist studio"
+    }
+  ]
+}

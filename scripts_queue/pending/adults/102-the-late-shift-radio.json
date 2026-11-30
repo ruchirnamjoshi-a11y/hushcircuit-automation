@@ -1,0 +1,65 @@
+{
+  "id": "the-late-shift-radio",
+  "title": "The Late Shift Radio",
+  "description": "An overnight radio host takes a midnight call that forces him to finally answer his own advice.",
+  "tags": [
+    "radio",
+    "loneliness",
+    "night-shift",
+    "healing",
+    "connection"
+  ],
+  "character_reference": "a tired man in his late forties with dark stubble, rumpled flannel shirt, and heavy over-ear broadcast headphones",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "For fifteen years, the red 'ON AIR' glow was the only warm light in my life between midnight and dawn.",
+      "on_screen_text": "THE MIDNIGHT SHIFT",
+      "duration_hint": 13.0,
+      "visual": "close-up of a glowing red studio recording light against dark acoustic-paneled walls in a quiet midnight broadcast booth"
+    },
+    {
+      "narration": "I gave advice to strangers about mending broken families and chasing abandoned passions while my own apartment stayed dark.",
+      "on_screen_text": "HOLLOW ADVICE",
+      "duration_hint": 13.0,
+      "visual": "medium shot sitting alone at a large broadcast mixing console covered in glowing dials, knobs, and illuminated VU meters"
+    },
+    {
+      "narration": "The phone lines stayed quiet until three in the morning when line four blinked with a hesitant, lonely signal.",
+      "on_screen_text": "LINE FOUR",
+      "duration_hint": 12.0,
+      "visual": "extreme close-up of a blinking amber phone button on a heavy vintage telephone console in the dim studio"
+    },
+    {
+      "narration": "A soft voice asked how someone middle-aged could return to the piano after twenty years of silence.",
+      "on_screen_text": "THE QUESTION",
+      "duration_hint": 12.0,
+      "visual": "shot of audio fader sliders being gently pushed up with one finger while listening intently through padded headphones"
+    },
+    {
+      "narration": "I opened my mouth to recite my usual comforting speech about practical realities and making peace with the past.",
+      "on_screen_text": "THE HABIT",
+      "duration_hint": 12.0,
+      "visual": "close-up looking directly into a vintage black broadcast microphone with dark acoustic foam panels behind it"
+    },
+    {
+      "narration": "Instead, looking at my own reflection in the control room glass, I heard myself say something entirely unexpected.",
+      "on_screen_text": "THE TRUTH",
+      "duration_hint": 12.0,
+      "visual": "reflection in a dark soundproof glass window showing a tired face illuminated by the soft glow of a studio monitor"
+    },
+    {
+      "narration": "I told the caller to open the instrument case tonight, because it is never too late to make a terrible first sound.",
+      "on_screen_text": "THE ANSWER",
+      "duration_hint": 13.0,
+      "visual": "medium shot leaning forward into the microphone with a sudden expression of quiet realization and conviction"
+    },
+    {
+      "narration": "If you enjoy stories about late-night revelations, follow along for more daily tales.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "warm cinematic portrait shot in the dimly lit studio, taking off headphones with a peaceful, resolved expression"
+    }
+  ]
+}

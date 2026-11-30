@@ -1,0 +1,65 @@
+{
+  "id": "the-woodcarvers-mallet",
+  "title": "The Woodcarver's Mallet",
+  "description": "A woman chooses to carve what moves her soul rather than what sells in the tourist market.",
+  "tags": [
+    "woodcarving",
+    "crafts",
+    "boundaries",
+    "self-worth",
+    "art"
+  ],
+  "character_reference": "a woman in her late thirties with wavy dark hair tied back in a messy bun, wearing a sawdust-dusted linen apron over a simple chambray shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The tourist shop wanted endless rows of identical bears, but her hands yearged to shape wild, curling ferns.",
+      "on_screen_text": "THE RETAIL DEMAND",
+      "duration_hint": 14.3,
+      "visual": "close up of hands sorting through uniform wooden bear carvings stacked on a cluttered workbench under harsh overhead lighting"
+    },
+    {
+      "narration": "She set down the carving knife and reached for a fresh piece of unpolished walnut.",
+      "on_screen_text": "THE DECISION",
+      "duration_hint": 11.3,
+      "visual": "medium shot of the artisan placing a heavy rough block of dark walnut wood onto the center of a scarred workbench"
+    },
+    {
+      "narration": "No more mass production. Just the grain, the chisel, and her own quiet intuition guiding the cuts.",
+      "on_screen_text": "TRUSTING THE GRAIN",
+      "duration_hint": 15.2,
+      "visual": "extreme close up of a sharp steel chisel slicing away a long curling shaving of fragrant brown wood"
+    },
+    {
+      "narration": "Hours blurred into the afternoon as organic curves began to emerge from the heavy timber.",
+      "on_screen_text": "SHAPING TRUTH",
+      "duration_hint": 13.0,
+      "visual": "warm side lighting catching dust motes drifting around an emerging asymmetrical wooden sculpture of fern fronds"
+    },
+    {
+      "narration": "The shop owner called with another rush order, but this time, the phone went straight to voicemail.",
+      "on_screen_text": "SILENCING THE NOISE",
+      "duration_hint": 13.9,
+      "visual": "over the shoulder shot of a smartphone buzzing facedown on a workbench while a hand continues sanding wood"
+    },
+    {
+      "narration": "Holding the finished fern sculpture, she felt a profound lightness settling deep into her bones.",
+      "on_screen_text": "PURE CREATION",
+      "duration_hint": 13.5,
+      "visual": "close up of scarred hands gently tracing the smooth polished contours of a unique wooden botanical sculpture"
+    },
+    {
+      "narration": "Success isn't about fitting into someone else's catalog. It is about honoring your own true design.",
+      "on_screen_text": "OWN YOUR ART",
+      "duration_hint": 13.9,
+      "visual": "wide shot of the artisan standing tall by a window bathed in golden hour light with completed unique sculptures displayed"
+    },
+    {
+      "narration": "If you are ready to choose your own path, follow along for more quiet stories of strength.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 13.5,
+      "visual": "soft focus portrait of the artisan smiling gently toward the camera in a sunlit workshop filled with natural wood"
+    }
+  ]
+}

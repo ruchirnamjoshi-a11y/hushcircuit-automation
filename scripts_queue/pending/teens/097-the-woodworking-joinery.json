@@ -1,0 +1,59 @@
+{
+  "id": "the-woodworking-joinery",
+  "title": "The Woodworking Joinery",
+  "description": "An apprentice carpenter struggles to master a traditional Japanese dovetail joint before the deadline.",
+  "tags": [
+    "woodworking",
+    "carpentry",
+    "craft",
+    "apprentice",
+    "patience"
+  ],
+  "character_reference": "a young builder with cropped dark hair, a smudge of pencil behind one ear, and a heavy waxed canvas work jacket",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "My master dropped the scrap block on my bench without saying a word. The joint I cut had a millimeter gap.",
+      "on_screen_text": "THE FAILED JOINT",
+      "duration_hint": 12.0,
+      "visual": "close-up of two pieces of cedar wood failing to slide together because of a tiny mismatch in the carved interlocking pins"
+    },
+    {
+      "narration": "Wood doesn't forgive rushing. If you force the grain, it splits right down the center.",
+      "on_screen_text": "RESPECTING THE WOOD",
+      "duration_hint": 10.0,
+      "visual": "extreme close-up of a sharp steel Japanese hand plane shaving paper-thin curls of golden pine wood off a board"
+    },
+    {
+      "narration": "I sharpened my chisel on the oilstone until the edge mirrored the workshop lamps.",
+      "on_screen_text": "SHARPENING STEEL",
+      "duration_hint": 10.0,
+      "visual": "close-up of a metal chisel blade sliding across a wet gray whetstone with soapy water pooling around the bevel"
+    },
+    {
+      "narration": "Starting over at midnight, I measured every line three times with a brass marking gauge.",
+      "on_screen_text": "MIDNIGHT MEASURE",
+      "duration_hint": 10.0,
+      "visual": "over-the-shoulder shot of marking a dark pencil line along a square piece of walnut timber using a small metal ruler"
+    },
+    {
+      "narration": "This time, when I tapped the mallet against the pin board, the pieces slid together with a soft, airtight whoosh.",
+      "on_screen_text": "THE PERFECT FIT",
+      "duration_hint": 12.0,
+      "visual": "close-up of a wooden mallet gently striking a flush oak joint until both pieces lock together seamlessly"
+    },
+    {
+      "narration": "Running my thumb across the seam, I couldn't feel where one piece ended and the other began.",
+      "on_screen_text": "SEAMLESS GRAIN",
+      "duration_hint": 11.0,
+      "visual": "macro shot of a hand running fingers smoothly across a polished wooden corner in warm workshop lighting"
+    },
+    {
+      "narration": "Follow along for more stories about building things that last through patience and practice.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 10.0,
+      "visual": "portrait of the carpenter holding a finished wooden box in a sawdust-dusted timber workshop"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "the-first-broadcast",
+  "title": "The First Broadcast",
+  "description": "A nervous student hosts their first campus radio show and finds their real voice after a rocky start.",
+  "tags": [
+    "radio",
+    "anxiety",
+    "voice",
+    "campus",
+    "broadcast"
+  ],
+  "character_reference": "a tall teenager with messy dark curls, wearing an oversized cable-knit sweater and round wire-rimmed glasses",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "My hands were shaking so hard against the control board that every fader felt like a live wire. Three minutes until live air.",
+      "on_screen_text": "THREE MINUTES TO AIR",
+      "duration_hint": 12.0,
+      "visual": "close-up of trembling fingers resting on professional audio mixing console knobs inside a dimly lit soundproof recording booth with glowing red indicator lights"
+    },
+    {
+      "narration": "When the red light blinked on, my throat completely seized up. I stared at the blank playlist screen in total panic.",
+      "on_screen_text": "THE ON AIR LIGHT",
+      "duration_hint": 11.0,
+      "visual": "medium shot looking across a glowing computer screen illuminating a shocked face with wide eyes staring into a studio microphone"
+    },
+    {
+      "narration": "Instead of reading the scripted announcements, I just took off the headphones and started talking about why I loved indie cassette tapes.",
+      "on_screen_text": "THROWING OUT THE SCRIPT",
+      "duration_hint": 12.0,
+      "visual": "over-the-shoulder shot of hands tossing a stack of paper notes aside and grabbing a clear plastic cassette case off a wooden desk"
+    },
+    {
+      "narration": "I forgot about the listener count and just imagined talking to my best friend in the back seat of a car.",
+      "on_screen_text": "TALKING TO A FRIEND",
+      "duration_hint": 11.0,
+      "visual": "profile shot of the teenager smiling softly while speaking into a suspended broadcast microphone with a relaxed posture"
+    },
+    {
+      "narration": "The chat room on the monitor started scrolling faster than I could read, filled with song requests and supportive messages.",
+      "on_screen_text": "THE CHAT LIGHTS UP",
+      "duration_hint": 11.0,
+      "visual": "close-up of a computer monitor displaying rapidly moving text streams reflected in the lenses of round wire-rimmed glasses"
+    },
+    {
+      "narration": "By the time the final track faded out, my chest didn't feel tight anymore. I had finally said what I actually meant.",
+      "on_screen_text": "THE FINAL TRACK",
+      "duration_hint": 11.0,
+      "visual": "wide shot of the cozy broadcast room filled with warm amber ambient lighting and stacks of old magnetic tapes"
+    },
+    {
+      "narration": "Follow along for more stories about finding your voice and stepping up to the mic.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 10.0,
+      "visual": "close-up of a smiling face looking directly into the camera lens with confidence in a warm indoor setting"
+    }
+  ]
+}

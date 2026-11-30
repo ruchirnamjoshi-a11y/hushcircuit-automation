@@ -1,0 +1,65 @@
+{
+  "id": "the-rooftop-apiary",
+  "title": "The Rooftop Apiary",
+  "description": "A woman builds an urban rooftop beehive against neighborhood skepticism, cultivating sweet independence.",
+  "tags": [
+    "beekeeping",
+    "urban-farming",
+    "gardening",
+    "nature",
+    "patience"
+  ],
+  "character_reference": "a woman in her mid-thirties with freckled skin and braided red hair tucked under a wide-brimmed mesh beekeeping hat",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The landlord said concrete jungles were no place for bees, but she saw unused sky.",
+      "on_screen_text": "THE CONCRETE JUNGLE",
+      "duration_hint": 13.0,
+      "visual": "wide shot of an urban rooftop with water towers and brick chimney stacks under a hazy morning sky"
+    },
+    {
+      "narration": "Carving out space among the potted herbs, she assembled the wooden hive box piece by piece.",
+      "on_screen_text": "BUILDING THE HOME",
+      "duration_hint": 13.5,
+      "visual": "medium shot of hands hammering white wooden panels together on a sunny rooftop terrace surrounded by green plants"
+    },
+    {
+      "narration": "Gentle smoke drifted upward as she opened the frame to welcome her new colony.",
+      "on_screen_text": "THE GENTLE HIVE",
+      "duration_hint": 12.2,
+      "visual": "close up of a stainless steel smoker billowing cool white smoke over wooden beehive frames"
+    },
+    {
+      "narration": "Thousands of wings hummed in a steady, calming rhythm that drowned out the city traffic below.",
+      "on_screen_text": "CITY HUM",
+      "duration_hint": 13.9,
+      "visual": "extreme close up of honeybees moving across a honeycombed wooden frame glistening with golden nectar"
+    },
+    {
+      "narration": "Tenderness requires strength, and looking after a hive taught her how to stand her ground.",
+      "on_screen_text": "QUIET TENDERNESS",
+      "duration_hint": 13.5,
+      "visual": "medium shot of beekeeper holding a wooden frame covered in bees against a backdrop of distant urban rooftops"
+    },
+    {
+      "narration": "Extracting the first golden honey brought a sweet taste of hard-won autonomy.",
+      "on_screen_text": "GOLDEN HARVEST",
+      "duration_hint": 12.6,
+      "visual": "close up of thick amber honey pouring slowly from a glass jar into a small ceramic dish"
+    },
+    {
+      "narration": "Cultivate your own sanctuary, even in the busiest corners of the world.",
+      "on_screen_text": "YOUR SANCTUARY",
+      "duration_hint": 11.7,
+      "visual": "wide shot of lush potted wildflowers blooming on a sunny urban rooftop garden oasis"
+    },
+    {
+      "narration": "Join our community for more daily stories of quiet empowerment. Hit subscribe to follow along.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 14.3,
+      "visual": "soft focus portrait of a beekeeper holding a wooden hive frame with sunlight catching the mesh veil"
+    }
+  ]
+}

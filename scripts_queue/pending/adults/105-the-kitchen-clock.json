@@ -1,0 +1,65 @@
+{
+  "id": "the-kitchen-clock",
+  "title": "The Kitchen Clock",
+  "description": "A clockmaker tackles the broken pendulum of his late father's grandfather clock and his own grief.",
+  "tags": [
+    "craft",
+    "grief",
+    "family",
+    "time",
+    "father"
+  ],
+  "character_reference": "a middle-aged man with sharp blue eyes, slightly grease-stained fingers, and a rolled-up checked button-down shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "My father’s grandfather clock stopped ticking at precisely 4:14 on the Tuesday he left us.",
+      "on_screen_text": "THE FROZEN TIME",
+      "duration_hint": 11.0,
+      "visual": "close-up of ornate brass clock hands pointing permanently at 4:14 inside a dark mahogany cabinet case"
+    },
+    {
+      "narration": "For three years, I walked past the silent chime in the hallway like it was a tombstone standing upright.",
+      "on_screen_text": "THE SILENT HALL",
+      "duration_hint": 12.0,
+      "visual": "medium shot looking down a dim hallway at a tall dark wooden grandfather clock standing against floral wallpaper"
+    },
+    {
+      "narration": "Clockmakers are supposed to understand the mechanics of endings. Yet my own tools shook when I opened the case.",
+      "on_screen_text": "THE REPAIR BENCH",
+      "duration_hint": 12.0,
+      "visual": "close-up of brass gear wheels and delicate watchmaker's tweezers resting on a green felt workbench under a magnifying lamp"
+    },
+    {
+      "narration": "The mainspring was intact. The fault was simply a stubborn accumulation of dust and decades of unexpressed sorrow.",
+      "on_screen_text": "THE DUST",
+      "duration_hint": 12.0,
+      "visual": "extreme close-up of a small soft brush cleaning tiny brass teeth inside a complex mechanical clock movement"
+    },
+    {
+      "narration": "I adjusted the heavy lead bob on the pendulum, turning the screw a fraction of a millimeter to the left.",
+      "on_screen_text": "THE PENDULUM",
+      "duration_hint": 12.0,
+      "visual": "shot of fingers adjusting a heavy brass pendulum bob swinging gently against a polished wooden backboard"
+    },
+    {
+      "narration": "With a gentle nudge, the brass weight swung outward, and the old escapement wheel caught with a rhythmic tick.",
+      "on_screen_text": "THE FIRST TICK",
+      "duration_hint": 13.0,
+      "visual": "close-up of interlocking brass gears turning smoothly and rhythmically under warm workbench lighting"
+    },
+    {
+      "narration": "The rich chime rang out through the quiet house, echoing down the stairs like a welcome voice returning home.",
+      "on_screen_text": "THE CHIME",
+      "duration_hint": 12.0,
+      "visual": "wide shot of a sunlit living room as the tall wooden clock reflects the golden afternoon light"
+    },
+    {
+      "narration": "If you enjoy stories about healing through quiet craft, follow along for more.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "warm portrait shot looking toward the camera with a relieved, peaceful smile in a softly lit room"
+    }
+  ]
+}

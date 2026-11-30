@@ -1,0 +1,65 @@
+{
+  "id": "neon-pulse-episode-76",
+  "title": "Neon Pulse — Episode 76: Shadow Strike Team",
+  "description": "Kael fights his way through an unknown strike team in the alleyways to uncover the true mastermind.",
+  "tags": [
+    "action",
+    "cyberpunk",
+    "superhero",
+    "thriller",
+    "scifi"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 76,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Heavy footsteps echo through the wet concrete corridor as red laser sights sweep across the walls. They found me faster than expected.",
+      "on_screen_text": "AMBUSH IN THE DARK",
+      "duration_hint": 9.0,
+      "visual": "Low-angle shot of glowing red laser beams cutting through thick steam in a narrow underground corridor, tense atmosphere, cinematic lighting, highly detailed."
+    },
+    {
+      "narration": "I pivot behind a rusted iron pillar just as a barrage of high-caliber rounds shatters the stone. There is no negotiation with ghosts.",
+      "on_screen_text": "UNDER FIRE",
+      "duration_hint": 9.0,
+      "visual": "Dynamic medium shot dodging behind a crumbling concrete pillar while sparks and stone debris fly from heavy gunfire, dramatic shadows, moody tones."
+    },
+    {
+      "narration": "Channeling the data drive's surge, amber light erupts from my sleeves and arcs wildly across my knuckles. It is time to turn the tables.",
+      "on_screen_text": "POWER UNLEASHED",
+      "duration_hint": 9.0,
+      "visual": "Close-up on hands flaring with intense glowing amber energy and crackling electrical arcs, intense focus, dark moody background, highly detailed textures."
+    },
+    {
+      "narration": "A shockwave of kinetic force blasts down the narrow corridor, sweeping the armored operatives off their feet. Metal clatters wildly against the floor.",
+      "on_screen_text": "KINETIC BLAST",
+      "duration_hint": 9.0,
+      "visual": "Wide action shot of a powerful energy shockwave erupting forward, sending armored combatants flying backward into shadows, dynamic motion blur, dramatic perspective."
+    },
+    {
+      "narration": "I step over the fallen strike team members and grab the commander by the collar, demanding answers. Who gave the order?",
+      "on_screen_text": "THE INTERROGATION",
+      "duration_hint": 8.5,
+      "visual": "Over-the-shoulder medium shot lifting a heavily armored operative against a damp wall, menacing posture, dramatic rim lighting, gritty underground setting."
+    },
+    {
+      "narration": "The dying operative only smiles, whispering a single chilling phrase about the awakening of the zenith network before his visor fades.",
+      "on_screen_text": "DYING WARNING",
+      "duration_hint": 8.5,
+      "visual": "Close-up on a cracked tactical helmet visor flickering out of power, revealing a faint sinister reflection, moody shadows, cinematic depth of field."
+    },
+    {
+      "narration": "A hidden floor panel clicks open beneath my boots, revealing a descent deeper into the subterranean complex. The real game has just begun.",
+      "on_screen_text": "THE DESCENT",
+      "duration_hint": 8.5,
+      "visual": "High-angle shot looking down a dark metallic staircase descending deep into the earth, illuminated by a faint pulsating blue emergency glow, mysterious atmosphere."
+    },
+    {
+      "narration": "Follow along for more of the Neon Pulse saga as the conspiracy unravels further.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.5,
+      "visual": "Dramatic cinematic medium shot looking toward a dark corridor with glowing amber patterns fading into the distance, mystery and suspense."
+    }
+  ]
+}

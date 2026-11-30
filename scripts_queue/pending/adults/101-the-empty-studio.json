@@ -1,0 +1,65 @@
+{
+  "id": "the-empty-studio",
+  "title": "The Empty Studio",
+  "description": "An aging potter decides to break her own favorite pot to learn how to start over.",
+  "tags": [
+    "art",
+    "craft",
+    "perfectionism",
+    "aging",
+    "renewal"
+  ],
+  "character_reference": "an older woman with silver hair pulled back in a loose bun, smudged clay on her cheeks, and a faded indigo apron",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "For forty years, I chased the flawless curve, the symmetrical lip, the glaze that never cracked in the firing.",
+      "on_screen_text": "THE FLAWLESS BOWL",
+      "duration_hint": 13.0,
+      "visual": "extreme close-up of hands turning a smooth terracotta bowl on a wooden potter's wheel under bright overhead lamps"
+    },
+    {
+      "narration": "People called my gallery pieces masterpieces. I called them prisons built out of predictable perfection.",
+      "on_screen_text": "THE MASTERPIECE",
+      "duration_hint": 12.0,
+      "visual": "wide shot of a sunlit studio filled with rows of pristine ceramic vessels neatly organized on dark wooden shelves"
+    },
+    {
+      "narration": "The clay on the wheel today refused to cooperate. It slumped to one side, heavy and asymmetrical and stubbornly real.",
+      "on_screen_text": "THE COLLAPSE",
+      "duration_hint": 13.0,
+      "visual": "close shot of spinning wet clay collapsing unevenly between wet fingers as the pottery wheel slows to a stop"
+    },
+    {
+      "narration": "Young students always apologize when their pots warp on the wheel. I used to scold them. Today, I understood.",
+      "on_screen_text": "THE MISTAKE",
+      "duration_hint": 12.0,
+      "visual": "medium shot looking down at a misshapen grey clay cylinder on the wheel while wiping clay dust from tired eyes"
+    },
+    {
+      "narration": "I picked up my heaviest throwing hammer and walked over to the shelf holding my prized award-winning vessel.",
+      "on_screen_text": "THE HAMMER",
+      "duration_hint": 12.0,
+      "visual": "low angle shot of a weathered wooden mallet held firmly in a dust-covered hand against a backdrop of clay tools"
+    },
+    {
+      "narration": "With a single swift strike, thirty years of pristine expectations shattered across the concrete floor into a thousand pieces.",
+      "on_screen_text": "THE SHATTER",
+      "duration_hint": 13.0,
+      "visual": "action shot of terracotta shards scattering across a dusty concrete floor amidst a small puff of dry clay dust"
+    },
+    {
+      "narration": "Looking at the messy wreckage, my fingers suddenly felt light again, eager to shape something messy and alive.",
+      "on_screen_text": "FRESH CLAY",
+      "duration_hint": 12.0,
+      "visual": "close-up of hands gathering a fresh, unformed lump of wet clay from a large galvanized bucket with a genuine smile"
+    },
+    {
+      "narration": "If you love stories about breaking molds and starting over, follow along for more.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "warm portrait shot of hands holding wet unshaped clay in a sunlit workspace with dusty shelves in the background"
+    }
+  ]
+}

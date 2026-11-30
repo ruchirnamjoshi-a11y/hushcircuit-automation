@@ -1,0 +1,59 @@
+{
+  "id": "neon-pulse-episode-81",
+  "title": "Neon Pulse — Episode 81: Echoes in the Dark",
+  "description": "Kael decodes the star map in the subterranean ruins, only to discover an approaching security force.",
+  "tags": [
+    "action",
+    "sci-fi",
+    "original hero",
+    "subterranean",
+    "thriller"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 81,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The star map flickered into life, projecting ancient constellations of an uncharted galaxy across the stone walls of the hidden chamber.",
+      "on_screen_text": "THE STAR MAP",
+      "duration_hint": 5.5,
+      "visual": "Holographic starmap projections casting bright blue and orange light across crumbling stone walls in a dark underground chamber, cinematic low-angle shot, moody lighting"
+    },
+    {
+      "narration": "Kael traced his hand along the glowing projection, watching the amber circuits on his sleeves pulse in rhythm with the alien data stream.",
+      "on_screen_text": "SYNCING DATA",
+      "duration_hint": 6.0,
+      "visual": "Close-up of hands reaching toward glowing holographic nodes, glowing amber patterns on clothing, intense concentration, shallow depth of field"
+    },
+    {
+      "narration": "A sudden burst of static crackled from the audio receiver, followed by a cold synthetic voice counting down a facility-wide purge.",
+      "on_screen_text": "THE COUNTDOWN",
+      "duration_hint": 5.5,
+      "visual": "Dim emergency lights flashing red overhead, metallic walls vibrating, panic atmosphere, dramatic medium shot looking down a narrow subterranean corridor"
+    },
+    {
+      "narration": "Heavy metallic footsteps echoed down the stone tunnel outside, growing louder with every passing second as the perimeter breach was sealed.",
+      "on_screen_text": "APPROACHING THREAT",
+      "duration_hint": 6.0,
+      "visual": "Dust falling from a stone ceiling, heavy iron doors locking automatically in the background, tense atmosphere, silhouette of approaching guards in the distance"
+    },
+    {
+      "narration": "With nowhere else to run, Kael grabbed the data drive from the console and turned to face the shadowed archway.",
+      "on_screen_text": "CORNERED",
+      "duration_hint": 5.0,
+      "visual": "Determined expression in a dark subterranean hallway, holding a small glowing device, dynamic three-quarter view, cinematic composition"
+    },
+    {
+      "narration": "Red laser sights cut through the darkness, painting the walls and confirming that the shadowy organization had finally caught up to him.",
+      "on_screen_text": "LASER SIGHTS",
+      "duration_hint": 5.5,
+      "visual": "Multiple bright red laser beams crisscrossing through thick atmospheric dust in a narrow tunnel, dark shadows, high tension"
+    },
+    {
+      "narration": "Follow along for more of Kael's dangerous journey into the heart of the conspiracy.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.5,
+      "visual": "Dramatic cinematic freeze frame of a hero standing ready in a dark corridor, epic composition, vibrant highlights"
+    }
+  ]
+}

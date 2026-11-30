@@ -1,0 +1,65 @@
+{
+  "id": "the-brass-compass",
+  "title": "The Brass Compass",
+  "description": "A woman leaves a secure desk job to pursue her passion for restoration and antique repair.",
+  "tags": [
+    "restoration",
+    "career-change",
+    "courage",
+    "clocks",
+    "reinvention"
+  ],
+  "character_reference": "a woman in her early forties with short curly auburn hair, wearing wire-rimmed glasses and a dark utility vest",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The spreadsheet glowed white into the night, but her mind was entirely elsewhere.",
+      "on_screen_text": "THE LATE SHIFT",
+      "duration_hint": 12.6,
+      "visual": "close up of a computer screen glowing with endless rows of financial data in a dark quiet corporate office"
+    },
+    {
+      "narration": "In the drawer sat a broken nineteenth-century brass compass waiting for someone to heal its gears.",
+      "on_screen_text": "HIDDEN PASSION",
+      "duration_hint": 13.9,
+      "visual": "hands carefully sliding open a wooden desk drawer to reveal a tarnished antique brass navigational instrument"
+    },
+    {
+      "narration": "She handed in her resignation letter on a Tuesday morning, trading corporate security for tiny gears.",
+      "on_screen_text": "THE LEAP",
+      "duration_hint": 13.5,
+      "visual": "close up of a white paper resignation letter resting on a polished mahogany desk next to a coffee mug"
+    },
+    {
+      "narration": "The new workshop smelled of machine oil, old brass, and infinite possibility.",
+      "on_screen_text": "THE NEW BENCH",
+      "duration_hint": 11.3,
+      "visual": "wide shot of a bright sunny workshop with tools neatly organized on pegboards and a sturdy workbench"
+    },
+    {
+      "narration": "Through a magnifying loupe, she coaxed the delicate internal spring back into alignment.",
+      "on_screen_text": "PATIENT REPAIR",
+      "duration_hint": 13.0,
+      "visual": "extreme close up of jeweler loupe held to an eye while tiny tweezers manipulate microscopic brass gears"
+    },
+    {
+      "narration": "With a soft click, the needle swung true toward magnetic north for the first time in decades.",
+      "on_screen_text": "FINDING TRUE NORTH",
+      "duration_hint": 13.5,
+      "visual": "close up of a polished brass compass needle trembling and settling steadily pointing toward the north marker"
+    },
+    {
+      "narration": "Direction isn't something you are given. It is something you set for yourself.",
+      "on_screen_text": "YOUR OWN DIRECTION",
+      "duration_hint": 11.7,
+      "visual": "medium shot of the artisan smiling while holding the restored brass compass in a sunlit workspace"
+    },
+    {
+      "narration": "Join us every day for more stories about reclaiming your life. Subscribe to follow along.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 13.5,
+      "visual": "warm ambient lighting reflecting off polished brass tools and vintage instruments arranged on a wooden table"
+    }
+  ]
+}

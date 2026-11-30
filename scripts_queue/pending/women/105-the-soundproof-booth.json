@@ -1,0 +1,65 @@
+{
+  "id": "the-soundproof-booth",
+  "title": "The Soundproof Booth",
+  "description": "A woman sound engineer turns off the mixing board to record the quiet, natural sounds of the forest.",
+  "tags": [
+    "sound-design",
+    "nature",
+    "audio",
+    "listening",
+    "peace"
+  ],
+  "character_reference": "a woman with dark tousled hair, wearing heavy over-ear studio headphones and a fleece zip-up jacket",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Commercial studios demanded loud, compressed tracks designed to fight for listener attention.",
+      "on_screen_text": "THE LOUD ROOM",
+      "duration_hint": 13.0,
+      "visual": "close up of digital mixing board sliders jumping rapidly with red peak level lights flashing in a dark studio"
+    },
+    {
+      "narration": "She packed her heavy microphones and drove deep into the old-growth forest.",
+      "on_screen_text": "HUNTING SILENCE",
+      "duration_hint": 12.2,
+      "visual": "medium shot of a person carrying a metal tripod and padded audio gear bag through a dense green pine forest"
+    },
+    {
+      "narration": "Setting up the stereo mics beneath a towering cedar tree, she waited for the noise to fade.",
+      "on_screen_text": "THE SETUP",
+      "duration_hint": 13.0,
+      "visual": "close up of furry wind-protected microphones mounted on a slim tripod amidst wet green forest moss"
+    },
+    {
+      "narration": "Through her headphones, the world revealed its hidden symphony of dripping rain and rustling needles.",
+      "on_screen_text": "HIDDEN SYMPHONY",
+      "duration_hint": 13.9,
+      "visual": "extreme close up of green fern fronds glistening with dew drops falling slowly into damp dark soil"
+    },
+    {
+      "narration": "She didn't need to amplify anything. Nature's quietest whispers carried the deepest truths.",
+      "on_screen_text": "TRUE FREQUENCIES",
+      "duration_hint": 13.5,
+      "visual": "close up of audio recorder screen displaying calm green soundwave lines fluctuating gently"
+    },
+    {
+      "narration": "Sometimes the most powerful choice you can make is to lower the volume on the world.",
+      "on_screen_text": "LOWER THE VOLUME",
+      "duration_hint": 13.9,
+      "visual": "medium portrait of sound engineer closing her eyes peacefully while wearing professional over-ear headphones in the woods"
+    },
+    {
+      "narration": "True strength listens to its own inner voice above all else.",
+      "on_screen_text": "INNER VOICE",
+      "duration_hint": 11.3,
+      "visual": "sunlight filtering through tall pine tree trunks creating long warm beams across a tranquil forest floor"
+    },
+    {
+      "narration": "Subscribe and follow along for more daily moments of peace and personal strength.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 13.5,
+      "visual": "soft focus shot of audio equipment resting on a mossy log with dappled sunlight dancing through leaves"
+    }
+  ]
+}

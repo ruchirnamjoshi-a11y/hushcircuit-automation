@@ -1,0 +1,59 @@
+{
+  "id": "the-rooftop-greenhouse",
+  "title": "The Rooftop Greenhouse",
+  "description": "Two friends build a secret garden on an urban apartment roof to save rare heirloom tomato seeds.",
+  "tags": [
+    "plants",
+    "friendship",
+    "urban",
+    "garden",
+    "seeds"
+  ],
+  "character_reference": "a young woman with waist-length braids tied back in a green ribbon, wearing a denim utility vest and mud-stained canvas sneakers",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The soil on our apartment roof was mostly dry gravel and pigeon feathers, but it was all the space we had.",
+      "on_screen_text": "THE EMPTY ROOF",
+      "duration_hint": 11.0,
+      "visual": "wide shot of a desolate urban rooftop terrace under an overcast sky with rusted metal vents and gravel flooring"
+    },
+    {
+      "narration": "We spent our entire weekend hauling bags of compost up four flights of narrow concrete stairs.",
+      "on_screen_text": "HAULING DIRT",
+      "duration_hint": 11.0,
+      "visual": "medium shot struggling to lift a heavy burlap sack of dark potting soil near an old brick chimney"
+    },
+    {
+      "narration": "The heirloom seeds we planted were a hundred years old, handed down from my grandfather with strict instructions.",
+      "on_screen_text": "RARE SEEDS",
+      "duration_hint": 11.0,
+      "visual": "close-up of weathered palms cupping tiny, fragile dark brown seeds in bright afternoon sunlight"
+    },
+    {
+      "narration": "When a sudden summer hail storm hit on Tuesday, we ran upstairs with old plastic storage bins to shield the sprouts.",
+      "on_screen_text": "THE STORM",
+      "duration_hint": 11.0,
+      "visual": "action shot shielding tiny green shoots with clear plastic containers while rain splashes against wooden planter boxes"
+    },
+    {
+      "narration": "By August, the vines had climbed all the way up the wire trellis, heavy with bright red fruit.",
+      "on_screen_text": "THE HARVEST",
+      "duration_hint": 10.0,
+      "visual": "close-up of hands gently lifting a ripe, glowing red heirloom tomato from lush green foliage against a city skyline backdrop"
+    },
+    {
+      "narration": "Tasting that first tomato after months of worry tasted like sweet patience and hard work.",
+      "on_screen_text": "FIRST BITE",
+      "duration_hint": 10.0,
+      "visual": "profile shot of the gardener smiling while biting into a fresh slice of homegrown tomato on a sunny deck"
+    },
+    {
+      "narration": "Follow along for more stories about growing something real in unexpected places.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 10.0,
+      "visual": "portrait of the gardener holding a wooden basket full of fresh vegetables among rooftop planters"
+    }
+  ]
+}

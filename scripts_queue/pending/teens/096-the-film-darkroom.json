@@ -1,0 +1,59 @@
+{
+  "id": "the-film-darkroom",
+  "title": "The Film Darkroom",
+  "description": "A photographer spends a sleepless night developing old negatives to find a lost family portrait.",
+  "tags": [
+    "photography",
+    "film",
+    "darkroom",
+    "family",
+    "memory"
+  ],
+  "character_reference": "a young man with tousled sandy hair, wearing a black cotton hoodie with rolled-up sleeves and silver rings on his fingers",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "I found the unlabeled roll of film tucked inside the lining of my grandfather's vintage camera case.",
+      "on_screen_text": "THE LOST ROLL",
+      "duration_hint": 11.0,
+      "visual": "close-up of fingers pulling a dusty black 35mm film canister out from a worn brown leather compartment"
+    },
+    {
+      "narration": "The red safelight in the darkroom made everything look like it was underwater. My heart beat against my ribs.",
+      "on_screen_text": "SAFELIGHT GLOW",
+      "duration_hint": 11.0,
+      "visual": "medium shot in a dark room illuminated entirely by eerie ruby red safety lamps reflecting off chemical trays"
+    },
+    {
+      "narration": "I carefully wound the film onto the stainless steel reel in total darkness, terrified of exposing it.",
+      "on_screen_text": "WINDING THE REEL",
+      "duration_hint": 11.0,
+      "visual": "close-up of hands working deftly by touch alone inside a changing bag on a cluttered workbench"
+    },
+    {
+      "narration": "After pouring the developer, I watched the liquid slosh against the tank, counting every single second.",
+      "on_screen_text": "DEVELOPER BATH",
+      "duration_hint": 10.0,
+      "visual": "medium shot agitating a black plastic development tank above stainless steel chemical sinks"
+    },
+    {
+      "narration": "When I pulled the wet negative strip from the wash and held it to the light, shapes finally emerged.",
+      "on_screen_text": "THE REVEAL",
+      "duration_hint": 11.0,
+      "visual": "close-up of water droplets dripping from a strip of translucent photographic film held up to a glowing light box"
+    },
+    {
+      "narration": "There they were: my grandparents smiling on the front porch thirty years before I was born.",
+      "on_screen_text": "THE PORTRAIT",
+      "duration_hint": 10.0,
+      "visual": "close-up of a sharp black and white photographic print developing in a white chemical tray showing two smiling faces"
+    },
+    {
+      "narration": "Follow along for more stories about capturing moments that time tried to erase.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 10.0,
+      "visual": "portrait of the photographer holding a finished photographic print with a nostalgic, gentle smile"
+    }
+  ]
+}
