@@ -108,6 +108,12 @@ class Track:
     # not produce right now. Flip back to False to resume; nothing about
     # the track's config/content is touched.
     paused: bool = False
+    # Search query for pipeline.outlier_research.research_outliers --
+    # finds real, currently high-viewed Shorts matching this to extract
+    # hook patterns from, instead of story_writer inventing premises cold
+    # every time. Empty disables outlier research for this track (no
+    # query = nothing sensible to search for).
+    research_query: str = ""
 
 
 # Category IDs are YouTube's fixed video categories (24 = Entertainment,
@@ -147,6 +153,7 @@ TRACKS: dict[str, Track] = {
             "confidence or connection — not a moralizing lecture."
         ),
         extra_tags=["short story", "ya fiction", "relatable story"],
+        research_query="teen relatable story short",
         # Not deliberately paused -- there's simply no YOUTUBE_TOKEN_B64_TEENS
         # GitHub secret yet (confirmed via `gh secret list`, 2026-09-05), so
         # this channel was never actually connected. run_daily.py already
@@ -179,6 +186,7 @@ TRACKS: dict[str, Track] = {
             "hopeful without being saccharine."
         ),
         extra_tags=["short story", "life story", "story time"],
+        research_query="life story short emotional",
         # No YOUTUBE_TOKEN_B64_ADULTS secret set yet -- see teens' comment above.
         paused=False,
     ),
@@ -207,6 +215,7 @@ TRACKS: dict[str, Track] = {
             "affirming without being preachy."
         ),
         extra_tags=["short story", "women's story", "inspiring story"],
+        research_query="women empowerment story short",
         # No YOUTUBE_TOKEN_B64_WOMEN secret set yet -- see teens' comment above.
         paused=False,
     ),
@@ -289,6 +298,15 @@ TRACKS: dict[str, Track] = {
 }
 
 PEXELS_API_KEY = os.environ.get("PEXELS_API_KEY", "")
+# For pipeline.outlier_research's search.list calls only. Deliberately a
+# plain API key, not one of the per-track OAuth tokens: search.list is a
+# generic public read endpoint, not tied to any one channel, and our
+# existing OAuth tokens are scoped to youtube.upload + yt-analytics.
+# readonly (see YOUTUBE_SCOPES) -- confirmed live (2026-12-06) that this
+# fails with a 403 "insufficient authentication scopes" otherwise. Create
+# one free in Google Cloud Console (APIs & Services -> Credentials ->
+# Create API Key, same project as the OAuth client), no re-auth needed.
+YOUTUBE_API_KEY = os.environ.get("YOUTUBE_API_KEY", "")
 PIXABAY_API_KEY = os.environ.get("PIXABAY_API_KEY", "")
 
 # Hosted AI image generation: Cloudflare Workers AI, running FLUX.1-schnell.

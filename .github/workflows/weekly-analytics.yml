@@ -38,11 +38,20 @@ jobs:
           write_token hero_saga "${{ secrets.YOUTUBE_TOKEN_B64_HERO_SAGA }}"
 
       - name: Pull weekly analytics
+        env:
+          # pipeline.feedback.evaluate_pending_videos' videos.list call --
+          # plain API key, same reasoning as the one in the next step.
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python run_weekly_analytics.py
 
       - name: Refill story queue (Gemini)
         env:
           GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          # pipeline.outlier_research's search.list call only -- a plain
+          # API key, not one of the OAuth tokens above (those are scoped
+          # to youtube.upload + yt-analytics.readonly, confirmed too
+          # narrow for search). No-ops cleanly if this secret isn't set.
+          YOUTUBE_API_KEY: ${{ secrets.YOUTUBE_API_KEY }}
         run: python run_weekly_story_refill.py
 
       - name: Commit report and refilled queue

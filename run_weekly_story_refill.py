@@ -16,6 +16,7 @@ import sys
 import traceback
 
 from pipeline.config import GEMINI_API_KEY, TRACKS
+from pipeline.outlier_research import research_outliers
 from pipeline.story_writer import generate_next_episode, generate_stories, write_stories
 
 STORIES_PER_TRACK = 7  # one week of daily buffer per track
@@ -56,6 +57,9 @@ def run() -> int:
                   f"generator -- skipping (see math_explainers/manifestation refill separately).")
             continue
         try:
+            hooks = research_outliers(track)  # no-op if track.research_query is unset
+            if hooks:
+                print(f"[{track.key}] Refreshed {len(hooks)} hook pattern(s) from current outlier research.")
             if track.serialized:
                 print(f"[{track.key}] Generating {STORIES_PER_TRACK} more episodes...")
                 _refill_serialized(track)
