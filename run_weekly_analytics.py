@@ -1,11 +1,12 @@
 #!/usr/bin/env python3
 """Weekly orchestrator: pulls the last 7 days of channel/video metrics for
 each track's YouTube channel and writes analytics/reports/<track>/{date}.json
-+ .md. No LLM call itself — the weekly-analytics.yml workflow chains
-run_weekly_story_refill.py (which does call Gemini) right after this, so
-the report currently isn't fed back into story generation yet. Feeding
-performance data into the story prompts is a natural next step if that
-becomes worth doing.
++ .md. Also evaluates any published video that's at least 3 days old
+(pipeline.feedback.evaluate_pending_videos) and writes a HIT/FLOP lesson
+when its real view count clearly beats or trails this track's own normal
+-- those lessons get read back into story_writer.generate_stories' and
+manifestation_lyrics.generate_lyrics' Gemini prompts, closing the loop
+from "what actually performed" back into future generation.
 
 A missing OAuth token for a track (channel not set up yet) is logged and
 skipped, not a failure — the other tracks' reports still get pulled.
@@ -18,6 +19,7 @@ import traceback
 
 from pipeline.analytics import LOW_QUEUE_THRESHOLD, build_report, count_pending_scripts, write_report
 from pipeline.config import TRACKS, youtube_token_path
+from pipeline.feedback import evaluate_pending_videos
 
 
 def _warn_if_queue_low(track) -> None:
@@ -64,6 +66,9 @@ def run() -> int:
             report = build_report(token_path, days=7, track_key=track.key)
             json_path, md_path = write_report(report, track.key, track.label)
             print(f"[{track.key}] Wrote {json_path} and {md_path}")
+            new_lessons = evaluate_pending_videos(track.key)
+            for lesson in new_lessons:
+                print(f"[{track.key}] {lesson}")
         except Exception:
             any_failed = True
             print(f"[{track.key}] FAILED:")

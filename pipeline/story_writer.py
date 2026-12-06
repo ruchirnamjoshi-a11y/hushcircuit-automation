@@ -15,10 +15,12 @@ import json
 import re
 import time
 from pathlib import Path
+from typing import Optional
 
 import requests
 
 from pipeline.config import GEMINI_API_KEY, GEMINI_MODEL, QUEUE_PENDING_DIR, QUEUE_USED_DIR, SERIES_STATE_DIR, Track
+from pipeline.feedback import get_recent_lessons
 from pipeline.manifestation_lyrics import GeminiUnavailable
 from pipeline.scripts import Script, ScriptValidationError, to_dict, validate
 
@@ -109,7 +111,7 @@ channel that posts one narrated story per day for the "{label}" audience.
 
 AUDIENCE AND TONE
 {story_guidance}
-
+{lessons_block}{hooks_block}
 STORY STRUCTURE (every story)
 {scene_structure_rules}
 
@@ -120,11 +122,38 @@ Output must match the provided JSON schema exactly.
 """
 
 
-def _build_prompt(track: Track, count: int, avoid_titles: list[str]) -> str:
+def _lessons_block(lessons: list[str]) -> str:
+    # Real performance feedback (pipeline.feedback.evaluate_pending_videos)
+    # fed back into generation -- a HIT line says lean into that angle
+    # again, a FLOP line says avoid repeating it. Empty block (not even the
+    # header) when there's no feedback yet, so the prompt doesn't carry a
+    # dangling "LESSONS FROM PAST PERFORMANCE" header with nothing under it.
+    if not lessons:
+        return ""
+    bullets = "\n".join(f"- {lesson}" for lesson in lessons)
+    return f"\nLESSONS FROM PAST PERFORMANCE (real view data, not a guess)\n{bullets}\n"
+
+
+def _hooks_block(hooks: list[str]) -> str:
+    # pipeline.outlier_research.research_outliers' extracted hook patterns
+    # from currently well-performing videos in this track's niche --
+    # grounds topic/opening choice in something proven to grab attention,
+    # instead of inventing a premise completely cold.
+    if not hooks:
+        return ""
+    bullets = "\n".join(f"- {hook}" for hook in hooks)
+    return f"\nHOOK PATTERNS PROVEN TO WORK IN THIS NICHE RIGHT NOW\n{bullets}\n"
+
+
+def _build_prompt(
+    track: Track, count: int, avoid_titles: list[str],
+    lessons: Optional[list[str]] = None, hooks: Optional[list[str]] = None,
+) -> str:
     avoid = ", ".join(f'"{t}"' for t in avoid_titles) if avoid_titles else "(none yet)"
     return PROMPT_TEMPLATE.format(
         label=track.label, story_guidance=track.story_guidance, count=count, avoid_titles=avoid,
-        scene_structure_rules=SCENE_STRUCTURE_RULES,
+        scene_structure_rules=SCENE_STRUCTURE_RULES, lessons_block=_lessons_block(lessons or []),
+        hooks_block=_hooks_block(hooks or []),
     )
 
 
@@ -194,8 +223,14 @@ def generate_stories(track: Track, count: int = 7) -> list[Script]:
     """Calls Gemini once for `count` stories, validates each against the
     real Script schema, and returns only the ones that pass. Raises if the
     API call itself fails or returns no valid stories at all."""
+    # Deferred: pipeline.outlier_research imports _call_gemini_raw from
+    # this module, so a top-level import here would be circular.
+    from pipeline.outlier_research import get_recent_hooks
+
     avoid_titles = _existing_titles(track.key)
-    prompt = _build_prompt(track, count, avoid_titles)
+    lessons = get_recent_lessons(track.key)
+    hooks = get_recent_hooks(track.key)
+    prompt = _build_prompt(track, count, avoid_titles, lessons, hooks)
     raw = _call_gemini(prompt)
 
     scripts = []

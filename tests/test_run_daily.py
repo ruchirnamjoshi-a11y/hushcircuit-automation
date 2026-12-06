@@ -33,9 +33,10 @@ def _patch_pipeline(**overrides):
         assemble_short=MagicMock(return_value=Path("/fake/video.mp4")),
         assemble_long_form=MagicMock(return_value=Path("/fake/video_long.mp4")),
         generate_thumbnail=MagicMock(return_value=Path("/fake/thumb.jpg")),
-        upload_daily_video=MagicMock(return_value={"video": {}, "thumbnail": {}}),
+        upload_daily_video=MagicMock(return_value={"video": {"video_id": "fake-video-id"}, "thumbnail": {}}),
         mark_used=MagicMock(),
         mark_produced_today=MagicMock(),
+        record_published_video=MagicMock(),
     )
     defaults.update(overrides)
     return defaults
@@ -470,9 +471,10 @@ def _patch_math_pipeline(**overrides):
         render_piece_video=MagicMock(return_value=Path("/fake/video.mp4")),
         pick_music_track=MagicMock(return_value=None),
         generate_thumbnail=MagicMock(return_value=Path("/fake/thumb.jpg")),
-        upload_daily_video=MagicMock(return_value={"video": {}, "thumbnail": {}}),
+        upload_daily_video=MagicMock(return_value={"video": {"video_id": "fake-video-id"}, "thumbnail": {}}),
         mark_used=MagicMock(),
         mark_produced_today=MagicMock(),
+        record_published_video=MagicMock(),
     )
     defaults.update(overrides)
     return defaults

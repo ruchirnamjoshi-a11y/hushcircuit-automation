@@ -183,13 +183,17 @@ def _call_gemini(prompt: str, schema: dict) -> dict:
         return json.loads(text)
 
 
-def generate_lyrics(theme: str, avoid_titles: list[str] | None = None) -> dict:
+def generate_lyrics(
+    theme: str, avoid_titles: list[str] | None = None, lessons: list[str] | None = None,
+) -> dict:
     """Returns {title, style_tags, lyrics, hook_phrase}. `theme` must be a
     key in THEMES (see pick_theme for the daily-alternation policy).
     `avoid_titles` is past titles/hook phrases (see _load_title_history) --
     without this, nothing stopped Gemini reconverging on the same handful
     of obvious hooks ("I am unstoppable", "money comes to me easily") run
-    after run."""
+    after run. `lessons` is real performance feedback (see
+    pipeline.feedback.evaluate_pending_videos) -- a HIT says lean into that
+    angle, a FLOP says avoid it, both grounded in actual view counts."""
     if theme not in THEMES:
         raise ValueError(f"unknown theme {theme!r}, expected one of {list(THEMES)}")
     prompt = LYRICS_PROMPT_TEMPLATE.format(theme_guidance=THEMES[theme])
@@ -200,6 +204,11 @@ def generate_lyrics(theme: str, avoid_titles: list[str] | None = None) -> dict:
             "of the same idea (e.g. if a past hook was about being unstoppable, don't write another "
             "unstoppable/unbreakable/nothing-stops-me song; find a different facet of the theme):\n"
             + "\n".join(f"- {t}" for t in avoid_titles)
+        )
+    if lessons:
+        prompt += (
+            "\n\nLESSONS FROM PAST PERFORMANCE (real view data, not a guess)\n"
+            + "\n".join(f"- {lesson}" for lesson in lessons)
         )
     return _call_gemini(prompt, LYRICS_SCHEMA)
 

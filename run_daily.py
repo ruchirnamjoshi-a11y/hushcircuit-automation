@@ -77,6 +77,7 @@ from pipeline.config import (
     youtube_token_path,
 )
 from pipeline.manifestation_lyrics import GeminiUnavailable
+from pipeline.feedback import get_recent_lessons, record_published_video
 from pipeline.manifestation_video import ACEStepUnavailable, ZeroGPUQuotaExhausted
 from pipeline.math_scripts import load_next_pending as load_next_pending_math
 from pipeline.scripts import Script, load_next_pending, mark_used
@@ -265,6 +266,8 @@ def run_track(
         privacy_status=privacy_status, dry_run=dry_run, is_short=True,
     )
     print(short_upload)
+    if not dry_run and not short_upload["video"].get("dry_run"):
+        record_published_video(track.key, short_upload["video"]["video_id"], script.id, script.title)
 
     mark_used(script_path, used_dir)
     if not dry_run:
@@ -370,6 +373,11 @@ def run_long_form_track(
         privacy_status=privacy_status, dry_run=dry_run, is_short=False,
     )
     print(long_upload)
+    if not dry_run and not long_upload["video"].get("dry_run"):
+        # same track-key ledger as the Short -- it's the same story's
+        # performance signal either way, and lessons feed back into the
+        # same story-generation prompt regardless of which cut a viewer saw.
+        record_published_video(track.key, long_upload["video"]["video_id"], script.id, script.title)
 
     mark_used(script_path, used_dir)
     if not dry_run:
@@ -423,6 +431,8 @@ def run_math_track(track: Track, dry_run: bool = False, privacy_status: str = "p
         privacy_status=privacy_status, dry_run=dry_run, is_short=True,
     )
     print(upload_result)
+    if not dry_run and not upload_result["video"].get("dry_run"):
+        record_published_video(track.key, upload_result["video"]["video_id"], script.id, script.title)
 
     mark_used(script_path, used_dir)
     if not dry_run:
@@ -483,7 +493,7 @@ def run_manifestation_track(track: Track, dry_run: bool = False, privacy_status:
 
     title_history = _load_title_history()
     print(f"[{track.key}] [1/6] Writing lyrics (Gemini, theme={theme})...")
-    lyrics_result = generate_lyrics(theme, avoid_titles=title_history)
+    lyrics_result = generate_lyrics(theme, avoid_titles=title_history, lessons=get_recent_lessons(track.key))
     lines = extract_lyric_lines(lyrics_result["lyrics"])
     print(f"[{track.key}] '{lyrics_result['title']}' — {len(lines)} sung lines")
 
@@ -534,6 +544,10 @@ def run_manifestation_track(track: Track, dry_run: bool = False, privacy_status:
     )
     print(upload_result)
     if not dry_run and not upload_result.get("dry_run"):
+        # manifestation generates lyrics live every run rather than reading
+        # a queued script, so there's no separate script.id -- the title
+        # itself is the closest thing to a stable identifier here.
+        record_published_video(track.key, upload_result["video_id"], title, title)
         try:
             set_thumbnail(upload_result["video_id"], ref_path, dry_run=False, token_path=token_path)
         except Exception as e:
