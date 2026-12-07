@@ -1,0 +1,59 @@
+{
+  "id": "the-high-atlas-loom",
+  "title": "The High Atlas Loom",
+  "description": "A mountain weaver revives a nearly lost geometric pattern despite the village elders declaring it impossible to master.",
+  "tags": [
+    "weaving",
+    "heritage",
+    "artistry",
+    "determination",
+    "culture"
+  ],
+  "character_reference": "a woman with expressive dark eyes, long black hair braided with silver rings, wearing an indigo linen tunic and a hand-dyed wool wrap",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The village elders told me the ancient star-crossing weave was cursed and too complex for modern hands. They preferred I stick to simple geometric borders.",
+      "on_screen_text": "THE WARNING",
+      "duration_hint": 14.0,
+      "visual": "close-up of rough-hewn wooden loom beams covered in intricate chalk marks, soft morning light filtering through a dusty lattice window"
+    },
+    {
+      "narration": "For three years, I studied the frayed fragments preserved in the mountain temple archives, decoding every single knot and hidden thread tension.",
+      "on_screen_text": "DECODING THE PAST",
+      "duration_hint": 14.0,
+      "visual": "medium shot of fingers gently turning brittle parchment pages filled with hand-drawn geometric symbols and color swatches"
+    },
+    {
+      "narration": "When the annual autumn textile exhibition arrived, the head weaver mocked my empty loom frame on display in the central courtyard. He assumed I had given up.",
+      "on_screen_text": "THE MOCKERY",
+      "duration_hint": 15.0,
+      "visual": "wide shot of a sun-drenched stone courtyard with colorful woven rugs hanging from wooden balconies in the background"
+    },
+    {
+      "narration": "I didn't answer his taunts. I sat down at the heavy oak frame and began passing the indigo and madder threads through the warp with blinding speed.",
+      "on_screen_text": "SEATED AT THE LOOM",
+      "duration_hint": 15.0,
+      "visual": "action shot of nimble fingers interweaving crimson and blue wool yarn rapidly across a vertical wooden loom structure"
+    },
+    {
+      "narration": "The complex star motif emerged row by row, glowing with a luminescence the village had not seen in five generations. The crowd fell completely silent.",
+      "on_screen_text": "THE PATTERN EMERGES",
+      "duration_hint": 15.0,
+      "visual": "macro shot of tightly packed woolen knots forming a sharp, luminous star pattern against a deep indigo background"
+    },
+    {
+      "narration": "The head weaver stepped forward, running his trembling fingers across the flawless tension of the border. The supposed curse was nothing more than a lack of vision.",
+      "on_screen_text": "FLAWLESS EXECUTION",
+      "duration_hint": 16.0,
+      "visual": "close-up of weathered hands touching a finished textile surface, tracing the exact geometric lines under bright daylight"
+    },
+    {
+      "narration": "I cut the final tension cord and draped the masterwork over my shoulders, stepping into my own legacy. Follow along for more stories of quiet strength.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 15.0,
+      "visual": "cinematic shot of a colorful woven blanket draped over a rustic wooden chair in a sunlit mountain interior"
+    }
+  ]
+}

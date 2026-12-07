@@ -1,0 +1,65 @@
+{
+  "id": "the-solo-trip",
+  "title": "The Solo Trip",
+  "description": "Traveling alone for the first time turns social anxiety into quiet self-reliance.",
+  "tags": [
+    "travel",
+    "independence",
+    "growth",
+    "adventure",
+    "solitude"
+  ],
+  "character_reference": "a young adult with messy wavy hair, wearing a canvas backpack and a faded utility jacket with rolled-up sleeves",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Who else gets anxious at the thought of eating at a restaurant entirely by themselves?",
+      "on_screen_text": "DINING ALONE",
+      "duration_hint": 4.3,
+      "visual": "close-up of looking down at a menu held with both hands, bustling cafe environment blurred in the background"
+    },
+    {
+      "narration": "Booking a solo weekend trip felt like a great idea until I arrived in an unfamiliar city.",
+      "on_screen_text": "UNFAMILIAR STREETS",
+      "duration_hint": 4.7,
+      "visual": "wide shot standing on a cobblestone street looking up at old architecture with a large travel backpack"
+    },
+    {
+      "narration": "For the first few hours, every pair of eyes felt like they were judging the lonely traveler.",
+      "on_screen_text": "SELF-CONSCIOUS",
+      "duration_hint": 4.5,
+      "visual": "medium shot walking through a crowded public square, looking slightly overwhelmed while clutching jacket straps"
+    },
+    {
+      "narration": "I finally sat down at a small corner cafe, ordered coffee, and opened a book.",
+      "on_screen_text": "SETTLING IN",
+      "duration_hint": 4.2,
+      "visual": "close-up of a steaming ceramic mug resting on a wooden table next to an open paperback book, warm afternoon sun"
+    },
+    {
+      "narration": "Nobody cared that I was alone. In fact, the quiet gave me space to actually breathe.",
+      "on_screen_text": "THE SHIFT",
+      "duration_hint": 4.6,
+      "visual": "relaxed facial expression looking out a large window at passing pedestrians with a gentle, content smile"
+    },
+    {
+      "narration": "By the end of the weekend, I didn't want anyone else telling me where to go next.",
+      "on_screen_text": "TOTAL FREEDOM",
+      "duration_hint": 4.4,
+      "visual": "walking confidently down a sunny street with hands in pockets, looking around with genuine curiosity"
+    },
+    {
+      "narration": "Learning to enjoy your own company is an adventure that changes everything.",
+      "on_screen_text": "FINDING YOURSELF",
+      "duration_hint": 4.3,
+      "visual": "scenic view looking out over a city skyline at sunset, golden hour light reflecting off glass windows"
+    },
+    {
+      "narration": "Follow along for more everyday stories and moments that remind you you are not alone.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.5,
+      "visual": "warm indoor setting looking directly into the camera with a friendly, relaxed smile and inviting body language"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "the-first-shift",
+  "title": "The First Shift",
+  "description": "A clumsy barista learns that mistakes are just part of the learning curve.",
+  "tags": [
+    "coffee",
+    "work",
+    "mistakes",
+    "growth",
+    "young-adult"
+  ],
+  "character_reference": "a young adult with messy blonde hair tied back in a loose bun, wearing a forest green apron over a simple grey t-shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Who else remembers the absolute terror of your very first day on a new job?",
+      "on_screen_text": "DAY ONE FEARS",
+      "duration_hint": 4.0,
+      "visual": "close-up of fingers nervously tapping against a stainless steel countertop, soft warm indoor lighting reflecting off metallic surfaces"
+    },
+    {
+      "narration": "Within five minutes of opening, I managed to spill an entire pitcher of milk across the counter.",
+      "on_screen_text": "THE SPILL",
+      "duration_hint": 4.5,
+      "visual": "action shot of white liquid splashing across a dark wooden table, motion blur on hands reacting in surprise"
+    },
+    {
+      "narration": "My face burned red as the line of waiting customers grew longer by the second.",
+      "on_screen_text": "PRESSURE RISING",
+      "duration_hint": 4.2,
+      "visual": "close-up of an embarrassed expression looking down, flushed cheeks, blurred background of a busy room"
+    },
+    {
+      "narration": "Instead of getting mad, my manager just laughed, handed me a towel, and told me it happens to everyone.",
+      "on_screen_text": "A KIND WORD",
+      "duration_hint": 5.0,
+      "visual": "two-person shot showing a reassuring smile from an older colleague offering a cloth rag across the counter"
+    },
+    {
+      "narration": "That simple laugh broke the tension. I wiped up the mess and went back to work.",
+      "on_screen_text": "BOUNCING BACK",
+      "duration_hint": 4.3,
+      "visual": "confident motion of hands expertly operating a gleaming espresso machine, steam rising into the air"
+    },
+    {
+      "narration": "By the end of the rush, I wasn't just surviving—I was actually making decent coffee.",
+      "on_screen_text": "GETTING THE RHYTHM",
+      "duration_hint": 4.8,
+      "visual": "close-up pouring steamed milk into a ceramic cup to create a simple latte art heart pattern"
+    },
+    {
+      "narration": "Perfection is overrated. Showing up and trying anyway is where the real growth happens.",
+      "on_screen_text": "PROGRESS OVER PERFECTION",
+      "duration_hint": 4.5,
+      "visual": "satisfied smile looking down at a finished drink, soft natural light streaming through a nearby window"
+    },
+    {
+      "narration": "Follow along for more everyday stories and moments that remind you you are not alone.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.5,
+      "visual": "warm indoor setting looking directly into the camera with a friendly, relaxed smile and inviting body language"
+    }
+  ]
+}

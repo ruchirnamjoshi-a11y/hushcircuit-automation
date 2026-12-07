@@ -1,0 +1,65 @@
+{
+  "id": "the-midnight-radio-host",
+  "title": "The Midnight Radio Host",
+  "description": "After losing his late-night talk show slot to automation, a veteran broadcaster makes one final unscripted confession on air.",
+  "tags": [
+    "broadcasting",
+    "voice",
+    "transition",
+    "goodbye",
+    "media"
+  ],
+  "character_reference": "a tall man in his fifties with thick graying hair, wearing a loose black cardigan over an open-collared blue shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The red 'ON AIR' bulb had glowed through three divorces, two recessions, and every sleepless night in the county.",
+      "on_screen_text": "THE RED BULB",
+      "duration_hint": 7.8,
+      "visual": "A glowing red recording studio warning sign mounted on a dark acoustic foam wall panel."
+    },
+    {
+      "narration": "Now the station manager wanted an automated playlist managed by an algorithm that never needed a cup of coffee.",
+      "on_screen_text": "AUTOMATED FUTURE",
+      "duration_hint": 7.8,
+      "visual": "A sleek silver audio mixing console covered in glowing green LED meters and sliding volume fader knobs in a dim room."
+    },
+    {
+      "narration": "He adjusted the heavy metal boom arm, pulling the vintage microphone close to lips that had spoken to the dark.",
+      "on_screen_text": "THE FINAL SHIFT",
+      "duration_hint": 7.8,
+      "visual": "A professional studio microphone mounted on a black articulated arm positioned in front of an acoustic dampening wall."
+    },
+    {
+      "narration": "Instead of playing the scheduled syndicated jazz, he simply pressed the live broadcast button and remained silent for a minute.",
+      "on_screen_text": "ONE MINUTE SILENCE",
+      "duration_hint": 8.2,
+      "visual": "A gloved finger pressing a large square illuminated broadcast switch on a heavy analog audio mixing board."
+    },
+    {
+      "narration": "Then he told the truckers, the night nurses, and the insomniacs that it was time for all of them to finally get some rest.",
+      "on_screen_text": "SPEAKING TO THE DARK",
+      "duration_hint": 8.2,
+      "visual": "Close up of a pair of large black professional studio headphones resting on top of a stack of paper radio broadcast scripts."
+    },
+    {
+      "narration": "Across the city, headlights on empty bypasses flickered as drivers listened to a voice they had trusted for decades.",
+      "on_screen_text": "MIDWEST LISTENERS",
+      "duration_hint": 7.8,
+      "visual": "Interior view of a car dashboard glowing in the dark with rain streaks sliding down the front windshield glass."
+    },
+    {
+      "narration": "He unclipped his studio badge, placed it on the master fader, and walked out into the cool morning air.",
+      "on_screen_text": "WALKING AWAY",
+      "duration_hint": 7.8,
+      "visual": "A metal security door opening outward to reveal the soft blue haze of early dawn light over an empty city street."
+    },
+    {
+      "narration": "Every voice deserves to be heard. Follow along for more stories of passionate people finding new frequencies.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.2,
+      "visual": "An old vintage radio sitting on a polished wooden nightstand next to a glowing orange dial scale in a quiet room."
+    }
+  ]
+}

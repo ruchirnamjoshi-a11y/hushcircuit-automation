@@ -1,0 +1,65 @@
+{
+  "id": "the-sketchbook",
+  "title": "The Sketchbook",
+  "description": "Sharing personal art with the world for the first time brings unexpected connection.",
+  "tags": [
+    "art",
+    "creativity",
+    "vulnerability",
+    "friends",
+    "sketchbook"
+  ],
+  "character_reference": "a quiet teenager with straight dark bob-cut hair, wearing a paint-splattered denim jacket and silver hoop earrings",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Have you ever kept a creative project completely secret because you were terrified people would hate it?",
+      "on_screen_text": "SECRET ART",
+      "duration_hint": 4.5,
+      "visual": "close-up of a leather-bound journal being tightly shut with both hands, dim bedroom lighting with fairy lights glowing softly"
+    },
+    {
+      "narration": "My sketchbook was filled with messy drawings, weird ideas, and insecurities I couldn't say out loud.",
+      "on_screen_text": "PAGES OF DOUBT",
+      "duration_hint": 4.8,
+      "visual": "flipping rapidly through paper pages covered in pencil sketches and ink doodles, macro shot with shallow focus"
+    },
+    {
+      "narration": "When my friend accidentally opened it during lunch, my stomach dropped straight to the floor.",
+      "on_screen_text": "CAUGHT IN THE ACT",
+      "duration_hint": 4.6,
+      "visual": "wide-eyed look of shock and panic, reaching out a hand to grab the book back across a wooden tabletop"
+    },
+    {
+      "narration": "Instead of laughing, she paused on a drawing I thought was completely stupid and smiled.",
+      "on_screen_text": "AN UNEXPECTED SMILE",
+      "duration_hint": 4.7,
+      "visual": "close-up of smiling eyes looking down at an open notebook page, warm afternoon sunlight casting long shadows"
+    },
+    {
+      "narration": "She told me these drawings felt real, unlike anything she saw online.",
+      "on_screen_text": "RAW AND REAL",
+      "duration_hint": 4.0,
+      "visual": "gesture of pointing at a specific drawing with an encouraging expression, cozy indoor setting"
+    },
+    {
+      "narration": "That moment changed how I saw my own work. It didn't need to be flawless to matter.",
+      "on_screen_text": "SHIFTING PERSPECTIVE",
+      "duration_hint": 4.8,
+      "visual": "holding a pencil over a fresh blank page with a thoughtful, inspired expression, soft natural lighting"
+    },
+    {
+      "narration": "Sometimes sharing your weirdest self is the exact key to finding your people.",
+      "on_screen_text": "FINDING YOUR PEOPLE",
+      "duration_hint": 4.3,
+      "visual": "two friends laughing together over an open notebook, candid moment captured in warm golden hour light"
+    },
+    {
+      "narration": "Follow along for more everyday stories and moments that remind you you are not alone.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.5,
+      "visual": "warm indoor setting looking directly into the camera with a friendly, relaxed smile and inviting body language"
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "id": "the-glasshouse-botanist",
+  "title": "The Glasshouse Botanist",
+  "description": "A self-taught horticulturist successfully revives a dormant alpine orchid species that botanical institutes abandoned as extinct.",
+  "tags": [
+    "botany",
+    "perseverance",
+    "science",
+    "nature",
+    "breakthrough"
+  ],
+  "character_reference": "a woman in her thirties with warm hazel eyes, messy curly auburn hair pinned back with a wooden twig, wearing an earth-stained canvas utility coat",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The university committee dismissed my research as amateur gardening. They said the rare alpine orchid specimen was completely dead beyond resuscitation.",
+      "on_screen_text": "THE REJECTION",
+      "duration_hint": 14.0,
+      "visual": "close-up of a stamped official rejection letter resting on a wooden potting bench cluttered with dry soil and seed packets"
+    },
+    {
+      "narration": "Instead of throwing away the withered bulb, I moved it to my basement greenhouse where I could control every single drop of mist and ray of light.",
+      "on_screen_text": "THE PRIVATE LAB",
+      "duration_hint": 14.0,
+      "visual": "medium shot of glass shelves lined with small clay pots inside a warm, humid greenhouse illuminated by pale grow lights"
+    },
+    {
+      "narration": "For eighteen months, I tracked its delicate root temperature through freezing winter nights and sweltering summer afternoons without any institutional funding.",
+      "on_screen_text": "PATIENT TENDING",
+      "duration_hint": 15.0,
+      "visual": "close-up of a digital thermometer probe pushed carefully into damp dark soil inside a small terracotta planting pot"
+    },
+    {
+      "narration": "When the head professor visited my modest greenhouse to inspect my so-called hobby, he laughed at my makeshift humidity domes.",
+      "on_screen_text": "THE VISIT",
+      "duration_hint": 13.0,
+      "visual": "over-the-shoulder view looking at clear plastic domes covering tiny green shoots on a wooden workbench under warm lamps"
+    },
+    {
+      "narration": "Just as he turned to leave, a pale green bud split open under the glass, releasing a rare, sweet fragrance across the entire room.",
+      "on_screen_text": "THE BLOOM",
+      "duration_hint": 14.0,
+      "visual": "macro shot of a translucent orchid petal unfurls slowly in bright morning sunlight, water droplets glistening on its edge"
+    },
+    {
+      "narration": "He stopped dead in his tracks and stared at the vibrant blossom in utter disbelief. Nature doesn't care about university credentials; it responds to genuine devotion.",
+      "on_screen_text": "UTTER DISBELIEF",
+      "duration_hint": 16.0,
+      "visual": "medium shot of a hand gently holding a blossoming rare flower against a blurred background of green leaves and glass panes"
+    },
+    {
+      "narration": "I adjusted the drip valve on my prized specimen and smiled at the future I grew with my own hands. Follow along for more stories of quiet strength.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 16.0,
+      "visual": "cinematic close-up of a small glass watering can tipping forward, spilling a clear crystal stream of water onto fresh green moss"
+    }
+  ]
+}

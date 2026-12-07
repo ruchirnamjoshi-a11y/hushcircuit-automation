@@ -1,0 +1,59 @@
+{
+  "id": "the-forge-and-anvil",
+  "title": "The Forge and Anvil",
+  "description": "A metalworker steps up to forge the grand bridge cables after the town's primary foundry declares the task impossible.",
+  "tags": [
+    "metallurgy",
+    "strength",
+    "industry",
+    "resilience",
+    "mastery"
+  ],
+  "character_reference": "a woman with muscular arms, soot-smudged cheeks, thick dark hair tied in a tight braid, wearing a heavy leather smock over a cotton tunic",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The senior ironmasters claimed my carbon-tempering technique was too experimental for the municipal suspension bridge project. They told me to stick to decorative gates.",
+      "on_screen_text": "THE DISMISSAL",
+      "duration_hint": 15.0,
+      "visual": "close-up of heavy iron tongs resting on a scorched wooden workbench next to scattered metal shavings and iron filings"
+    },
+    {
+      "narration": "While their massive commercial furnaces pumped out brittle iron cables that snapped under pressure trials, I spent my nights perfecting a flexible alloy balance.",
+      "on_screen_text": "THE EXPERIMENT",
+      "duration_hint": 14.0,
+      "visual": "medium shot of orange flames roaring inside a stone forge oven, casting bright light across dark iron tools hanging on a wall"
+    },
+    {
+      "narration": "When the main industrial cable snapped during the city's public stress test, the entire construction site came to a terrified standstill.",
+      "on_screen_text": "THE BREAK",
+      "duration_hint": 13.0,
+      "visual": "wide shot of a vast industrial construction yard with tall iron scaffolding silhouetted against an overcast gray sky"
+    },
+    {
+      "narration": "The lead engineer swore it would take six weeks to recast the cable at the regional factory. I rolled my sleeves up and walked straight to my private hearth.",
+      "on_screen_text": "ROLLING UP SLEEVES",
+      "duration_hint": 15.0,
+      "visual": "action shot of gloved hands pumping a heavy leather bellows lever, sending a sudden burst of white-hot sparks flying upward"
+    },
+    {
+      "narration": "With rhythmic strikes of my heavy cross-peen hammer, I folded and welded the high-tensile steel rods into a seamless, unbreakable cable.",
+      "on_screen_text": "THE HAMMER STRIKE",
+      "duration_hint": 14.0,
+      "visual": "macro shot of a glowing red-hot iron bar being flattened by a heavy steel hammer, sending glittering orange sparks splashing into the air"
+    },
+    {
+      "narration": "I hoisted the finished cable onto the tow crane and hoisted it into place. It held twice the required load without a single micro-fracture.",
+      "on_screen_text": "THE LOAD TEST",
+      "duration_hint": 14.0,
+      "visual": "close-up of a thick twisted steel cable pulling taut under immense tension, morning sun glinting sharply off its polished metal surface"
+    },
+    {
+      "narration": "The bridge stood strong because I refused to compromise on quality. Follow along for more stories of quiet strength.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 14.0,
+      "visual": "cinematic shot of a heavy iron blacksmithing hammer resting upright on a polished steel anvil surface bathed in soft warm light"
+    }
+  ]
+}

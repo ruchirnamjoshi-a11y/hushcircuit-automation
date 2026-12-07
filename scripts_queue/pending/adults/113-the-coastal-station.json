@@ -1,0 +1,65 @@
+{
+  "id": "the-coastal-station",
+  "title": "The Coastal Station",
+  "description": "A retired lighthouse keeper spends his final weekend packing up the automated weather station before the coast guard takes over.",
+  "tags": [
+    "coast",
+    "lighthouse",
+    "solitude",
+    "transition",
+    "ocean"
+  ],
+  "character_reference": "a weathered man with deep laugh lines around his eyes, a thick gray beard, and a heavy navy blue wool fisherman's sweater",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The salt air had etched every windowpane of the weather station into patterns resembling winter frost.",
+      "on_screen_text": "THE SALT WINDOW",
+      "duration_hint": 7.4,
+      "visual": "A heavy glass window pane covered in white salt crusts overlooking a turbulent gray ocean with white foam crests."
+    },
+    {
+      "narration": "For thirty-two winters, Julian had recorded barometric drops and gale warnings while the Atlantic battered the rocks.",
+      "on_screen_text": "THIRTY WINTERS",
+      "duration_hint": 7.8,
+      "visual": "A rugged granite cliff face battered by rolling green ocean waves under a dramatic stormy sky."
+    },
+    {
+      "narration": "Now a sleek satellite dish stood on the gravel terrace, making his copper weather vanes entirely obsolete.",
+      "on_screen_text": "THE SATELLITE DISH",
+      "duration_hint": 7.8,
+      "visual": "A white metal satellite dish mounted on a gray concrete balcony railing against a backdrop of open ocean."
+    },
+    {
+      "narration": "He packed his brass telescope into its wooden case, wrapping each lens in flannel like a newborn child.",
+      "on_screen_text": "PACKING THE LENS",
+      "duration_hint": 7.8,
+      "visual": "A pair of calloused hands wrapping a brass telescope barrel in a soft fold of dark gray woolen cloth."
+    },
+    {
+      "narration": "The station logs filled three shelves with ink records of storms that modern computers now predict in seconds.",
+      "on_screen_text": "THE LEATHER LOGS",
+      "duration_hint": 7.8,
+      "visual": "A row of thick black ledger books with handwritten labels sitting on a rustic wooden bookshelf."
+    },
+    {
+      "narration": "Before locking the heavy oak door for the last time, he walked out to the point to watch the gulls.",
+      "on_screen_text": "THE FINAL WALK",
+      "duration_hint": 7.4,
+      "visual": "Footprints leading across a damp sand beach toward the crashing surf during a calm late afternoon low tide."
+    },
+    {
+      "narration": "The ocean doesn't care about automation or ledgers; it simply rolls forward, endless and indifferent.",
+      "on_screen_text": "ENDLESS TIDES",
+      "duration_hint": 7.4,
+      "visual": "A wide shot of gray ocean waves rolling smoothly onto a pebbled shoreline under a pale blue evening horizon."
+    },
+    {
+      "narration": "Every ending opens a new horizon. Follow along for more stories of quiet coastal lives and new beginnings.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.2,
+      "visual": "A small wooden weather station interior with a brass barometer hanging on a whitewashed timber wall near a window."
+    }
+  ]
+}

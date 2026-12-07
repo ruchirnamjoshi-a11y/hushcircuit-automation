@@ -1,0 +1,65 @@
+{
+  "id": "the-rookie-pitch",
+  "title": "The Rookie Pitch",
+  "description": "A young designer finds their voice in a room full of experienced professionals.",
+  "tags": [
+    "career",
+    "workplace",
+    "pitch",
+    "confidence",
+    "design"
+  ],
+  "character_reference": "a young professional with neat dark hair parted to the side, wearing a crisp collarless shirt and a minimalist silver watch",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Have you ever felt like the youngest person in the room who has no idea what they're doing?",
+      "on_screen_text": "IMPOSTER SYNDROME",
+      "duration_hint": 4.5,
+      "visual": "close-up of hands nervously adjusting the cuffs of a shirt sleeve, sleek modern office interior background"
+    },
+    {
+      "narration": "It was my turn to present my design concept to the senior leadership team.",
+      "on_screen_text": "THE BIG MEETING",
+      "duration_hint": 3.9,
+      "visual": "medium shot standing in front of a large blank display screen, holding a digital tablet with trembling fingers"
+    },
+    {
+      "narration": "My voice shook on the very first sentence, and I thought I was completely bombing.",
+      "on_screen_text": "SHAKY START",
+      "duration_hint": 4.2,
+      "visual": "close-up of an anxious expression speaking into a quiet room, focused lighting on the speaker"
+    },
+    {
+      "narration": "I took a second, paused, and stopped trying to sound like someone else.",
+      "on_screen_text": "RESETTING",
+      "duration_hint": 3.8,
+      "visual": "taking a deliberate pause, closing eyes for a brief second to regain composure in front of seated colleagues"
+    },
+    {
+      "narration": "Instead of corporate buzzwords, I just explained why the project mattered to me.",
+      "on_screen_text": "SPEAKING TRUTH",
+      "duration_hint": 4.4,
+      "visual": "expressive hand gestures explaining a concept with genuine passion, bright contemporary meeting room"
+    },
+    {
+      "narration": "The room went quiet for a second before the director nodded and smiled.",
+      "on_screen_text": "THE REACTION",
+      "duration_hint": 4.0,
+      "visual": "reaction shot of an approving nod from across a polished wooden conference table, soft natural light"
+    },
+    {
+      "narration": "You don't need decades of experience to have a perspective worth listening to.",
+      "on_screen_text": "YOUR PERSPECTIVE MATTERS",
+      "duration_hint": 4.6,
+      "visual": "confident smile looking directly forward with relaxed posture, bright modern office background"
+    },
+    {
+      "narration": "Follow along for more everyday stories and moments that remind you you are not alone.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.5,
+      "visual": "warm indoor setting looking directly into the camera with a friendly, relaxed smile and inviting body language"
+    }
+  ]
+}

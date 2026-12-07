@@ -1,0 +1,59 @@
+{
+  "id": "the-midnight-score",
+  "title": "The Midnight Score",
+  "description": "A quiet archivist steps out from behind the administrative desk to perform her own concerto.",
+  "tags": [
+    "music",
+    "talent",
+    "hidden-strength",
+    "courage",
+    "debut"
+  ],
+  "character_reference": "a tall woman with sharp intelligent eyes, silver-streaked dark hair braided down her back, wearing a simple tailored emerald velvet jacket",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They assumed I was just the librarian who filed away forgotten sheet music from centuries past. They had no idea I was the one who actually wrote the missing movements.",
+      "on_screen_text": "THE ASSUMPTION",
+      "duration_hint": 15.0,
+      "visual": "close-up of old parchment pages covered in faded ink notes, warm desk lamp casting a golden glow across yellowed paper borders"
+    },
+    {
+      "narration": "Night after night, while the concert hall echoed with other people's rehearsals, I sat in the dark balcony drafting my own harmonies in secret.",
+      "on_screen_text": "SECRET CREATION",
+      "duration_hint": 14.0,
+      "visual": "wide shot of an empty grand concert hall seen from an upper balcony, row after row of dark velvet seats facing a distant shadowed stage"
+    },
+    {
+      "narration": "When the guest soloist suddenly walked out before the premiere, the conductor panicked and looked around an empty backstage. I stood up from the shadows with my violin case.",
+      "on_screen_text": "THE SUDDEN EXIT",
+      "duration_hint": 16.0,
+      "visual": "medium shot behind heavy stage curtains, looking out toward a polished wooden floor reflecting warm overhead theatrical spotlights"
+    },
+    {
+      "narration": "The stage manager laughed and told me the performance was for professionals only. I didn't argue with words; I simply opened the velvet case.",
+      "on_screen_text": "THE DISMISSAL",
+      "duration_hint": 14.0,
+      "visual": "close-up of fingers unfastening a polished brass latch on a dark leather instrument case, soft interior plush lining visible"
+    },
+    {
+      "narration": "I tucked the instrument beneath my chin and struck the opening chord so cleanly the crystal chandeliers above began to hum in sympathetic resonance.",
+      "on_screen_text": "THE FIRST NOTE",
+      "duration_hint": 15.0,
+      "visual": "close-up of a polished wooden bow touching a taut steel violin string, frozen mid-motion as vibration ripples across the grain"
+    },
+    {
+      "narration": "As the melody swelled through the cavernous hall, every critic in the front row dropped their programs in absolute shock. I played every single bar with fierce, unyielding grace.",
+      "on_screen_text": "THE REVELATION",
+      "duration_hint": 17.0,
+      "visual": "dramatic side profile of a musician closing her eyes while drawing a bow smoothly across strings under a piercing spotlight beam"
+    },
+    {
+      "narration": "The composition was mine from the first note to the last, and the stage finally belonged to me. Follow along for more stories of quiet strength.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 15.0,
+      "visual": "shot of an empty wooden music stand holding a single open score sheet illuminated by a solitary brass lamp in a quiet room"
+    }
+  ]
+}

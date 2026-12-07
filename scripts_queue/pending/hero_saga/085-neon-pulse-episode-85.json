@@ -1,0 +1,71 @@
+{
+  "id": "neon-pulse-episode-85",
+  "title": "Neon Pulse — Episode 85: The Override Trap",
+  "description": "Kael confronts the syndicate leader on the command deck only to find the master override is a devastating countdown trap.",
+  "tags": [
+    "scifi",
+    "action",
+    "hero",
+    "thriller",
+    "animation"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 85,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The syndicate leader steps away from the glowing console, leaving Kael staring at the flickering countdown timer.",
+      "on_screen_text": "THE RIVAL",
+      "duration_hint": 9.1,
+      "visual": "medium shot of a menacing armored syndicate commander smirking in a high-tech command deck, bathed in crimson alarm light, low angle camera"
+    },
+    {
+      "narration": "Amber energy surges along my sleeves as I reach for the override port, desperate to halt the reactor sequence.",
+      "on_screen_text": "POWER SURGE",
+      "duration_hint": 9.6,
+      "visual": "close up on glowing amber circuitry lighting up on dark fabric, hands trembling near a sparking metallic panel, intense dramatic lighting"
+    },
+    {
+      "narration": "A massive energy barrier slams down between us, blocking my path and shattering the bulkhead glass.",
+      "on_screen_text": "THE BARRIER",
+      "duration_hint": 9.1,
+      "visual": "wide shot of a translucent blue force field activating in a futuristic corridor, shockwaves rippling through the metallic floor"
+    },
+    {
+      "narration": "Security klaxons wail deafeningly across the orbital station as structural integrity begins to fail rapidly.",
+      "on_screen_text": "ALARM RED",
+      "duration_hint": 8.7,
+      "visual": "interior of a collapsing spacecraft bridge with sparks flying from overhead conduits, smoke billowing in the background, fast motion blur"
+    },
+    {
+      "narration": "I force my hands against the heavy blast door, channeling every ounce of current to pry it open.",
+      "on_screen_text": "FORCING ENTRY",
+      "duration_hint": 8.7,
+      "visual": "medium close up straining posture against a heavy steel door, intense facial expression, glowing energy spilling from fingertips onto the metal"
+    },
+    {
+      "narration": "Through the reinforced viewport, the leader laughs coldly and initiates the final launch sequence.",
+      "on_screen_text": "THE LAUNCH",
+      "duration_hint": 8.3,
+      "visual": "over-the-shoulder perspective looking through a cracked glass window at an escape pod launching into the dark void of space"
+    },
+    {
+      "narration": "The entire command deck violently tilts as the station enters a decaying orbital trajectory.",
+      "on_screen_text": "GRAVITY LOSS",
+      "duration_hint": 8.3,
+      "visual": "wide interior shot of consoles ripping loose from the floor in zero gravity, loose debris floating in midair, chaotic atmosphere"
+    },
+    {
+      "narration": "With seconds left on the clock, I leap toward the emergency egress hatch into the unknown.",
+      "on_screen_text": "FINAL LEAP",
+      "duration_hint": 8.3,
+      "visual": "action shot of a figure diving headfirst through an exploding airlock toward a starry abyss, dynamic perspective, flying debris"
+    },
+    {
+      "narration": "Catch what comes next by subscribing to follow the rest of Kael's journey through the cosmos.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.1,
+      "visual": "dramatic cinematic close up of starry deep space with a nebula swirling in the background, glowing ember light fading into darkness"
+    }
+  ]
+}

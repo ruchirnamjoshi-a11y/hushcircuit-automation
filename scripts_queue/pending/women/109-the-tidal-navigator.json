@@ -1,0 +1,59 @@
+{
+  "id": "the-tidal-navigator",
+  "title": "The Tidal Navigator",
+  "description": "A coastal boatwright proves her vessel design is the only one capable of surviving the rough autumn channel.",
+  "tags": [
+    "ocean",
+    "engineering",
+    "resilience",
+    "pionier",
+    "self-reliance"
+  ],
+  "character_reference": "a woman with wind-weathered skin, sun-bleached curly hair pulled back under a woolen cap, wearing a thick navy fisherman's sweater",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The veteran captains laughed when I hauled my experimental double-keel hull down to the slipway. They said a woman who builds boats in her shed couldn't possibly understand open water.",
+      "on_screen_text": "THE LAUGHTER",
+      "duration_hint": 16.0,
+      "visual": "low angle shot of a wooden boat hull resting on wooden skids, sunlight catching wet shavings scattered across dark wet sand"
+    },
+    {
+      "narration": "While they relied on heavy, traditional timber frames that cracked in the crosswinds, I tested flexible laminate structures that bent with the ocean current.",
+      "on_screen_text": "THE INNOVATION",
+      "duration_hint": 14.0,
+      "visual": "close-up of calloused hands clamping thin strips of cedar wood together with brass screws inside a sunlit coastal workshop interior"
+    },
+    {
+      "narration": "When the gale-force autumn squall struck the harbor without warning, the commercial fleet scrambled back to port in utter panic. My hull was already waiting at the mouth of the bay.",
+      "on_screen_text": "THE STORM HITS",
+      "duration_hint": 16.0,
+      "visual": "wide shot of dark gray ocean waves crashing against jagged black rocks under heavy, low-hanging storm clouds on the horizon"
+    },
+    {
+      "narration": "The harbor master screamed through a megaphone that I would capsize within the first hundred yards. I didn't look back; I cast off the mooring lines alone.",
+      "on_screen_text": "CASTING OFF",
+      "duration_hint": 14.0,
+      "visual": "medium shot of weathered hemp ropes sliding quickly across a polished wooden bollard as ocean spray kicks up into the air"
+    },
+    {
+      "narration": "My boat didn't fight the towering waves; it rode their crests with incredible balance, flexing seamlessly through the white water where heavier vessels broke apart.",
+      "on_screen_text": "RIDING THE SWELL",
+      "duration_hint": 15.0,
+      "visual": "action shot of a sleek wooden bow cutting cleanly through a foaming green wave, water splashing outward in sparkling droplets"
+    },
+    {
+      "narration": "By the time I guided the vessel safely back to the slipway, the harbor master stood on the dock with his mouth wide open. Innovation had finally outpaced tradition.",
+      "on_screen_text": "THE RETURN",
+      "duration_hint": 16.0,
+      "visual": "over-the-shoulder view looking down from a wooden deck toward an amazed observer standing on a rain-slicked concrete pier"
+    },
+    {
+      "narration": "I secured the bowline and turned toward the horizon, ready to build the next fleet. Follow along for more stories of quiet strength.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 14.0,
+      "visual": "close-up of a brass compass resting on a weathered chart table inside a sunlit coastal cabin overlooking the open sea"
+    }
+  ]
+}

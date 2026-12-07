@@ -1,0 +1,71 @@
+{
+  "id": "neon-pulse-ep-83",
+  "title": "Neon Pulse — Episode 83: Ascent to the Void",
+  "description": "Kael breaches the orbital supply shuttle to stop the syndicates ultimate launch.",
+  "tags": [
+    "action",
+    "scifi",
+    "hero",
+    "cyberpunk",
+    "thriller"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 83,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The launch pad trembles under the weight of the massive ascent vehicle, its exhaust plumes painting the night sky in searing orange. I clamp my magnetic boots onto the outer maintenance hull just as the automated clamps release.",
+      "on_screen_text": "THE LAUNCH PAD",
+      "duration_hint": 10.0,
+      "visual": "Low angle shot of a massive rocket lifting off from a dark concrete launch pad, glowing exhaust fire illuminating heavy industrial scaffolding and billows of white steam, hyper-detailed cyberpunk aesthetic."
+    },
+    {
+      "narration": "Atmospheric pressure screams against the metal skin of the shuttle as we punch through the stratosphere. My amber circuitry flares in response to the freezing vacuum, absorbing the kinetic shockwaves.",
+      "on_screen_text": "BREAKING THE ATMOSPHERE",
+      "duration_hint": 9.5,
+      "visual": "Close up of glowing amber patterns pulsing intensely on a dark tactical sleeve against the backdrop of a violently shaking rocket hull, bright blue atmospheric friction fading into the blackness of space."
+    },
+    {
+      "narration": "Gravity fades into weightlessness the moment we enter orbit, and I pull myself toward the emergency maintenance hatch. The locking mechanism is heavily encrypted, demanding an immediate bypass.",
+      "on_screen_text": "ORBITAL BREACH",
+      "duration_hint": 9.0,
+      "visual": "Zero gravity interior view of a sleek metallic airlock corridor, floating dust motes caught in emergency red lighting, a hand reaching out toward a glowing digital security panel."
+    },
+    {
+      "narration": "Sparks shower from the interface console as my tactical interface forces the heavy bulkhead open. Cold, recycled air rushes past my face into the dim cargo bay beyond.",
+      "on_screen_text": "FORCING THE HATCH",
+      "duration_hint": 8.5,
+      "visual": "Medium shot of glowing blue sparks flying from a digital control panel on a heavy steel door, illuminating dark industrial walls in a cramped spaceship hallway."
+    },
+    {
+      "narration": "Rows of heavy containment pods line the cavernous cargo hold, all wired directly into the ships central navigation core. The star map data I downloaded earlier pulses in my mind, confirming the worst.",
+      "on_screen_text": "THE CARGO HOLD",
+      "duration_hint": 9.5,
+      "visual": "Wide interior shot of a massive, dimly lit spaceship cargo bay filled with towering rows of metallic cylindrical pods, casting long shadows under cold fluorescent overhead strips."
+    },
+    {
+      "narration": "Heavy mechanical footsteps echo from the catwalk above, breaking the eerie silence of the empty vessel. Security drones drop from the ceiling compartments with their targeting lasers locked directly on me.",
+      "on_screen_text": "AMBUSH IN ORBIT",
+      "duration_hint": 9.5,
+      "visual": "A sleek spherical combat drone descending from a high ceiling on a metallic cable, projecting sharp crimson targeting laser beams downward into a dark cargo corridor."
+    },
+    {
+      "narration": "Before the drones can open fire, I channel the surplus energy from my jacket directly into the deck plating. An electromagnetic pulse cascades outward, instantly blinding their optical sensors.",
+      "on_screen_text": "PULSE DISCHARGE",
+      "duration_hint": 9.0,
+      "visual": "A brilliant expanding shockwave of blue electrical energy bursting across a dark metallic floor, sending small mechanical parts scattering into the air in zero gravity."
+    },
+    {
+      "narration": "The main command deck lies just beyond the final security bulkhead, where the ships pilot prepares to execute the final protocol. If I dont stop them now, the coordinates will be locked forever.",
+      "on_screen_text": "THE FINAL GATE",
+      "duration_hint": 9.5,
+      "visual": "A massive circular blast door with thick locking mechanisms and glowing warning lights, viewed from the end of a long, metallic, neon-lit corridor."
+    },
+    {
+      "narration": "The battle for the orbital shuttle is only just beginning, and the true enemy is waiting behind the final door. Follow along for more of the story as the countdown continues.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.0,
+      "visual": "Cinematic medium close up of intense determination on a young mans face, glowing amber reflections flickering in his eyes against a dark, technologically advanced background."
+    }
+  ]
+}

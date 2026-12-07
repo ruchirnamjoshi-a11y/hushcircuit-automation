@@ -1,0 +1,65 @@
+{
+  "id": "the-balcony-orchard",
+  "title": "The Balcony Orchard",
+  "description": "After a sudden medical scare, a lifelong workaholic transforms his high-rise apartment balcony into a stubborn fruit grove.",
+  "tags": [
+    "health scare",
+    "second chance",
+    "nature",
+    "healing",
+    "patience"
+  ],
+  "character_reference": "a stout man in his late forties with a salt-and-pepper beard, wearing a plaid flannel shirt with rolled-up sleeves",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The doctor didn't use medical jargon; he simply told Daniel to stop waiting for retirement to start living.",
+      "on_screen_text": "THE DOCTOR SAYS",
+      "duration_hint": 7.4,
+      "visual": "A stark white examination room interior with a steel chart holder mounted on a clean beige wall beside a closed wooden door."
+    },
+    {
+      "narration": "For forty-five years, his lungs had breathed nothing but copier toner, stale coffee, and deadline panic.",
+      "on_screen_text": "DECADES OF STRESS",
+      "duration_hint": 7.4,
+      "visual": "A dark office room illuminated only by the harsh blue glow of a computer monitor displaying endless columns of financial charts."
+    },
+    {
+      "narration": "He bought three dwarf apple trees and hauled them up six flights of stairs because the elevator was perpetually broken.",
+      "on_screen_text": "SIX FLIGHTS UP",
+      "duration_hint": 7.8,
+      "visual": "A narrow stairwell with concrete steps where a large dark plastic pot containing a small green sapling sits waiting on a landing."
+    },
+    {
+      "narration": "The neighbors thought he was eccentric, watering dirt pots in the sky while the city below rushed through its frantic day.",
+      "on_screen_text": "NEIGHBORS WATCHING",
+      "duration_hint": 7.8,
+      "visual": "A high-rise concrete balcony railing overlooking distant rooftops under an overcast gray afternoon sky."
+    },
+    {
+      "narration": "Dirt got under his fingernails—real dirt, dark and rich, shipped in bags from a nursery three towns away.",
+      "on_screen_text": "RICH EARTH",
+      "duration_hint": 7.0,
+      "visual": "A pair of calloused hands pressing dark, moist potting soil firmly around the base of a tender green root system."
+    },
+    {
+      "narration": "When the first fragile blossom opened in the spring wind, he realized he hadn't noticed a season change in a decade.",
+      "on_screen_text": "THE FIRST BLOOM",
+      "duration_hint": 7.8,
+      "visual": "Macro shot of a single pale pink apple blossom unfurling against a backdrop of distant urban brick apartment walls."
+    },
+    {
+      "narration": "Growth takes the time it takes, refusing to be hurried by corporate memos or impatient ambitions.",
+      "on_screen_text": "SLOW GROWTH",
+      "duration_hint": 7.0,
+      "visual": "A small green watering can pouring a gentle stream of crystal clear water onto dark soil inside a terracotta plant container."
+    },
+    {
+      "narration": "Every small seed is a promise of tomorrow. Follow along for more stories of quiet recovery and fresh starts.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.2,
+      "visual": "A wooden railing covered in small potted green plants with soft morning sunlight filtering through translucent sheer curtains."
+    }
+  ]
+}

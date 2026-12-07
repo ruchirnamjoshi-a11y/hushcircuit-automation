@@ -1,0 +1,65 @@
+{
+  "id": "the-last-bus-out",
+  "title": "The Last Bus Out",
+  "description": "Two estranged siblings meet by chance at a desolate rural bus stop on the anniversary of their mother's passing.",
+  "tags": [
+    "family",
+    "grief",
+    "reconciliation",
+    "rural",
+    "memories"
+  ],
+  "character_reference": "a woman in her early fifties with auburn hair pulled back in a loose bun, wearing a dark green wool coat and a knitted scarf",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The departure board clicked over with a sound like a dry bone snapping in the cold wind.",
+      "on_screen_text": "THE RURAL TERMINAL",
+      "duration_hint": 7.4,
+      "visual": "A weathered wooden bus shelter bench standing beside an empty country highway under a vast gray twilight sky."
+    },
+    {
+      "narration": "She hadn't spoken to her brother since the funeral five years ago, back when grief felt like a contest of endurance.",
+      "on_screen_text": "FIVE YEARS SILENT",
+      "duration_hint": 7.8,
+      "visual": "A frosted glass windowpane covered in tiny water droplets reflecting the blurred orange glow of a distant streetlamp."
+    },
+    {
+      "narration": "He was sitting on the wooden bench, smoking a cigarette he rolled himself with trembling fingers.",
+      "on_screen_text": "THE WAITING BENCH",
+      "duration_hint": 7.4,
+      "visual": "A weathered green metal shelter post next to a rusted corrugated tin wall with peeling white paint flakes."
+    },
+    {
+      "narration": "Neither of them mentioned the weather or the missed calls or the lawyers who divided the family farm.",
+      "on_screen_text": "UNSPOKEN WORDS",
+      "duration_hint": 7.4,
+      "visual": "Two pairs of worn leather boots standing on cracked grey concrete pavement a few feet apart from one another."
+    },
+    {
+      "narration": "Instead, he pulled a bruised orange from his pocket and split it cleanly down the middle with his pocketknife.",
+      "on_screen_text": "THE SHARED FRUIT",
+      "duration_hint": 7.8,
+      "visual": "Close up of a silver pocketknife blade slicing through the thick peel of a bright orange citrus fruit on a weathered wooden plank."
+    },
+    {
+      "narration": "The citrus scent cut through the exhaust fumes, reminding them both of Sunday mornings in the old kitchen.",
+      "on_screen_text": "OLD MEMORIES",
+      "duration_hint": 7.4,
+      "visual": "A pair of hands holding two freshly peeled orange segments against the dark fabric of a wool coat sleeve."
+    },
+    {
+      "narration": "When the headlights of the evening coach swept across the gravel, they stood up together without a word of argument.",
+      "on_screen_text": "THE COACH ARRIVES",
+      "duration_hint": 7.8,
+      "visual": "Bright yellow vehicle headlights cutting through thick evening mist across a deserted gravel parking lot."
+    },
+    {
+      "narration": "Some bridges rebuild themselves in silence. Follow along for more stories of healing families and unexpected reunions.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.2,
+      "visual": "Two steaming ceramic mugs resting side by side on a rustic wooden tabletop inside a warm country kitchen."
+    }
+  ]
+}

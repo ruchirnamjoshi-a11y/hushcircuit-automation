@@ -1,0 +1,59 @@
+{
+  "id": "the-high-ridge-painter",
+  "title": "The High Ridge Painter",
+  "description": "A landscape painter scales an unmapped mountain ridge to capture the light before the autumn storm hits.",
+  "tags": [
+    "painting",
+    "adventure",
+    "solitude",
+    "courage",
+    "art"
+  ],
+  "character_reference": "a woman with sharp adventurous features, ash-blonde hair tied back in a messy ponytail, wearing a worn canvas field jacket and a leather-strap satchel",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The gallery critics told me my alpine canvases were too raw and untamed for sophisticated city buyers. They wanted quiet studio florals instead.",
+      "on_screen_text": "THE CRITICISM",
+      "duration_hint": 14.0,
+      "visual": "close-up of an artist's palette smeared with thick dollops of oil paint, primary colors mixing under harsh indoor studio lighting"
+    },
+    {
+      "narration": "Instead of softening my brushwork to please their tastes, I packed my easel and climbed higher into the jagged granite peaks where the true weather lived.",
+      "on_screen_text": "THE ASCENT",
+      "duration_hint": 15.0,
+      "visual": "medium shot of a lone hiker carrying a wooden backpack frame across a steep rocky ridge under a dramatic sweeping sky"
+    },
+    {
+      "narration": "An incoming autumn blizzard rolled over the ridge line with terrifying speed, forcing every other climber to turn back down the trail.",
+      "on_screen_text": "THE BLIZZARD",
+      "duration_hint": 13.0,
+      "visual": "wide shot of dark swirling storm clouds rushing over jagged mountain peaks, casting deep shadows across the rocky alpine tundra"
+    },
+    {
+      "narration": "I planted my heavy wooden easel deep into the freezing gravel and locked the legs against the roaring wind gusts.",
+      "on_screen_text": "PLANTING THE EASEL",
+      "duration_hint": 13.0,
+      "visual": "close-up of hands driving wooden tripod spikes firmly into wet alpine dirt amidst scattered gray pebbles and mountain grass"
+    },
+    {
+      "narration": "With thick, sweeping knife strokes, I captured the electric blue light of the storm hitting the glacier before whiteout conditions blinded the view.",
+      "on_screen_text": "THE CAPTURE",
+      "duration_hint": 15.0,
+      "visual": "action shot of a palette knife dragging vibrant cobalt blue and titanium white paint rapidly across a stretched linen canvas"
+    },
+    {
+      "narration": "When I brought the finished canvas down to the city gallery, the critics stood frozen in front of the storm painting, speechless at its raw power.",
+      "on_screen_text": "THE REVEAL",
+      "duration_hint": 15.0,
+      "visual": "over-the-shoulder perspective looking at an awe-struck viewer staring at a dramatic landscape painting mounted on a white gallery wall"
+    },
+    {
+      "narration": "I painted the world as it truly is, not as comfort demanded. Follow along for more stories of quiet strength.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 14.0,
+      "visual": "cinematic close-up of a wooden paintbrush resting across the edge of a clean white porcelain palette bathed in warm indoor light"
+    }
+  ]
+}

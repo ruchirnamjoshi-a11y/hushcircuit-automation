@@ -1,0 +1,65 @@
+{
+  "id": "the-overtime-canvas",
+  "title": "The Overtime Canvas",
+  "description": "A corporate accountant who spent thirty years painting landscapes in secret finally displays his work in a public cafe.",
+  "tags": [
+    "art",
+    "secret passion",
+    "late bloomers",
+    "courage",
+    "hobby"
+  ],
+  "character_reference": "a slender middle-aged man with round wire glasses, a paint-splattered denim apron over a white shirt, and gentle eyes",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The attic smelled of linseed oil, turpentine, and thirty years of paintings hidden behind winter storage boxes.",
+      "on_screen_text": "THE HIDDEN ATTIC",
+      "duration_hint": 7.8,
+      "visual": "A dusty wooden attic space illuminated by a single sunbeam slanting across stacked wooden painting frames and drop cloths."
+    },
+    {
+      "narration": "By day, Arthur balanced corporate ledgers down to the final penny to keep his family safe and secure.",
+      "on_screen_text": "BALANCING NUMBERS",
+      "duration_hint": 7.4,
+      "visual": "A wooden desk covered in black ink ledgers, a mechanical pencil, and a stack of calculator receipt rolls."
+    },
+    {
+      "narration": "By night, under a single adjustable bulb, he captured the wild amber light of empty rural highways.",
+      "on_screen_text": "MIDNIGHT PAINTER",
+      "duration_hint": 7.4,
+      "visual": "An artist's wooden easel holding a canvas depicting an oil painting of a misty rural tree line at dusk."
+    },
+    {
+      "narration": "His wife found the stack behind the old suitcases while looking for holiday decorations in November.",
+      "on_screen_text": "THE DISCOVERY",
+      "duration_hint": 7.4,
+      "visual": "A pair of hands gently pulling a framed canvas painting out from between two dark leather suitcases."
+    },
+    {
+      "narration": "She didn't ask why he kept them secret; she simply called the corner bookstore and booked the back wall.",
+      "on_screen_text": "THE BOOKSTORE WALL",
+      "duration_hint": 7.8,
+      "visual": "A warm indoor cafe wall made of exposed red brick with wooden picture hanging rails installed near the ceiling."
+    },
+    {
+      "narration": "On opening evening, strangers stood before his canvas of the misty valley, nodding with genuine understanding.",
+      "on_screen_text": "FIRST VIEWERS",
+      "duration_hint": 7.8,
+      "visual": "Silhouettes of people standing in a warm gallery space looking toward an illuminated oil painting on a brick wall."
+    },
+    {
+      "narration": "He watched from the corner, holding a paper cup of tepid tea, realizing his secret life was finally breathing.",
+      "on_screen_text": "BREATHING FREE",
+      "duration_hint": 7.8,
+      "visual": "Close up of an elderly hand holding a white paper coffee cup with steam rising against a dark blurred background."
+    },
+    {
+      "narration": "It is never too late to share your true colors. Follow along for more stories of hidden dreams brought to light.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.2,
+      "visual": "A wooden artist palette smeared with bright blobs of oil paint resting beside a row of fine bristle brushes."
+    }
+  ]
+}

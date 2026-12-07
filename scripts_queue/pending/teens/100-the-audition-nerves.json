@@ -1,0 +1,65 @@
+{
+  "id": "the-audition-nerves",
+  "title": "The Audition Nerves",
+  "description": "A young actor overcomes stage fright before stepping into the spotlight.",
+  "tags": [
+    "acting",
+    "anxiety",
+    "drama",
+    "theater",
+    "confidence"
+  ],
+  "character_reference": "a tall teenager with curly dark hair, wearing an oversized thrift store sweater and round wire-rimmed glasses",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Have you ever felt your heart beating so fast you thought everyone in the room could hear it? That was me standing backstage.",
+      "on_screen_text": "BACKSTAGE PANIC",
+      "duration_hint": 5.2,
+      "visual": "close-up of hands trembling while clutching a crumpled paper script, shallow depth of field, dim backstage lighting with warm amber spotlights blurring in the background"
+    },
+    {
+      "narration": "The monologue I had practiced for weeks suddenly vanished from my mind. Every single word was just gone.",
+      "on_screen_text": "TOTAL BLANK",
+      "duration_hint": 4.8,
+      "visual": "medium shot looking up at a worried expression, biting lower lip, eyes wide with panic against a dark backdrop of heavy stage curtains"
+    },
+    {
+      "narration": "I wanted to turn around, walk out the back door, and never look at a stage again.",
+      "on_screen_text": "THE URGE TO RUN",
+      "duration_hint": 4.3,
+      "visual": "over-the-shoulder view pointing toward a glowing exit sign at the end of a long, dark hallway with polished wooden floors"
+    },
+    {
+      "narration": "Then I took one deep breath and remembered why I started this in the first place. It wasn't about perfection.",
+      "on_screen_text": "DEEP BREATH",
+      "duration_hint": 4.8,
+      "visual": "profile shot of closed eyes inhaling deeply, chest rising, calm determination replacing panic, soft side lighting highlighting facial features"
+    },
+    {
+      "narration": "My name was called over the loudspeaker. There was no hiding anymore.",
+      "on_screen_text": "THE CALL",
+      "duration_hint": 3.5,
+      "visual": "low angle shot looking toward a bright doorway framing a stage, dust motes floating in a beam of intense white light"
+    },
+    {
+      "narration": "I stepped past the heavy curtains and felt the heat of the stage lights hit my face.",
+      "on_screen_text": "STEPPING OUT",
+      "duration_hint": 4.0,
+      "visual": "wide shot of a solitary figure walking onto a vast wooden stage facing an empty auditorium filled with rows of empty seats"
+    },
+    {
+      "narration": "The words came back, not like a memorized speech, but like my own voice speaking out loud for the first time.",
+      "on_screen_text": "FINDING MY VOICE",
+      "duration_hint": 5.0,
+      "visual": "medium close-up of expressive hand gestures and an open, confident facial expression delivering lines with genuine emotion"
+    },
+    {
+      "narration": "Follow along for more everyday stories and moments that remind you you are not alone.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.5,
+      "visual": "warm indoor setting looking directly into the camera with a friendly, relaxed smile and inviting body language"
+    }
+  ]
+}

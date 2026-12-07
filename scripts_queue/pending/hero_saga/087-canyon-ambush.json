@@ -1,0 +1,71 @@
+{
+  "id": "canyon-ambush",
+  "title": "Neon Pulse — Episode 87: Canyon Ambush",
+  "description": "Kael faces syndicate ground extraction units in a harrowing canyon survival fight.",
+  "tags": [
+    "action",
+    "scifi",
+    "hero",
+    "survival",
+    "chase"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 87,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Smoke clears from the twisted wreckage as heavy boots crunch against the scorched canyon gravel. They found me faster than expected.",
+      "on_screen_text": "CRASH SITE DISCOVERY",
+      "duration_hint": 10.0,
+      "visual": "Low angle cinematic shot of armored troopers emerging from thick white smoke amidst burning metallic debris inside a narrow rocky canyon"
+    },
+    {
+      "narration": "I press my back against the jagged stone wall, feeling the amber circuits on my sleeves pulse in time with my racing heart.",
+      "on_screen_text": "HUNTED IN THE DARK",
+      "duration_hint": 10.0,
+      "visual": "Medium close up of a tense fugitive pressed tightly against a dark sheer cliff face with faint yellow light glowing from garment sleeves"
+    },
+    {
+      "narration": "A plasma blast scorches the rock inches from my head, showering sharp stone fragments across my shoulders.",
+      "on_screen_text": "CLOSE CALL",
+      "duration_hint": 9.0,
+      "visual": "Dynamic action shot of glowing orange energy bolt striking dark stone wall while rocky debris explodes outward toward the camera"
+    },
+    {
+      "narration": "There is no time to think about the long odds or the brutal reentry. I have to push past this patrol to reach the high ridge.",
+      "on_screen_text": "NO OTHER WAY",
+      "duration_hint": 10.0,
+      "visual": "Over the shoulder view looking up steep natural stone switchbacks leading toward a bright sliver of sky between canyon walls"
+    },
+    {
+      "narration": "Reaching out toward the nearest pursuer, I channel the residual core energy directly through my fingertips.",
+      "on_screen_text": "POWER UNLEASHED",
+      "duration_hint": 9.0,
+      "visual": "Close up profile of hands glowing with intense amber light as streams of bright energy arc outward toward an unseen target"
+    },
+    {
+      "narration": "A blinding wave of kinetic force knocks the lead enforcer backward, sending his heavy rifle clattering onto the dirt.",
+      "on_screen_text": "SHOCKWAVE STRIKE",
+      "duration_hint": 9.0,
+      "visual": "Wide shot of armored enemy soldier flying backward through dusty air as a ripple of distortion expands across the canyon floor"
+    },
+    {
+      "narration": "I break into a desperate sprint up the incline, scrambling past fallen boulders as alarms echo below.",
+      "on_screen_text": "THE ASCENT",
+      "duration_hint": 9.0,
+      "visual": "Action tracking shot of a runner scrambling up a steep dusty slope strewn with massive gray boulders under harsh daylight"
+    },
+    {
+      "narration": "At the top of the ridge, a massive blockade drone hums to life, blocking the only viable escape route off the planet.",
+      "on_screen_text": "FINAL BARRIER",
+      "duration_hint": 10.0,
+      "visual": "Wide cinematic view of a menacing hovering mechanical sentinel drone blocking a narrow mountain pass with glowing red sensors"
+    },
+    {
+      "narration": "Follow along for more of Kael's harrowing journey as the Neon Pulse saga continues.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.0,
+      "visual": "Dramatic close up portrait of a determined fugitive looking directly at camera with glowing ambient light reflecting in eyes"
+    }
+  ]
+}

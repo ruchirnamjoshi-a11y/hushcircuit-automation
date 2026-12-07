@@ -1,0 +1,65 @@
+{
+  "id": "neon-pulse-chapter-eighty-six",
+  "title": "Neon Pulse — Episode 86: Void Descent",
+  "description": "After a desperate leap from a collapsing space station, Kael plunges through the upper atmosphere.",
+  "tags": [
+    "action",
+    "sci-fi",
+    "superhero",
+    "survival",
+    "space"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 86,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Freefalling through the violent upper atmosphere, the heat shield of my jacket crackles under intense pressure. Below me, the glowing city lights of the lower sector rush upward with terrifying speed.",
+      "on_screen_text": "ATMOSPHERIC DIVE",
+      "duration_hint": 12.0,
+      "visual": "A tall, lean man with messy dark hair plummeting headfirst through burning orange atmospheric reentry, glowing amber lines tracing a protective energy field across his charcoal jacket, low angle looking up at the glowing sky, cinematic motion blur, dramatic tension, photorealistic sci-fi style, rich detail."
+    },
+    {
+      "narration": "The syndicate escape pod streaks past my left shoulder, locked onto my coordinates. They aren't going to let me walk away from what I saw on that command deck.",
+      "on_screen_text": "PURSUIT VECTOR",
+      "duration_hint": 11.0,
+      "visual": "A sleek silver escape pod with red thruster trails diving steeply through dark clouds, banking aggressively toward a falling silhouette in the distance, dramatic side lighting, high contrast, intense motion blur, gritty sci-fi action aesthetic."
+    },
+    {
+      "narration": "I channel the ambient energy from the glowing circuits on my sleeves into my boots, hard-shifting my trajectory toward a jagged mountain ridge far below.",
+      "on_screen_text": "COURSE CORRECTION",
+      "duration_hint": 11.0,
+      "visual": "Close-up of a man gripping his boots as blinding amber light surges from his sleeves, twisting his body sharply in mid-air to evade an incoming missile streak, dramatic dusk lighting, low angle shot, highly detailed tactical gear textures."
+    },
+    {
+      "narration": "Impact is seconds away. I brace myself against the crushing G-forces as the rugged canyon floor looms larger and larger in my visor.",
+      "on_screen_text": "IMMINENT IMPACT",
+      "duration_hint": 10.0,
+      "visual": "Extreme close-up of a man's determined face reflecting flashing amber light, teeth clenched against massive wind resistance, dark storm clouds swirling around, dramatic cinematic lighting, hyper-realistic."
+    },
+    {
+      "narration": "The shockwave tears through the canyon rock, sending up a massive cloud of dust and debris. Silence follows, heavy and absolute.",
+      "on_screen_text": "CRATER FLOOR",
+      "duration_hint": 10.0,
+      "visual": "A massive smoking crater torn into a dark rocky canyon floor, glowing amber embers drifting upward through billowing dust clouds, wide overhead shot, moody atmospheric fog, highly detailed terrain."
+    },
+    {
+      "narration": "I push myself up from the rubble, my breath ragged and my armor sparking. But the sound of heavy treads approaching through the fog tells me I am far from safe.",
+      "on_screen_text": "UNWANTED COMPANY",
+      "duration_hint": 12.0,
+      "visual": "A man slowly kneeling and pushing himself up from a pile of shattered gray stone, one hand glowing with faint amber energy, thick rolling mist obscuring the background, moody cinematic lighting, gritty realism."
+    },
+    {
+      "narration": "Heavy metallic footsteps echo from the surrounding cliffs. The syndicate's ground extraction unit has found my exact landing site.",
+      "on_screen_text": "SURROUNDED",
+      "duration_hint": 10.0,
+      "visual": "Silhouette of a man standing defensively amidst jagged boulders as several piercing blue searchlight beams sweep down from unseen cliffs above, dramatic shadows, moody atmospheric haze, cinematic tension."
+    },
+    {
+      "narration": "If you want to see how I fight my way out of this trap, follow along for more of the journey.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.0,
+      "visual": "A man standing resolute in the center of a dark canyon, raising both arms as bright amber circuits flare into blinding illumination, dramatic backlighting, epic heroic pose, highly detailed textures."
+    }
+  ]
+}

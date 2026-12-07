@@ -1,0 +1,65 @@
+{
+  "id": "the-long-run",
+  "title": "The Long Run",
+  "description": "Pushing past physical limits reveals mental strength you didn't know you had.",
+  "tags": [
+    "running",
+    "sport",
+    "endurance",
+    "perseverance",
+    "fitness"
+  ],
+  "character_reference": "an athletic young adult with short braided dark hair, wearing a breathable running top and a sleek digital sports watch",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Who else has signed up for a challenge on a whim, only to regret it halfway through?",
+      "on_screen_text": "BIG AMBITIONS",
+      "duration_hint": 4.3,
+      "visual": "close-up of looking down at a running watch display while breathing heavily, outdoor park setting with green trees"
+    },
+    {
+      "narration": "By mile four of my first long distance run, every muscle in my legs was screaming to quit.",
+      "on_screen_text": "HITTING THE WALL",
+      "duration_hint": 4.8,
+      "visual": "medium tracking shot of heavy footsteps hitting a paved park path, strained expression, morning sunlight"
+    },
+    {
+      "narration": "I wanted to slow down to a walk and pretend the workout was over.",
+      "on_screen_text": "THE URGE TO QUIT",
+      "duration_hint": 3.8,
+      "visual": "side profile of looking ahead down a long winding path with shoulders slumped in exhaustion"
+    },
+    {
+      "narration": "Instead of stopping, I focused on my breathing. One step at a time, keeping a steady rhythm.",
+      "on_screen_text": "FINDING A RHYTHM",
+      "duration_hint": 4.6,
+      "visual": "close-up of determined eyes focused straight ahead, relaxed jaw, hair blowing slightly in the breeze"
+    },
+    {
+      "narration": "The heavy fatigue started to fade, replaced by a strange sense of floating momentum.",
+      "on_screen_text": "SECOND WIND",
+      "duration_hint": 4.2,
+      "visual": "wide dynamic shot running across a scenic bridge with morning light reflecting off water below"
+    },
+    {
+      "narration": "Crossing that finish line wasn't about winning a medal; it was proving I could keep going.",
+      "on_screen_text": "CROSSING THE LINE",
+      "duration_hint": 4.7,
+      "visual": "arms raised in triumph as a finish line is crossed, bright daylight, authentic smile of accomplishment"
+    },
+    {
+      "narration": "Our limits are usually just stories we tell ourselves until we decide to rewrite them.",
+      "on_screen_text": "REWRITING LIMITS",
+      "duration_hint": 4.5,
+      "visual": "resting hands on knees while catching breath with a proud, fulfilled expression, soft morning glow"
+    },
+    {
+      "narration": "Follow along for more everyday stories and moments that remind you you are not alone.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.5,
+      "visual": "warm indoor setting looking directly into the camera with a friendly, relaxed smile and inviting body language"
+    }
+  ]
+}

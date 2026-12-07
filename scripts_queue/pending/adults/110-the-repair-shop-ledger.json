@@ -1,0 +1,65 @@
+{
+  "id": "the-repair-shop-ledger",
+  "title": "The Repair Shop Ledger",
+  "description": "An aging clockmaker faces the reality of closing his downtown storefront while returning a treasured heirloom to its rightful descendant.",
+  "tags": [
+    "craftsmanship",
+    "time",
+    "legacy",
+    "small town",
+    "retirement"
+  ],
+  "character_reference": "an elderly man with a neat white beard, round spectacles perched on his nose, and a blue cotton shop apron stained with oil",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The ticking was no longer a comfort; it was simply a loud reminder that inventory outlasts the men who mend it.",
+      "on_screen_text": "THE TICKING WALL",
+      "duration_hint": 7.8,
+      "visual": "A workshop wall crowded with dozens of swinging pendulum clocks of various shapes and sizes ticking in unison."
+    },
+    {
+      "narration": "For forty years, Thomas had kept the town's heart beating on time, gear by tiny brass gear.",
+      "on_screen_text": "FORTY YEARS",
+      "duration_hint": 7.0,
+      "visual": "A workbench covered in tiny brass watch gears, tweezers, and a jeweler's magnifying loupe resting near a green desk lamp."
+    },
+    {
+      "narration": "At the back of the bottom drawer sat a silver pocket watch left behind during the winter of nineteen-eighty-two.",
+      "on_screen_text": "THE LOST WATCH",
+      "duration_hint": 7.8,
+      "visual": "An open wooden drawer interior lined with faded green felt holding a tarnished silver pocket watch with an engraved case lid."
+    },
+    {
+      "narration": "The customer had never returned, and the phone number on the yellowed ticket was missing its final digit.",
+      "on_screen_text": "THE UNCLAIMED TICKET",
+      "duration_hint": 7.4,
+      "visual": "A torn yellow paper receipt covered in handwritten numbers and ink smudges resting beside a brass gear wheel."
+    },
+    {
+      "narration": "He cleaned the balance wheel with a drop of fine oil until the delicate mechanism sprang back to steady life.",
+      "on_screen_text": "RESTORED MOVEMENT",
+      "duration_hint": 7.8,
+      "visual": "Macro view of fine steel tweezers adjusting a microscopic watch hairspring inside a bright circle of focused magnification light."
+    },
+    {
+      "narration": "When a young woman walked in asking about her grandfather's lost timepiece, Thomas smiled and reached for the drawer.",
+      "on_screen_text": "THE GRANDDAUGHTER",
+      "duration_hint": 7.8,
+      "visual": "A wooden counter top where an elderly hand places a polished silver pocket watch beside a leather handbag."
+    },
+    {
+      "narration": "He closed the ledger for the final time, locking the front door as the evening bell chimed across the empty square.",
+      "on_screen_text": "THE FINAL LOCK",
+      "duration_hint": 7.8,
+      "visual": "A brass key turning firmly inside a heavy mortise lock set into a dark wooden front entrance door."
+    },
+    {
+      "narration": "Every craft leaves its mark on the world. Follow along for more stories of heritage and quiet mastery.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.2,
+      "visual": "A warm wooden workbench illuminated by a brass desk lamp with delicate watchmaking tools neatly arranged on a green mat."
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "the-ledger-of-losing-things",
+  "title": "The Ledger of Losing Things",
+  "description": "A middle-aged auditor discovers that the small items left behind in abandoned desks hold the weight of entire forgotten lives.",
+  "tags": [
+    "life crossroads",
+    "career change",
+    "middle aged",
+    "reflection",
+    "nostalgia"
+  ],
+  "character_reference": "a tired middle-aged man with thinning gray hair, wire-rimmed glasses, and a worn tweed vest over a crisp white shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They called it routine asset liquidation, but Arthur knew it was just an inventory of abandoned human weight.",
+      "on_screen_text": "THE EMPTY CUBICLE",
+      "duration_hint": 7.4,
+      "visual": "A narrow office aisle filled with metal desks under buzzing fluorescent lights, holding a solitary leather-bound book and an overturned ceramic mug."
+    },
+    {
+      "narration": "For twenty-eight years, his desk had been the anchor of a life built entirely around quarterly projections.",
+      "on_screen_text": "TWENTY EIGHT YEARS",
+      "duration_hint": 7.4,
+      "visual": "A cluttered cubicle desk covered in stacked paper files, a small desk calendar turned to March, and a brass paperweight shaped like a tortoise."
+    },
+    {
+      "narration": "Then came the morning the vice president walked in with a cardboard box and a handshake that felt like grease.",
+      "on_screen_text": "THE BRIEF GOODBYE",
+      "duration_hint": 7.8,
+      "visual": "A stark corporate hallway with polished gray floors where a blank brown cardboard box sits squarely on the surface of a polished wood table."
+    },
+    {
+      "narration": "He found a brass key tucked behind a filing cabinet, belonging to a locker that no longer existed in the building.",
+      "on_screen_text": "THE HIDDEN KEY",
+      "duration_hint": 7.8,
+      "visual": "Close up of an open metal drawer revealing a single small brass key resting on top of faded yellow payroll logs and loose paperclips."
+    },
+    {
+      "narration": "Most men would have tossed it into the nearest bin. Arthur slipped it into his pocket like a strange inheritance.",
+      "on_screen_text": "A STRANGE INHERITANCE",
+      "duration_hint": 7.8,
+      "visual": "A hand sliding a small metal key deep into the dark fabric pocket of an old gray wool vest."
+    },
+    {
+      "narration": "Standing on the sidewalk outside, the afternoon traffic roared by, but for the first time, he didn't check his watch.",
+      "on_screen_text": "STEPPING OUTSIDE",
+      "duration_hint": 7.8,
+      "visual": "A blurred street view from a sidewalk pavement looking toward passing gray sedan headlights reflecting on damp asphalt during late afternoon."
+    },
+    {
+      "narration": "He walked toward the river market instead, wondering what it felt like to build something that didn't require a spreadsheet.",
+      "on_screen_text": "THE RIVER WALK",
+      "duration_hint": 7.8,
+      "visual": "A cobblestone pathway beside slow-moving dark water with weathered wooden docks stretching out into the misty river current."
+    },
+    {
+      "narration": "Every forgotten desk holds a choice waiting to be unpacked. Follow along for more stories of quiet turning points.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.2,
+      "visual": "An open leather journal resting on a wooden tabletop with a warm desk lamp casting soft yellow light across blank lined pages."
+    }
+  ]
+}

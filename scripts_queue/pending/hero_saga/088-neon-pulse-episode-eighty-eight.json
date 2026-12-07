@@ -1,0 +1,65 @@
+{
+  "id": "neon-pulse-episode-eighty-eight",
+  "title": "Neon Pulse — Episode 88: The Blockade Breach",
+  "description": "Kael battles through the ground extraction units and faces the massive blockade drone on the canyon floor.",
+  "tags": [
+    "action",
+    "sci-fi",
+    "superhero",
+    "thriller",
+    "original hero saga"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 88,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The canyon air burns with plasma fire as syndicate troopers close in from the ridge. There is nowhere left to hide.",
+      "on_screen_text": "AMUSH IN THE CANYON",
+      "duration_hint": 9.0,
+      "visual": "Low angle shot of a narrow rocky canyon floor lit by flashing red warning lights, smoke billowing from scorched earth, troopers advancing with weapons raised."
+    },
+    {
+      "narration": "I channel the leftover energy from the core into my palms. The amber light flares brighter than ever before.",
+      "on_screen_text": "HARNESSING THE POWER",
+      "duration_hint": 8.0,
+      "visual": "Extreme close up of hands glowing with intense amber energy pulses, fabric fraying on tactical sleeves, sparks flying against dark stone walls."
+    },
+    {
+      "narration": "With a deafening blast, I release a shockwave that shatters the nearest extraction walker. Metal fragments rain down into the dust.",
+      "on_screen_text": "SHOCKWAVE STRIKE",
+      "duration_hint": 9.0,
+      "visual": "Dynamic side view of a massive shockwave ripple tearing through the ground, sending a heavy combat walker crashing sideways into a cliff face."
+    },
+    {
+      "narration": "The massive blockade drone descends, locking its twin heavy cannons directly onto my position. Its targeting reticle paints my chest.",
+      "on_screen_text": "THE BLOCKADE DRONE",
+      "duration_hint": 9.0,
+      "visual": "A massive hovering drone with rotating metallic armor plates and glaring sensor lenses aiming downward inside a rocky gorge, dust swirling violently."
+    },
+    {
+      "narration": "I sprint straight toward the behemoth, sliding across the gravel just beneath its firing arc. Energy bolts scorch the ground inches behind me.",
+      "on_screen_text": "NARROW EVASION",
+      "duration_hint": 9.0,
+      "visual": "Action shot of sliding low across rocky terrain while glowing plasma bolts explode in the dirt directly overhead, casting bright yellow illumination."
+    },
+    {
+      "narration": "Reaching its ventral access hatch, I slam my glowing hands into the primary circuits. The machine sparks and shudders violently.",
+      "on_screen_text": "BREACHING THE HULL",
+      "duration_hint": 9.0,
+      "visual": "Reaching up to press hands against a massive armored metallic hull, discharging bright amber light into glowing circuitry panels as sparks explode outward."
+    },
+    {
+      "narration": "The drone goes completely dark, crashing heavily into the canyon floor and opening a clear path to the horizon. But my communicator suddenly flashes red.",
+      "on_screen_text": "SYSTEM SHUTDOWN",
+      "duration_hint": 9.0,
+      "visual": "Wide shot of a massive smoking machine wreckage blocking a canyon path, a small figure standing before a glowing red emergency display flashing in the dark."
+    },
+    {
+      "narration": "A familiar voice crackles through the static, revealing the syndicate tracking beacon is already inside my own bloodstream. Follow along for more chapters in this ongoing saga.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "Close up of an intense expression looking down at a glowing medical scanner in hand, shadows casting across rugged canyon walls under a starry night sky."
+    }
+  ]
+}

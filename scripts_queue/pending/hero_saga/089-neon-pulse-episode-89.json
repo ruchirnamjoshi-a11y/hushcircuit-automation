@@ -1,0 +1,59 @@
+{
+  "id": "neon-pulse-episode-89",
+  "title": "Neon Pulse — Episode 89: Bloodstream Signal",
+  "description": "Kael faces the agonizing reality of the tracking beacon inside his veins while syndicate hunters close in.",
+  "tags": [
+    "action",
+    "sci-fi",
+    "superhero",
+    "suspense",
+    "original hero saga"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 89,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The diagnostic monitor confirms the worst fear. The syndicate beacon pulses beneath my skin, broadcasting my exact coordinates across the wasteland.",
+      "on_screen_text": "THE INTERNAL THREAT",
+      "duration_hint": 7.0,
+      "visual": "Extreme close up on a glowing medical display panel casting orange light across tense facial features, dark cavern background, shallow depth of field, moody atmosphere."
+    },
+    {
+      "narration": "Every beat of my heart pushes the tracking signal further. If I cannot extract the chip, an entire strike team will be standing over my corpse by morning.",
+      "on_screen_text": "TICKING CLOCK",
+      "duration_hint": 7.5,
+      "visual": "Medium shot of protagonist pressing a glowing medical cautery tool against forearm, grimacing in intense pain, sparks flying in a dimly lit rock shelter."
+    },
+    {
+      "narration": "A sharp metallic hiss echoes through the cavern. The heat seals the tissue, but the amber circuitry on my sleeve flickers violently, reacting to the foreign metal inside my bloodstream.",
+      "on_screen_text": "REACTION",
+      "duration_hint": 8.0,
+      "visual": "Close up shot of glowing amber sleeve patterns flashing erratically, smoke rising from a charred forearm wound, low key dramatic lighting inside a dark rocky alcove."
+    },
+    {
+      "narration": "Footsteps crunch over gravel outside the makeshift shelter. They did not just track the signal; they smelled the blood and ran straight for the scent.",
+      "on_screen_text": "UNWANTED GUESTS",
+      "duration_hint": 7.0,
+      "visual": "Low angle shot looking toward a narrow cave entrance where heavy tactical boots step onto wet stone, backlit by harsh white searchlights from outside."
+    },
+    {
+      "narration": "I grab my weapon from the stone floor and drop into a low crouch. Running is no longer an option when the enemy is already inside the room.",
+      "on_screen_text": "READY FOR WAR",
+      "duration_hint": 6.5,
+      "visual": "Wide action shot of protagonist crouching behind jagged rock formations, gripping an energy rifle with both hands, tense posture ready to spring forward."
+    },
+    {
+      "narration": "Heavy plasma fire tears through the rocky wall, showering the dark interior with glowing debris. The hunt has officially begun, and only one of us is walking out alive.",
+      "on_screen_text": "AMBUSH",
+      "duration_hint": 7.5,
+      "visual": "Dynamic action shot of glowing plasma blasts exploding against stone walls, sending rock shards flying in slow motion, dark smoky cave interior."
+    },
+    {
+      "narration": "Follow along for more of the Original Hero Saga, and never miss a single chapter of Kael's desperate fight for survival.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.0,
+      "visual": "Cinematic portrait shot of protagonist standing tall in a dramatic half-shadow, glowing amber patterns casting a warm light against a dark, moody background."
+    }
+  ]
+}

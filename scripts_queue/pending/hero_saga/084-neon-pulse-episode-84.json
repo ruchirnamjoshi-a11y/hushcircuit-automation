@@ -1,0 +1,71 @@
+{
+  "id": "neon-pulse-episode-84",
+  "title": "Neon Pulse — Episode 84: The Final Bulkhead",
+  "description": "Kael confronts the final command deck bulkhead to stop the syndicate countdown.",
+  "tags": [
+    "action",
+    "sci-fi",
+    "hero",
+    "thriller",
+    "animation"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 84,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Sparks shower from the heavy steel seams as amber energy pulses through my fingertips, melting the locking mechanism of the command deck bulkhead.",
+      "on_screen_text": "BREACHING THE HULL",
+      "duration_hint": 7.8,
+      "visual": "close up shot of glowing amber energy cutting through a thick metal door inside a dark futuristic starship interior"
+    },
+    {
+      "narration": "The massive vault door groans and swings inward, revealing the glowing holographic terminal where the syndicate countdown ticks relentlessly toward zero.",
+      "on_screen_text": "THE COUNTDOWN BEGINS",
+      "duration_hint": 7.4,
+      "visual": "wide angle view of a vast high tech command bridge with glowing blue and red holographic countdown displays floating in midair"
+    },
+    {
+      "narration": "Footsteps echo sharply from the catwalk above as armored syndicate enforcers drop into position, weapons primed and locked onto my position.",
+      "on_screen_text": "AMBUSH ON THE CATWALK",
+      "duration_hint": 7.4,
+      "visual": "low angle shot looking up at armed guards in dark tactical armor peering down from a metal mezzanine railing"
+    },
+    {
+      "narration": "I channel the surge straight into the metallic floor, sending a violent shockwave of electrical energy that scatters the guards across the chamber.",
+      "on_screen_text": "ELECTRIC SHOCKWAVE",
+      "duration_hint": 7.4,
+      "visual": "medium action shot of hands slamming against a steel floor releasing crackling arcs of bright amber electricity across the room"
+    },
+    {
+      "narration": "Dashing past the fallen enforcers, I reach the main console and stare at the flashing override sequence required to halt the launch protocol.",
+      "on_screen_text": "THE OVERRIDE CONSOLE",
+      "duration_hint": 7.4,
+      "visual": "over the shoulder view facing a complex glowing holographic control panel with floating data streams and flashing red warning lights"
+    },
+    {
+      "narration": "Before my fingers can complete the sequence, a familiar cold voice echoes from the main screen behind the console.",
+      "on_screen_text": "A FAMILIAR VOICE",
+      "duration_hint": 5.6,
+      "visual": "close up of a massive curved monitor screen flickering to life showing a distorted silhouette of a shadowy figure in a dark control room"
+    },
+    {
+      "narration": "The screen clears to reveal the syndicate leader holding the master override key, smiling as the countdown hits its final ten seconds.",
+      "on_screen_text": "THE MASTER KEY",
+      "duration_hint": 7.0,
+      "visual": "medium shot of a futuristic monitor displaying a smiling commander holding a glowing metallic device inside a subterranean command base"
+    },
+    {
+      "narration": "As the station begins to violently shake apart around us, I realize this entire launch sequence was designed as a trap just for me.",
+      "on_screen_text": "THE TRAP CLOSES",
+      "duration_hint": 7.0,
+      "visual": "dramatic medium shot of a determined man leaning forward with glowing amber sleeve patterns reflecting in a cracked glass display"
+    },
+    {
+      "narration": "Will Kael reach the master key before the station detonates? Follow along for more of the Original Hero Saga.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.5,
+      "visual": "cinematic wide shot of a lone figure standing bravely before a massive exploding starship console with debris flying through zero gravity"
+    }
+  ]
+}

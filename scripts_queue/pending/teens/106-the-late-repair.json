@@ -1,0 +1,65 @@
+{
+  "id": "the-late-repair",
+  "title": "The Late Repair",
+  "description": "Fixing an old bicycle from scratch teaches patience and hands-on problem solving.",
+  "tags": [
+    "diy",
+    "patience",
+    "repair",
+    "handiwork",
+    "hobbies"
+  ],
+  "character_reference": "a young adult with tousled dark hair with a streak of grease on one cheek, wearing a thrifted plaid flannel shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Have you ever tried fixing something complex yourself, only to make it completely worse?",
+      "on_screen_text": "DIY DISASTER",
+      "duration_hint": 4.4,
+      "visual": "close-up of greasy hands holding a wrench next to a tangled bicycle chain, warm garage workshop lighting"
+    },
+    {
+      "narration": "My old bike had a broken gear shifter that refused to budge no matter what I tried.",
+      "on_screen_text": "STUCK FAST",
+      "duration_hint": 4.2,
+      "visual": "medium shot kneeling beside a vintage bicycle frame, looking frustrated while trying to turn a rusty bolt"
+    },
+    {
+      "narration": "Frustrated, I threw my tools down and nearly gave up on the whole project.",
+      "on_screen_text": "QUITTING TIME",
+      "duration_hint": 4.0,
+      "visual": "wide shot of dropping tools onto a workbench, shoulders sagging in defeat in a cluttered workshop"
+    },
+    {
+      "narration": "Then I grabbed a flashlight, slowed down, and actually looked at how the gears fit together.",
+      "on_screen_text": "LOOKING CLOSER",
+      "duration_hint": 4.6,
+      "visual": "close-up of a flashlight beam illuminating tiny metal gears and springs inside a mechanical housing"
+    },
+    {
+      "narration": "It wasn't broken past repair; it just needed a little patience and the right touch.",
+      "on_screen_text": "PATIENT PROGRESS",
+      "duration_hint": 4.3,
+      "visual": "careful hands using pliers to gently snap a small metal cable back into place with precision"
+    },
+    {
+      "narration": "When I spun the pedals and heard that smooth, click, everything clicked for me too.",
+      "on_screen_text": "THE CLICK",
+      "duration_hint": 4.5,
+      "visual": "spinning a bicycle wheel rapidly with one hand while smiling broadly in satisfaction"
+    },
+    {
+      "narration": "Some things in life just need time, care, and a willingness to get your hands dirty.",
+      "on_screen_text": "TRUST THE PROCESS",
+      "duration_hint": 4.7,
+      "visual": "wiping a smudge of grease from a smiling cheek with the back of a forearm, bright natural light"
+    },
+    {
+      "narration": "Follow along for more everyday stories and moments that remind you you are not alone.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.5,
+      "visual": "warm indoor setting looking directly into the camera with a friendly, relaxed smile and inviting body language"
+    }
+  ]
+}
