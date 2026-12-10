@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-10-08-why-they-armored-the-parts-with-no-holes",
+  "title": "Why They Armored the Parts With No Holes",
+  "description": "Bombers came home full of bullet holes, and the smartest move was to armor the parts that weren't hit. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "This plane came home full of holes.",
+      "kind": "scene",
+      "visual": "an old green propeller plane parked on grass with many round holes in its wings"
+    },
+    {
+      "narration": "So where would you add the armor?",
+      "kind": "host",
+      "visual": "stroking its chin, thinking hard"
+    },
+    {
+      "narration": "It's World War Two, and bombers keep getting shot down.",
+      "kind": "scene",
+      "visual": "old green propeller planes flying through puffs of dark smoke in a grey sky"
+    },
+    {
+      "narration": "Armor helps, but it's heavy.",
+      "kind": "scene",
+      "visual": "an old propeller plane covered in thick metal plates, sagging and squashing its wheels"
+    },
+    {
+      "narration": "Too much, and you never leave the ground.",
+      "kind": "host",
+      "visual": "straining to lift a huge heavy rock"
+    },
+    {
+      "narration": "So the military studied the planes that made it back.",
+      "kind": "scene",
+      "visual": "a stick figure army officer in a cap with a clipboard inspecting a parked propeller plane"
+    },
+    {
+      "narration": "Holes all over the wings. Holes all over the body.",
+      "kind": "scene",
+      "visual": "close-up of an airplane wing covered in round holes, blue sky showing through"
+    },
+    {
+      "narration": "Hardly any on the engines.",
+      "kind": "card",
+      "text": "Engines:\nfew holes"
+    },
+    {
+      "narration": "Easy. Armor the parts with the most holes.",
+      "kind": "scene",
+      "visual": "a proud stick figure general with medals pointing at a plane wing full of holes"
+    },
+    {
+      "narration": "Right?",
+      "kind": "host",
+      "visual": "nodding eagerly with a hopeful smile"
+    },
+    {
+      "narration": "Wrong.",
+      "kind": "card",
+      "text": "WRONG"
+    },
+    {
+      "narration": "A mathematician named Abraham Wald spotted it.",
+      "kind": "scene",
+      "visual": "a thin stick figure man with round glasses and a bow tie studying papers at a desk with a lamp"
+    },
+    {
+      "narration": "They were only looking at the survivors.",
+      "kind": "card",
+      "text": "survivors\nonly"
+    },
+    {
+      "narration": "A hole in the wing? That plane still flew home.",
+      "kind": "scene",
+      "visual": "a smiling cartoon propeller plane with holes in its wings flying happily past clouds"
+    },
+    {
+      "narration": "So where were the ones hit in the engine?",
+      "kind": "host",
+      "visual": "looking around, hand shading its eyes, searching"
+    },
+    {
+      "narration": "At the bottom of the ocean.",
+      "kind": "scene",
+      "visual": "an old propeller plane resting on the sandy ocean floor with fish swimming around it"
+    },
+    {
+      "narration": "The missing holes were on the missing planes.",
+      "kind": "card",
+      "text": "missing holes =\nmissing planes"
+    },
+    {
+      "narration": "So armor the spots that look fine.",
+      "kind": "scene",
+      "visual": "a stick figure mechanic with a wrench bolting a metal plate onto a plane engine"
+    },
+    {
+      "narration": "That mistake's called survivorship bias, and it's everywhere.",
+      "kind": "card",
+      "text": "survivorship\nbias"
+    },
+    {
+      "narration": "You hear about the dropout who became a billionaire.",
+      "kind": "scene",
+      "visual": "a rich stick figure in sunglasses sitting on a huge pile of gold, crowd taking photos"
+    },
+    {
+      "narration": "You don't hear about the thousands who didn't.",
+      "kind": "scene",
+      "visual": "a big crowd of sad tired stick figures walking down a grey rainy street"
+    },
+    {
+      "narration": "So when somebody shows you the winners,",
+      "kind": "scene",
+      "visual": "a stick figure in a gold crown standing on a podium holding a trophy, confetti"
+    },
+    {
+      "narration": "go ask about the planes that never came back.",
+      "kind": "scene",
+      "visual": "one lonely stick figure on an empty airfield at sunset looking up at the empty sky"
+    }
+  ],
+  "tags": [
+    "survivorship bias",
+    "abraham wald",
+    "world war 2 planes",
+    "statistics explained",
+    "critical thinking",
+    "math history",
+    "bullet holes plane",
+    "math shorts"
+  ]
+}

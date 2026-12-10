@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-10-04-you-ve-made-something-no-human-has-ever-seen",
+  "title": "You've Made Something No Human Has Ever Seen",
+  "description": "Shuffle a deck of cards and you've almost certainly made something that has never existed before. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Go shuffle a deck of cards.",
+      "kind": "scene",
+      "visual": "two big cartoon hands shuffling a messy stack of plain blank blue rectangles, flying through the air"
+    },
+    {
+      "narration": "Nobody in history has ever held that order before.",
+      "kind": "host",
+      "visual": "mind blown, hands on its head, mouth wide open"
+    },
+    {
+      "narration": "Not in Vegas. Not anywhere.",
+      "kind": "scene",
+      "visual": "a lively casino room with stick figures in fancy clothes around a green table, colorful lights"
+    },
+    {
+      "narration": "That can't be right, can it?",
+      "kind": "host",
+      "visual": "one eyebrow raised, arms crossed, suspicious"
+    },
+    {
+      "narration": "Start small. Three cards.",
+      "kind": "card",
+      "text": "A B C"
+    },
+    {
+      "narration": "There are six ways to stack them.",
+      "kind": "card",
+      "text": "ABC ACB BAC\nBCA CAB CBA"
+    },
+    {
+      "narration": "Three choices, then two, then one.",
+      "kind": "card",
+      "text": "3 x 2 x 1\n= 6"
+    },
+    {
+      "narration": "With ten cards, it's already over three million.",
+      "kind": "scene",
+      "visual": "a stick figure buried up to its neck in a giant heap of plain blank blue rectangles"
+    },
+    {
+      "narration": "And a full deck?",
+      "kind": "host",
+      "visual": "gulping nervously"
+    },
+    {
+      "narration": "Fifty-two, times fifty-one, times fifty, all the way down.",
+      "kind": "card",
+      "text": "52 x 51 x 50\nx 49 x 48..."
+    },
+    {
+      "narration": "You get an eight, with sixty-seven more digits after it.",
+      "kind": "card",
+      "text": "8 and then\n67 more digits"
+    },
+    {
+      "narration": "That's way more than all the atoms in the Earth.",
+      "kind": "scene",
+      "visual": "a round green and blue planet with a shocked cartoon face floating in starry space"
+    },
+    {
+      "narration": "So picture this.",
+      "kind": "host",
+      "visual": "holding both hands up like framing a picture"
+    },
+    {
+      "narration": "Everyone alive shuffles one deck every second.",
+      "kind": "scene",
+      "visual": "a gigantic crowd of stick figures stretching to the horizon, all tossing small blank rectangles in the air"
+    },
+    {
+      "narration": "And they've been at it since the Big Bang.",
+      "kind": "scene",
+      "visual": "a giant colorful explosion in outer space with a few tiny stick figures floating around it"
+    },
+    {
+      "narration": "They'd have covered basically none of it.",
+      "kind": "card",
+      "text": "0%\n(basically)"
+    },
+    {
+      "narration": "Now, a cheat. A brand new deck, barely shuffled, can repeat.",
+      "kind": "scene",
+      "visual": "a clumsy stick figure dropping a stack of plain blank blue rectangles all over a kitchen floor"
+    },
+    {
+      "narration": "You need about seven good shuffles to really mix it.",
+      "kind": "card",
+      "text": "7 shuffles"
+    },
+    {
+      "narration": "But do that, and the thing in your hands",
+      "kind": "scene",
+      "visual": "two cartoon hands holding a small stack of blank rectangles glowing with bright golden light"
+    },
+    {
+      "narration": "is brand new to the universe.",
+      "kind": "scene",
+      "visual": "a tiny stick figure on a hilltop at night holding up a glowing golden rectangle under a huge swirling galaxy"
+    },
+    {
+      "narration": "And you're about to use it to play Go Fish.",
+      "kind": "host",
+      "visual": "deadpan, unimpressed flat stare"
+    }
+  ],
+  "tags": [
+    "shuffle deck of cards",
+    "52 factorial",
+    "mind blowing math",
+    "card shuffling",
+    "big numbers",
+    "probability facts",
+    "crazy math facts",
+    "math shorts"
+  ]
+}

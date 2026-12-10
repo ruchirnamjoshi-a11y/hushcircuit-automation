@@ -514,10 +514,10 @@ def _produce_doodle(track: Track, dry_run: bool, privacy_status: str) -> None:
 
 
 def run_manifestation_track(track: Track, dry_run: bool = False, privacy_status: str = "private") -> bool:
-    """Produces + uploads one manifestation/affirmation song video. Unlike
-    every other track, there's no pre-authored queue to consume — lyrics
-    and per-line scenes are written live each run by pipeline.
-    manifestation_lyrics (Gemini), the song by pipeline.manifestation_video.
+    """Produces + uploads one manifestation/affirmation song video. Uses the
+    next queued song (lyrics + per-line scenes) if one is waiting, otherwise
+    pipeline.manifestation_lyrics writes one on the spot (Gemini). The song
+    itself is sung by pipeline.manifestation_video.
     synthesize_song (ACE-Step on HF's free ZeroGPU — ZeroGPUQuotaExhausted
     is this track's equivalent of CloudflareQuotaExhausted: real observed
     daily budget is small, ~5 minutes, and a single song generation can
@@ -534,9 +534,10 @@ def run_manifestation_track(track: Track, dry_run: bool = False, privacy_status:
         _load_title_history,
         _save_title_history,
         extract_lyric_lines,
-        generate_line_scenes,
-        generate_lyrics,
+        history_entry,
+        load_next_pending_song,
         pick_theme,
+        write_song,
     )
     from pipeline.manifestation_video import (
         DEFAULT_CHARACTER,
@@ -561,16 +562,18 @@ def run_manifestation_track(track: Track, dry_run: bool = False, privacy_status:
     today = date.today()
     run_dir = OUTPUT_DIR / track.key / today.isoformat()
     run_dir.mkdir(parents=True, exist_ok=True)
-    theme = pick_theme(today.toordinal())  # naturally alternates forever, no stored counter needed
-
     title_history = _load_title_history()
-    print(f"[{track.key}] [1/6] Writing lyrics (Gemini, theme={theme})...")
-    lyrics_result = generate_lyrics(theme, avoid_titles=title_history, lessons=get_recent_lessons(track.key))
+    queued = load_next_pending_song(QUEUE_PENDING_DIR / track.key)
+    if queued is not None:
+        queued_path, lyrics_result = queued
+    else:
+        theme = pick_theme(today.toordinal())  # naturally alternates forever, no stored counter needed
+        print(f"[{track.key}] [1/6] Queue empty — writing lyrics (Gemini, theme={theme})...")
+        queued_path = None
+        lyrics_result = write_song(theme, DEFAULT_CHARACTER, title_history, get_recent_lessons(track.key))
+    theme, scenes = lyrics_result["theme"], lyrics_result["scenes"]
     lines = extract_lyric_lines(lyrics_result["lyrics"])
-    print(f"[{track.key}] '{lyrics_result['title']}' — {len(lines)} sung lines")
-
-    print(f"[{track.key}] [2/6] Writing per-line scene descriptions (Gemini)...")
-    scenes = generate_line_scenes(lines, DEFAULT_CHARACTER)
+    print(f"[{track.key}] [2/6] '{lyrics_result['title']}' — {len(lines)} sung lines")
 
     print(f"[{track.key}] [3/6] Synthesizing song (ACE-Step)...")
     song_path = synthesize_song(lyrics_result["lyrics"], lyrics_result["style_tags"], 165.0, run_dir / "song.mp3")
@@ -616,9 +619,6 @@ def run_manifestation_track(track: Track, dry_run: bool = False, privacy_status:
     )
     print(upload_result)
     if not dry_run and not upload_result.get("dry_run"):
-        # manifestation generates lyrics live every run rather than reading
-        # a queued script, so there's no separate script.id -- the title
-        # itself is the closest thing to a stable identifier here.
         record_published_video(track.key, upload_result["video_id"], title, title)
         try:
             set_thumbnail(upload_result["video_id"], ref_path, dry_run=False, token_path=token_path)
@@ -630,7 +630,9 @@ def run_manifestation_track(track: Track, dry_run: bool = False, privacy_status:
 
     if not dry_run:
         mark_produced_today(track.key)
-        _save_title_history(title_history + [f"{lyrics_result['title']} ({lyrics_result['hook_phrase']})"])
+        _save_title_history(title_history + [history_entry(lyrics_result)])
+        if queued_path is not None:
+            mark_used(queued_path, QUEUE_USED_DIR / track.key)
     print(f"[{track.key}] Done.")
     return True
 

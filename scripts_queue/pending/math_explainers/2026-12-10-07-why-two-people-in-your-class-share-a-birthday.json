@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-10-07-why-two-people-in-your-class-share-a-birthday",
+  "title": "Why Two People in Your Class Share a Birthday",
+  "description": "You only need twenty-three people before a shared birthday is more likely than not. Here's why your brain says no way. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Two of these people share a birthday.",
+      "kind": "scene",
+      "visual": "a classroom full of stick figures wearing colorful party hats with balloons"
+    },
+    {
+      "narration": "Probably. There are only twenty-three of them.",
+      "kind": "card",
+      "text": "23 people"
+    },
+    {
+      "narration": "But there are three hundred sixty-five days in a year.",
+      "kind": "card",
+      "text": "365 days"
+    },
+    {
+      "narration": "That sounds impossible.",
+      "kind": "host",
+      "visual": "skeptical, arms crossed, one eyebrow up"
+    },
+    {
+      "narration": "It's actually better than fifty-fifty.",
+      "kind": "card",
+      "text": "50.7%"
+    },
+    {
+      "narration": "So what's your brain getting wrong?",
+      "kind": "host",
+      "visual": "tapping the side of its head with one finger"
+    },
+    {
+      "narration": "You're thinking about you.",
+      "kind": "scene",
+      "visual": "a vain stick figure admiring itself in a big fancy mirror"
+    },
+    {
+      "narration": "Twenty-two other people, and one has to match your birthday.",
+      "kind": "dots",
+      "rows": 2,
+      "cols": 11
+    },
+    {
+      "narration": "Yeah, that's unlikely. About six percent.",
+      "kind": "card",
+      "text": "6%"
+    },
+    {
+      "narration": "But nobody said it had to be you.",
+      "kind": "scene",
+      "visual": "a sad lonely stick figure in a party hat in a corner while other stick figures dance behind"
+    },
+    {
+      "narration": "Any two people will do.",
+      "kind": "scene",
+      "visual": "two happy stick figures in party hats high-fiving over a big birthday cake"
+    },
+    {
+      "narration": "So count the pairs, like handshakes.",
+      "kind": "scene",
+      "visual": "a busy room full of stick figures in office clothes all shaking hands"
+    },
+    {
+      "narration": "The first person shakes twenty-two hands. The next, twenty-one more.",
+      "kind": "card",
+      "text": "22 + 21 + 20..."
+    },
+    {
+      "narration": "Keep going and you get two hundred fifty-three.",
+      "kind": "card",
+      "text": "253 pairs"
+    },
+    {
+      "narration": "That's two hundred fifty-three chances to match.",
+      "kind": "host",
+      "visual": "jaw dropped, hands on its cheeks"
+    },
+    {
+      "narration": "Suddenly it's not so crazy.",
+      "kind": "scene",
+      "visual": "two stick figure kids blowing out candles together on one big cake"
+    },
+    {
+      "narration": "And it climbs fast.",
+      "kind": "host",
+      "visual": "pointing up at the sky, excited"
+    },
+    {
+      "narration": "At seventy people, it's ninety-nine point nine percent.",
+      "kind": "card",
+      "text": "70 people\n= 99.9%"
+    },
+    {
+      "narration": "Now look at a soccer match.",
+      "kind": "scene",
+      "visual": "stick figures playing soccer on a green field in a packed stadium"
+    },
+    {
+      "narration": "Two teams and a referee. That's twenty-three people.",
+      "kind": "card",
+      "text": "11 + 11 + 1\n= 23"
+    },
+    {
+      "narration": "So about half of all games have birthday twins on the field.",
+      "kind": "scene",
+      "visual": "two stick figure soccer players in red shirts hugging and jumping in celebration"
+    },
+    {
+      "narration": "Which means your birthday's not that special.",
+      "kind": "host",
+      "visual": "apologetic shrug, awkward smile"
+    },
+    {
+      "narration": "Sorry. Happy birthday, though.",
+      "kind": "scene",
+      "visual": "a disappointed stick figure in a party hat alone at a table with one slice of cake"
+    }
+  ],
+  "tags": [
+    "birthday paradox",
+    "probability paradox",
+    "birthday problem explained",
+    "mind blowing math",
+    "math puzzle",
+    "statistics explained",
+    "same birthday",
+    "math shorts"
+  ]
+}

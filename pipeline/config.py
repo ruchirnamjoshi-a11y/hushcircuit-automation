@@ -305,6 +305,7 @@ TRACKS: dict[str, Track] = {
         produce_long_form=False,
         content_type="song",
         paused=False,
+        must_post=True,
     ),
 }
 

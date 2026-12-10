@@ -89,6 +89,13 @@ def test_script_that_never_passes_review_is_not_posted():
             doodle_script.generate_doodle_script(TRACK)
 
 
+def test_unusable_queued_script_does_not_block_the_next(tmp_path):
+    (tmp_path / "a.json").write_text("{broken")
+    (tmp_path / "b.json").write_text(json.dumps({"id": "b"}))
+    (tmp_path / "c.json").write_text(json.dumps(_data()))
+    assert doodle_script.load_next_pending(tmp_path)[0].name == "c.json"
+
+
 def test_every_queued_doodle_script_is_valid():
     for path in (QUEUE_PENDING_DIR / TRACK.key).glob("*.json"):
         doodle_script.validate(json.loads(path.read_text()))

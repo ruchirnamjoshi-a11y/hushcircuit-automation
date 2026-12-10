@@ -1,0 +1,133 @@
+{
+  "id": "2026-12-10-13-why-bees-build-hexagons",
+  "title": "Why Bees Build Hexagons",
+  "description": "Bees have been building the perfect shape forever. It took humans two thousand years to prove it. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Bees beat us at geometry.",
+      "kind": "scene",
+      "visual": "a smug cartoon bee wearing a black graduation cap, standing proudly on a flower"
+    },
+    {
+      "narration": "Look inside a hive. Hexagons. Everywhere.",
+      "kind": "scene",
+      "visual": "close-up of a golden honeycomb with cartoon bees walking on it"
+    },
+    {
+      "narration": "Why six sides? Why not circles?",
+      "kind": "host",
+      "visual": "puzzled shrug"
+    },
+    {
+      "narration": "Because wax is expensive.",
+      "kind": "scene",
+      "visual": "an exhausted sweating cartoon bee pushing a heavy yellow ball of wax uphill"
+    },
+    {
+      "narration": "One pound of it can cost six pounds of honey or more.",
+      "kind": "card",
+      "text": "1 lb wax =\n6 lb honey"
+    },
+    {
+      "narration": "So you want the most room for the least wall.",
+      "kind": "host",
+      "visual": "stretching both arms out wide"
+    },
+    {
+      "narration": "Circles? They leave gaps.",
+      "kind": "dots",
+      "rows": 4,
+      "cols": 3
+    },
+    {
+      "narration": "Only three regular shapes fit with no gaps.",
+      "kind": "card",
+      "text": "triangle\nsquare\nhexagon"
+    },
+    {
+      "narration": "So which one uses the least wall?",
+      "kind": "host",
+      "visual": "finger on chin, thinking"
+    },
+    {
+      "narration": "Same space inside. Now measure the edges.",
+      "kind": "card",
+      "text": "triangle: 4.56\nsquare: 4.00\nhexagon: 3.72"
+    },
+    {
+      "narration": "Hexagon wins.",
+      "kind": "scene",
+      "visual": "a happy cartoon bee on a winner's podium holding a golden trophy, confetti"
+    },
+    {
+      "narration": "The Romans already guessed it was the best shape there is.",
+      "kind": "scene",
+      "visual": "a stick figure roman man in a white toga studying a golden honeycomb in a garden"
+    },
+    {
+      "narration": "But what about curvy shapes? Weird ones?",
+      "kind": "host",
+      "visual": "doing a wiggly silly dance"
+    },
+    {
+      "narration": "Nobody could prove it.",
+      "kind": "scene",
+      "visual": "frustrated old stick figure professors pulling out their hair beside piles of crumpled paper"
+    },
+    {
+      "narration": "Until nineteen ninety-nine.",
+      "kind": "card",
+      "text": "1999"
+    },
+    {
+      "narration": "Two thousand years, to check a bug's homework.",
+      "kind": "scene",
+      "visual": "a stick figure scientist in a white coat collapsed exhausted on a desk, a cartoon bee patting his head"
+    },
+    {
+      "narration": "But here's the twist.",
+      "kind": "host",
+      "visual": "leaning forward, whispering behind one hand"
+    },
+    {
+      "narration": "Some scientists think bees don't even do it on purpose.",
+      "kind": "scene",
+      "visual": "a clueless cartoon bee shrugging inside a hive"
+    },
+    {
+      "narration": "They build round cells,",
+      "kind": "scene",
+      "visual": "close-up of round yellow wax tubes packed side by side inside a hive, a bee working on them"
+    },
+    {
+      "narration": "and the soft, warm wax pulls itself into straight walls.",
+      "kind": "scene",
+      "visual": "glowing warm golden honeycomb with dripping soft wax, steam rising"
+    },
+    {
+      "narration": "Bubbles do the same thing when they squish together.",
+      "kind": "scene",
+      "visual": "a stick figure in a bathtub full of big soap bubbles squashed together"
+    },
+    {
+      "narration": "So maybe the bees aren't the geniuses.",
+      "kind": "host",
+      "visual": "hand on mouth, surprised"
+    },
+    {
+      "narration": "Maybe it's the wax.",
+      "kind": "scene",
+      "visual": "a yellow blob of wax with a smug face wearing a black graduation cap, an offended bee beside it"
+    }
+  ],
+  "tags": [
+    "why do bees make hexagons",
+    "honeycomb math",
+    "math in nature",
+    "hexagons are the bestagons",
+    "bees facts",
+    "geometry explained",
+    "nature facts",
+    "math shorts"
+  ]
+}

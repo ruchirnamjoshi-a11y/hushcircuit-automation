@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-10-14-the-taxi-number-that-wasn-t-boring",
+  "title": "The Taxi Number That Wasn't Boring",
+  "description": "A professor called his taxi's number boring. His friend, sick in bed, instantly proved him wrong. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "This taxi has a secret.",
+      "kind": "scene",
+      "visual": "an old-fashioned black taxi car on a foggy london street with a lamp post"
+    },
+    {
+      "narration": "It's number seventeen twenty-nine.",
+      "kind": "card",
+      "text": "1729"
+    },
+    {
+      "narration": "About a hundred years ago, a professor took it to see a sick friend.",
+      "kind": "scene",
+      "visual": "a stick figure professor in a hat and suit getting out of an old black taxi in front of a brick hospital"
+    },
+    {
+      "narration": "The friend was Ramanujan, a genius from India who'd mostly taught himself.",
+      "kind": "scene",
+      "visual": "an indian stick figure man with black hair sitting up in a hospital bed surrounded by notebooks"
+    },
+    {
+      "narration": "The professor tries some small talk.",
+      "kind": "host",
+      "visual": "awkward smile, waving stiffly"
+    },
+    {
+      "narration": "My taxi had a boring number, he says.",
+      "kind": "scene",
+      "visual": "a bored stick figure professor in a hat and suit yawning on a chair beside a hospital bed"
+    },
+    {
+      "narration": "No, says Ramanujan. It's very interesting.",
+      "kind": "scene",
+      "visual": "an indian stick figure man with black hair sitting up excitedly in a hospital bed, arms in the air"
+    },
+    {
+      "narration": "It's the smallest number that's two cubes added together, in two different ways.",
+      "kind": "card",
+      "text": "2 cubes\n2 ways"
+    },
+    {
+      "narration": "Wait, what?",
+      "kind": "host",
+      "visual": "completely lost, dizzy stars around its head"
+    },
+    {
+      "narration": "A cube's just a number, times itself, times itself again.",
+      "kind": "card",
+      "text": "2 x 2 x 2 = 8"
+    },
+    {
+      "narration": "One cubed plus twelve cubed gets you there.",
+      "kind": "card",
+      "text": "1 + 1728\n= 1729"
+    },
+    {
+      "narration": "So does nine cubed plus ten cubed.",
+      "kind": "card",
+      "text": "729 + 1000\n= 1729"
+    },
+    {
+      "narration": "Nothing smaller works.",
+      "kind": "host",
+      "visual": "shaking its head, arms crossed in an x"
+    },
+    {
+      "narration": "And he said it lying in bed.",
+      "kind": "scene",
+      "visual": "the professor in a suit falling backward off his chair in shock beside a hospital bed"
+    },
+    {
+      "narration": "But here's the thing.",
+      "kind": "host",
+      "visual": "leaning in with one finger raised"
+    },
+    {
+      "narration": "He hadn't just worked it out.",
+      "kind": "scene",
+      "visual": "an indian stick figure man with black hair smiling mysteriously in a hospital bed"
+    },
+    {
+      "narration": "He'd spotted it years before, and wrote it in a notebook.",
+      "kind": "scene",
+      "visual": "a stack of worn old notebooks on a wooden table beside an oil lamp, palm trees outside the window"
+    },
+    {
+      "narration": "A friend said every number was like a buddy to him.",
+      "kind": "scene",
+      "visual": "an indian stick figure man with black hair having a picnic with lots of round colorful smiling blob creatures"
+    },
+    {
+      "narration": "Now we call them taxicab numbers.",
+      "kind": "card",
+      "text": "taxicab numbers"
+    },
+    {
+      "narration": "The next one, with three ways, is over eighty-seven million.",
+      "kind": "card",
+      "text": "87,539,319"
+    },
+    {
+      "narration": "So maybe there's no such thing as a boring number.",
+      "kind": "host",
+      "visual": "happy, arms spread wide"
+    },
+    {
+      "narration": "Just a boring passenger.",
+      "kind": "scene",
+      "visual": "a grumpy stick figure professor in a hat sulking in the back seat of an old taxi"
+    }
+  ],
+  "tags": [
+    "ramanujan 1729",
+    "taxicab number",
+    "ramanujan story",
+    "genius mathematician",
+    "math history",
+    "hardy ramanujan number",
+    "number facts",
+    "math shorts"
+  ]
+}

@@ -34,7 +34,7 @@ def _warn_if_queue_low(track) -> None:
     # logs nobody reads regularly). `::warning::` is GitHub Actions'
     # annotation syntax -- it surfaces in the run summary UI, not just the
     # raw log, so it doesn't require anyone to go looking for it.
-    if track.content_type in ("story", "doodle"):  # doodle writes its own when empty
+    if track.content_type in ("story", "doodle", "song"):
         return
     pending = count_pending_scripts(track.key)
     if pending <= LOW_QUEUE_THRESHOLD:

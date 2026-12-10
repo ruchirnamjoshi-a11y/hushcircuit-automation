@@ -1,4 +1,5 @@
 import dataclasses
+import json
 from pathlib import Path
 from unittest.mock import MagicMock, patch
 
@@ -558,3 +559,53 @@ def test_run_dispatches_canvas_tracks_to_run_math_track():
 
     mock_math.assert_called_once()
     assert mock_math.call_args.args[0] is MATH_TRACK
+
+
+def _run_song(tmp_path, queue_song):
+    song = {
+        "id": "s", "theme": "money", "title": "Fresh Song", "style_tags": "funk", "hook_phrase": "hook",
+        "lyrics": "[verse]\nline one\nline two", "scenes": {"line one": ["a"], "line two": ["b"]},
+    }
+    queue = tmp_path / "pending" / "manifestation"
+    queue.mkdir(parents=True)
+    if queue_song:
+        (queue / "s.json").write_text(json.dumps(song))
+    token = tmp_path / "token.json"
+    token.write_text("{}")
+
+    def fake_reference(character, path):
+        path.write_bytes(b"png")
+
+    import pipeline.manifestation_lyrics as ml
+
+    with patch.multiple(
+        "pipeline.manifestation_video",
+        synthesize_song=MagicMock(return_value=tmp_path / "song.mp3"), transcribe_song=MagicMock(return_value=[]),
+        match_words_to_lines=MagicMock(return_value=[]), generate_character_reference=fake_reference,
+        generate_scene_image=MagicMock(), build_line_clips=MagicMock(return_value=[]),
+        assemble_video=MagicMock(return_value=tmp_path / "v.mp4"),
+    ), patch("pipeline.ffmpeg_utils.probe_duration", return_value=160.0), \
+         patch("pipeline.upload.upload_video", return_value={"video_id": "abc"}) as upload, \
+         patch("pipeline.upload.set_thumbnail"), \
+         patch.object(ml, "TITLE_HISTORY_PATH", tmp_path / "history.json"), \
+         patch.object(ml, "write_song", return_value=song) as write_song, \
+         patch.multiple(
+             "run_daily", QUEUE_PENDING_DIR=tmp_path / "pending", QUEUE_USED_DIR=tmp_path / "used",
+             OUTPUT_DIR=tmp_path / "out", youtube_token_path=MagicMock(return_value=token),
+             already_produced_today=MagicMock(return_value=False), mark_produced_today=MagicMock(),
+             record_published_video=MagicMock(), get_recent_lessons=MagicMock(return_value=[]),
+         ):
+        run_daily.run_manifestation_track(TRACKS["manifestation"], privacy_status="public")
+    assert upload.call_args.args[1] == "Fresh Song"
+    assert json.loads((tmp_path / "history.json").read_text()) == ["Fresh Song (hook)"]
+    return write_song
+
+
+def test_queued_song_is_used_then_retired(tmp_path):
+    _run_song(tmp_path, queue_song=True).assert_not_called()
+    assert (tmp_path / "used" / "manifestation" / "s.json").exists()
+    assert not list((tmp_path / "pending" / "manifestation").glob("*.json"))
+
+
+def test_empty_song_queue_writes_one_on_the_spot(tmp_path):
+    _run_song(tmp_path, queue_song=False).assert_called_once()

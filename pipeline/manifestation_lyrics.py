@@ -18,6 +18,8 @@ import json
 import re
 import time
 from collections import Counter
+from datetime import date
+from pathlib import Path
 
 import requests
 
@@ -26,8 +28,7 @@ from pipeline.state import STATE_DIR
 
 REQUEST_TIMEOUT_SECONDS = 120
 
-# Unlike every other track, manifestation never writes a script into
-# scripts_queue/ -- lyrics are generated fresh live each run, so there was
+# Songs written on the spot (empty queue) leave no file behind, so there was
 # no record anywhere of what's already been produced, and nothing analogous
 # to story_writer's _existing_titles avoid-repeat check. Confirmed in
 # production: the channel published "Money Comes To Me Easily" twice and
@@ -103,6 +104,15 @@ simple, rhyming, highly repetitive, built around one short hook phrase \
 repeated as the chorus (so listeners absorb it on repeat, like real pop \
 hooks). Confident and uplifting throughout -- even a "things were hard" \
 opening line must resolve to hope within that same line, never stay bleak.
+
+Write like a real songwriter, not a greeting card: concrete little pictures \
+from everyday life (coffee, a porch, a phone call, shoes by the door), a bit \
+of humour or surprise, rhymes that aren't the first ones that come to mind. \
+Banned because every song so far has used them: shadows falling or fading, \
+standing tall, doubts or clouds fading, doors open wide, golden light, \
+"shining bright", soaring, wings, "day by day", living in luxury. And pick a \
+different musical style each time (funk, country, R&B, afrobeats, dance, \
+piano ballad, folk, gospel, reggae...), not acoustic pop by default.
 
 THEME
 {theme_guidance}
@@ -304,3 +314,65 @@ def generate_line_scenes(lines: list[str], character_description: str) -> dict[s
             scenes = [scenes[i % len(scenes)] for i in range(n)]
         result[line] = scenes[:n]
     return result
+
+
+# --- whole songs, and the stockpile of them --------------------------------
+#
+# A song = lyrics + the pictures to draw for each line, as plain JSON. Ones
+# waiting in scripts_queue/pending/manifestation/ are used first, so Gemini
+# having a bad day can't stop the channel; with none waiting, one is written
+# on the spot.
+
+SONG_KEYS = ("id", "theme", "title", "style_tags", "lyrics", "hook_phrase", "scenes")
+MAX_SONG_ATTEMPTS = 4
+
+
+def _plain(text: str) -> str:
+    return re.sub(r"[^a-z0-9]+", " ", text.lower()).strip()
+
+
+def is_repeat(song: dict, history: list[str]) -> bool:
+    """Same title or same hook as a past song. The prompt already asks for
+    something new, but Gemini doesn't always listen ("Plant Your Seeds Of
+    Joy" went out twice). History entries look like "Title | Extra (hook)"."""
+    title, hook = _plain(song["title"].split("|")[0]), _plain(song["hook_phrase"])
+    for entry in history:
+        past_title, _, past_hook = entry.rpartition(" (")
+        if title == _plain(past_title.split("|")[0]) or hook == _plain(past_hook):
+            return True
+    return False
+
+
+def history_entry(song: dict) -> str:
+    return f"{song['title']} ({song['hook_phrase']})"
+
+
+def write_song(
+    theme: str, character_description: str, history: list[str] | None = None, lessons: list[str] | None = None,
+) -> dict:
+    history = list(history or [])
+    for _ in range(MAX_SONG_ATTEMPTS):
+        song = generate_lyrics(theme, avoid_titles=history, lessons=lessons)
+        lines = extract_lyric_lines(song["lyrics"])
+        if not is_repeat(song, history) and 14 <= len(lines) <= 40:
+            break
+        print(f"[manifestation] Not using {song['title']!r} (a repeat, or the wrong length) -- writing another")
+        history.append(history_entry(song))
+    slug = _plain(song["title"].split("|")[0]).replace(" ", "-")[:50]
+    return {
+        "id": f"{date.today().isoformat()}-{slug}", "theme": theme, **song,
+        "scenes": generate_line_scenes(lines, character_description),
+    }
+
+
+def load_next_pending_song(queue_dir: Path) -> tuple[Path, dict] | None:
+    for path in sorted(queue_dir.glob("*.json")):
+        try:
+            song = json.loads(path.read_text())
+            missing = [k for k in SONG_KEYS if not song.get(k)]
+            if not missing:
+                return path, song
+            print(f"::warning::Skipping unusable song {path.name}: missing {missing}")
+        except ValueError as e:
+            print(f"::warning::Skipping unusable song {path.name}: {e}")
+    return None

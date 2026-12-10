@@ -1,3 +1,4 @@
+import json
 from unittest.mock import MagicMock, patch
 
 from pipeline.config import TRACKS
@@ -19,6 +20,7 @@ def test_refill_skips_non_story_content_types_without_calling_generate_stories()
     assert non_story_keys, "this test needs at least one non-story track to be meaningful"
 
     with patch("run_weekly_story_refill.GEMINI_API_KEY", "fake-key"), \
+         patch("run_weekly_story_refill._top_up"), \
          patch("run_weekly_story_refill.research_outliers", return_value=[]), \
          patch("run_weekly_story_refill.generate_stories", return_value=[]) as mock_generate_stories, \
          patch("run_weekly_story_refill.generate_next_episode", return_value=MagicMock()), \
@@ -34,6 +36,7 @@ def test_refill_refreshes_outlier_hooks_for_every_story_track():
     assert story_keys, "this test needs at least one story track to be meaningful"
 
     with patch("run_weekly_story_refill.GEMINI_API_KEY", "fake-key"), \
+         patch("run_weekly_story_refill._top_up"), \
          patch("run_weekly_story_refill.research_outliers", return_value=[]) as mock_research, \
          patch("run_weekly_story_refill.generate_stories", return_value=[]), \
          patch("run_weekly_story_refill.generate_next_episode", return_value=MagicMock()), \
@@ -51,6 +54,7 @@ def test_refill_one_tracks_research_failure_does_not_block_others():
         return []
 
     with patch("run_weekly_story_refill.GEMINI_API_KEY", "fake-key"), \
+         patch("run_weekly_story_refill._top_up"), \
          patch("run_weekly_story_refill.research_outliers", side_effect=fake_research), \
          patch("run_weekly_story_refill.generate_stories", return_value=[]) as mock_generate_stories, \
          patch("run_weekly_story_refill.generate_next_episode", return_value=MagicMock()), \
@@ -61,3 +65,29 @@ def test_refill_one_tracks_research_failure_does_not_block_others():
     called_keys = {c.args[0].key for c in mock_generate_stories.call_args_list}
     assert "teens" not in called_keys  # the track that failed never got to generate_stories
     assert "adults" in called_keys  # but the other tracks still did
+
+
+def test_songs_are_topped_up_without_repeating_queued_ones(tmp_path):
+    histories = []
+
+    def fake_song(theme, character, history, lessons):
+        histories.append(list(history))
+        n = len(histories)
+        return {"id": f"song-{n}", "title": f"T{n}", "hook_phrase": f"h{n}", "theme": theme}
+
+    with patch("run_weekly_story_refill.QUEUE_PENDING_DIR", tmp_path), \
+         patch("run_weekly_story_refill.write_song", side_effect=fake_song):
+        run_weekly_story_refill._top_up(TRACKS["manifestation"])
+        run_weekly_story_refill._top_up(TRACKS["manifestation"])  # already full: adds nothing
+
+    files = list((tmp_path / "manifestation").glob("*.json"))
+    assert len(files) == len(histories) == run_weekly_story_refill.TOP_UP_TO["song"]
+    assert "T1 (h1)" in histories[1]
+    assert {json.loads(f.read_text())["theme"] for f in files} == {"money", "motivation"}
+
+
+def test_gemini_being_down_does_not_fail_the_top_up(tmp_path):
+    with patch("run_weekly_story_refill.QUEUE_PENDING_DIR", tmp_path), \
+         patch("run_weekly_story_refill.generate_doodle_script",
+               side_effect=run_weekly_story_refill.GeminiUnavailable("busy")):
+        run_weekly_story_refill._top_up(TRACKS["math_explainers"])

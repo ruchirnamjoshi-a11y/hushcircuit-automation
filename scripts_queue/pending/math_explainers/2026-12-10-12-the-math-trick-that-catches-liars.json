@@ -1,0 +1,150 @@
+{
+  "id": "2026-12-10-12-the-math-trick-that-catches-liars",
+  "title": "The Math Trick That Catches Liars",
+  "description": "Real numbers have a secret pattern. Fake ones almost never do, and that's how cheaters get caught. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "This trick catches people faking their money.",
+      "kind": "scene",
+      "visual": "a stick figure detective in a trench coat with a magnifying glass studying a tall pile of papers"
+    },
+    {
+      "narration": "And it only needs the first digit.",
+      "kind": "card",
+      "text": "first digit"
+    },
+    {
+      "narration": "Take any big list of real numbers.",
+      "kind": "host",
+      "visual": "holding a very long blank paper scroll that unrolls to the floor"
+    },
+    {
+      "narration": "River lengths. City populations. Electric bills.",
+      "kind": "scene",
+      "visual": "a long winding blue river running past a little town with hills"
+    },
+    {
+      "narration": "How many start with a one?",
+      "kind": "host",
+      "visual": "thinking, finger on its chin"
+    },
+    {
+      "narration": "There are nine options, so you'd guess one in nine.",
+      "kind": "pie",
+      "slices": 9,
+      "highlight": 1
+    },
+    {
+      "narration": "Nope. It's about three in ten.",
+      "kind": "pie",
+      "slices": 10,
+      "highlight": 3
+    },
+    {
+      "narration": "And nines? Not even five percent.",
+      "kind": "card",
+      "text": "1s: 30%\n9s: 4.6%"
+    },
+    {
+      "narration": "Somebody noticed it in eighteen eighty-one, in a library book.",
+      "kind": "scene",
+      "visual": "an old bearded stick figure man in a suit reading a huge book in a library full of shelves"
+    },
+    {
+      "narration": "It was full of number tables, and only the front pages were filthy.",
+      "kind": "scene",
+      "visual": "close-up of a thick old open book with dirty smudged thumb prints on its first pages"
+    },
+    {
+      "narration": "People kept looking up the ones.",
+      "kind": "host",
+      "visual": "confused, head tilted"
+    },
+    {
+      "narration": "Why? Because most things grow.",
+      "kind": "scene",
+      "visual": "a stick figure farmer watching a giant plant shoot up into the sky"
+    },
+    {
+      "narration": "To get from one hundred to two hundred, you have to double.",
+      "kind": "card",
+      "text": "100 to 200\n= +100%"
+    },
+    {
+      "narration": "From nine hundred to a thousand? A tiny hop.",
+      "kind": "card",
+      "text": "900 to 1000\n= +11%"
+    },
+    {
+      "narration": "So growing numbers get stuck in the ones for ages.",
+      "kind": "scene",
+      "visual": "a tired snail slowly climbing up a very long steep green hill"
+    },
+    {
+      "narration": "And here's where it gets fun.",
+      "kind": "host",
+      "visual": "rubbing its hands together with a sly grin"
+    },
+    {
+      "narration": "People who fake numbers don't know that.",
+      "kind": "scene",
+      "visual": "a shady sweating stick figure man in a suit scribbling in a book at night under a lamp"
+    },
+    {
+      "narration": "They spread the digits out nice and even.",
+      "kind": "grid",
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ],
+      "highlights": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9
+      ]
+    },
+    {
+      "narration": "To them, that looks random.",
+      "kind": "scene",
+      "visual": "a smug stick figure man in a suit leaning back in an office chair, feet on the desk"
+    },
+    {
+      "narration": "To an investigator, it looks like a confession.",
+      "kind": "scene",
+      "visual": "stick figure investigators in trench coats bursting through an office door, surprised man in a suit"
+    },
+    {
+      "narration": "So if your numbers look perfectly fair,",
+      "kind": "host",
+      "visual": "nervous, sweating, tugging at its collar"
+    },
+    {
+      "narration": "somebody's probably on their way over.",
+      "kind": "scene",
+      "visual": "a police car with flashing lights speeding down a city street at night"
+    }
+  ],
+  "tags": [
+    "benfords law",
+    "math that catches fraud",
+    "numbers pattern",
+    "fraud detection",
+    "statistics explained",
+    "weird math facts",
+    "true crime math",
+    "math shorts"
+  ]
+}

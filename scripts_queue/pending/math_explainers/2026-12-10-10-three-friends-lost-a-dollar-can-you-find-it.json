@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-10-10-three-friends-lost-a-dollar-can-you-find-it",
+  "title": "Three Friends Lost a Dollar. Can You Find It?",
+  "description": "Three friends, thirty dollars, and one that vanishes. This riddle has been fooling people for decades. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Three friends just lost a dollar.",
+      "kind": "scene",
+      "visual": "confused stick figure friends with suitcases arguing in a hotel lobby"
+    },
+    {
+      "narration": "And you won't be able to find it.",
+      "kind": "host",
+      "visual": "smug grin, arms crossed"
+    },
+    {
+      "narration": "They get a hotel room for thirty bucks. Ten each.",
+      "kind": "card",
+      "text": "10 + 10 + 10\n= 30"
+    },
+    {
+      "narration": "Whoops. The room's only twenty-five.",
+      "kind": "scene",
+      "visual": "a stick figure hotel clerk with a bow tie slapping his forehead behind a wooden front desk"
+    },
+    {
+      "narration": "So the clerk sends the bellboy up with five dollars.",
+      "kind": "scene",
+      "visual": "a stick figure bellboy in a red uniform and round red cap climbing hotel stairs"
+    },
+    {
+      "narration": "But you can't split five between three people.",
+      "kind": "host",
+      "visual": "puzzled, scratching its head"
+    },
+    {
+      "narration": "So he gives back one each, and pockets two.",
+      "kind": "scene",
+      "visual": "a sneaky stick figure bellboy in a red uniform winking while sliding coins into his pocket"
+    },
+    {
+      "narration": "Now each friend has paid nine. That's twenty-seven.",
+      "kind": "card",
+      "text": "3 x 9 = 27"
+    },
+    {
+      "narration": "Plus the two in his pocket. Twenty-nine.",
+      "kind": "card",
+      "text": "27 + 2 = 29"
+    },
+    {
+      "narration": "But they started with thirty.",
+      "kind": "card",
+      "text": "30?!"
+    },
+    {
+      "narration": "Where's the other dollar?",
+      "kind": "host",
+      "visual": "panicking, hands on its head"
+    },
+    {
+      "narration": "Pause it if you want.",
+      "kind": "scene",
+      "visual": "a stick figure on hands and knees searching under a hotel bed with a flashlight"
+    },
+    {
+      "narration": "Okay. It was never missing.",
+      "kind": "card",
+      "text": "$0 missing"
+    },
+    {
+      "narration": "You got pickpocketed by a sentence.",
+      "kind": "scene",
+      "visual": "a sneaky masked stick figure thief tiptoeing away with a wallet at night"
+    },
+    {
+      "narration": "Look at that twenty-seven again.",
+      "kind": "host",
+      "visual": "squinting through a big magnifying glass"
+    },
+    {
+      "narration": "The bellboy's two is already inside it.",
+      "kind": "card",
+      "text": "27 =\n25 + 2"
+    },
+    {
+      "narration": "Twenty-five to the hotel, two to the thief.",
+      "kind": "scene",
+      "visual": "a hotel clerk and a bellboy in red standing side by side holding bags of gold coins"
+    },
+    {
+      "narration": "Adding it again counts the same two dollars twice.",
+      "kind": "host",
+      "visual": "facepalming"
+    },
+    {
+      "narration": "You should add the three they got back.",
+      "kind": "card",
+      "text": "27 + 3 = 30"
+    },
+    {
+      "narration": "All thirty, safe and sound.",
+      "kind": "scene",
+      "visual": "happy stick figure friends jumping for joy on a hotel bed"
+    },
+    {
+      "narration": "Twenty-nine only looked guilty because it was standing next to thirty.",
+      "kind": "scene",
+      "visual": "a nervous sweating stick figure in a police lineup under a bright light"
+    },
+    {
+      "narration": "The real thief was the bellboy.",
+      "kind": "host",
+      "visual": "gasping and pointing to the side"
+    },
+    {
+      "narration": "And he's long gone.",
+      "kind": "scene",
+      "visual": "a stick figure bellboy in a red uniform running into the sunset with a bag of coins"
+    }
+  ],
+  "tags": [
+    "missing dollar riddle",
+    "math riddle",
+    "brain teaser",
+    "logic puzzle",
+    "riddles with answers",
+    "tricky math",
+    "hotel riddle",
+    "math shorts"
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "id": "2026-12-10-02-why-your-line-is-always-the-slowest",
+  "title": "Why Your Line Is Always the Slowest",
+  "description": "You're not cursed. There's a real mathematical reason the other line always moves faster. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Your line is always the slowest.",
+      "kind": "scene",
+      "visual": "an annoyed stick figure leaning on a full shopping cart at the back of a long supermarket checkout line"
+    },
+    {
+      "narration": "You pick one. It stops dead.",
+      "kind": "host",
+      "visual": "arms crossed, tapping one foot, very annoyed"
+    },
+    {
+      "narration": "The line next to you starts flying.",
+      "kind": "scene",
+      "visual": "happy stick figures with shopping carts zooming past with speed lines in a bright supermarket"
+    },
+    {
+      "narration": "So, are you cursed?",
+      "kind": "card",
+      "text": "Cursed?"
+    },
+    {
+      "narration": "Nope. It's just math.",
+      "kind": "host",
+      "visual": "smug little smile with one finger raised"
+    },
+    {
+      "narration": "Say there are three checkouts, all equally good.",
+      "kind": "dots",
+      "rows": 1,
+      "cols": 3
+    },
+    {
+      "narration": "But somebody needs a price check, and somebody pays in coins.",
+      "kind": "scene",
+      "visual": "a little old lady stick figure with a grey bun pouring a giant heap of coins onto a supermarket counter, bored cashier"
+    },
+    {
+      "narration": "So which line wins is basically luck.",
+      "kind": "scene",
+      "visual": "three stick figures racing in shopping carts like race cars down a supermarket aisle"
+    },
+    {
+      "narration": "And you're only standing in one of them.",
+      "kind": "dots",
+      "rows": 1,
+      "cols": 3,
+      "highlight": 1
+    },
+    {
+      "narration": "One chance in three that yours is the fastest.",
+      "kind": "card",
+      "text": "1 in 3"
+    },
+    {
+      "narration": "So two times out of three, you watch somebody else win.",
+      "kind": "scene",
+      "visual": "a jealous stick figure in a supermarket line staring sideways at a stick figure celebrating with arms up"
+    },
+    {
+      "narration": "And with ten checkouts? You lose nine times out of ten.",
+      "kind": "dots",
+      "rows": 2,
+      "cols": 5,
+      "highlight": 1
+    },
+    {
+      "narration": "But here's the sneaky part.",
+      "kind": "host",
+      "visual": "leaning forward, whispering behind one hand"
+    },
+    {
+      "narration": "When you get the fast line, you don't notice.",
+      "kind": "scene",
+      "visual": "a cheerful stick figure whistling and strolling past a supermarket cash register carrying a bag"
+    },
+    {
+      "narration": "You just leave.",
+      "kind": "scene",
+      "visual": "a stick figure walking out of a supermarket door into bright sunshine with shopping bags"
+    },
+    {
+      "narration": "When you get the slow one, you've got ten whole minutes to be furious.",
+      "kind": "scene",
+      "visual": "a furious stick figure with a bright red face and steam coming out of its ears in a supermarket line"
+    },
+    {
+      "narration": "So your brain only saves the bad ones.",
+      "kind": "scene",
+      "visual": "a grumpy stick figure hugging an open treasure chest full of little dark storm clouds"
+    },
+    {
+      "narration": "Want the fix?",
+      "kind": "host",
+      "visual": "excited, holding up a glowing light bulb"
+    },
+    {
+      "narration": "One long line that feeds every checkout.",
+      "kind": "scene",
+      "visual": "one long snaking line of stick figures leading toward a row of counters in a big hall, seen from above"
+    },
+    {
+      "narration": "Banks do it. Airports do it.",
+      "kind": "scene",
+      "visual": "stick figures with suitcases standing in a winding airport line between rope barriers"
+    },
+    {
+      "narration": "Everybody waits about the same, so nobody feels robbed.",
+      "kind": "host",
+      "visual": "relaxed and calm, arms behind its head"
+    },
+    {
+      "narration": "So no, the universe doesn't hate you.",
+      "kind": "scene",
+      "visual": "a huge smiling galaxy with a friendly face patting a tiny stick figure on the head"
+    },
+    {
+      "narration": "It just has more lines than you do.",
+      "kind": "scene",
+      "visual": "one tiny lonely stick figure with a shopping cart facing an enormous endless row of supermarket counters"
+    }
+  ],
+  "tags": [
+    "why is my line always slowest",
+    "queue theory",
+    "supermarket line",
+    "probability explained",
+    "everyday math",
+    "life hacks math",
+    "waiting in line",
+    "math shorts"
+  ]
+}

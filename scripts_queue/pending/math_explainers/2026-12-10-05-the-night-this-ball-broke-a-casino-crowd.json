@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-10-05-the-night-this-ball-broke-a-casino-crowd",
+  "title": "The Night This Ball Broke a Casino Crowd",
+  "description": "In 1913 a roulette wheel did something so unlikely that a whole room went broke betting against it. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "This little ball ruined a room full of people.",
+      "kind": "scene",
+      "visual": "a small shiny white ball rolling on a big wheel of plain red and black wedges, close-up"
+    },
+    {
+      "narration": "Monte Carlo, nineteen thirteen.",
+      "kind": "scene",
+      "visual": "a grand palace casino at night beside the sea, stick figures in top hats and long gowns arriving"
+    },
+    {
+      "narration": "The roulette wheel lands on black.",
+      "kind": "scene",
+      "visual": "stick figures in top hats leaning over a big spinning wheel of plain red and black wedges"
+    },
+    {
+      "narration": "Then black. Then black again.",
+      "kind": "card",
+      "text": "black\nblack\nblack"
+    },
+    {
+      "narration": "After fifteen, the crowd goes nuts.",
+      "kind": "scene",
+      "visual": "a wild crowd of stick figures in top hats shoving and shouting around a green casino table"
+    },
+    {
+      "narration": "Red has to be next, right?",
+      "kind": "host",
+      "visual": "nodding confidently with two thumbs up"
+    },
+    {
+      "narration": "So they pile everything they've got on red.",
+      "kind": "scene",
+      "visual": "stick figures in fancy clothes dumping heaps of gold coins onto a bright red table"
+    },
+    {
+      "narration": "Black.",
+      "kind": "card",
+      "text": "BLACK"
+    },
+    {
+      "narration": "They double it. Black.",
+      "kind": "scene",
+      "visual": "a sweating rich stick figure in a top hat and monocle, trembling, throwing more gold coins on a table"
+    },
+    {
+      "narration": "Twenty in a row.",
+      "kind": "card",
+      "text": "20 in a row"
+    },
+    {
+      "narration": "They're begging for red now.",
+      "kind": "host",
+      "visual": "on its knees, hands clasped, pleading"
+    },
+    {
+      "narration": "It landed on black twenty-six times straight.",
+      "kind": "card",
+      "text": "26 in a row"
+    },
+    {
+      "narration": "The casino made millions.",
+      "kind": "scene",
+      "visual": "a jolly round stick figure banker pushing a wheelbarrow overflowing with gold coins"
+    },
+    {
+      "narration": "So what did everybody get wrong?",
+      "kind": "host",
+      "visual": "scratching its chin, puzzled"
+    },
+    {
+      "narration": "The ball doesn't remember.",
+      "kind": "scene",
+      "visual": "a round white ball with a cute clueless cartoon face sitting on a wheel of plain red and black wedges"
+    },
+    {
+      "narration": "Eighteen black pockets. Eighteen red. One green.",
+      "kind": "card",
+      "text": "18 black\n18 red\n1 green"
+    },
+    {
+      "narration": "So every spin, black has the same odds.",
+      "kind": "card",
+      "text": "18 out of 37"
+    },
+    {
+      "narration": "Even right after twenty-five blacks.",
+      "kind": "host",
+      "visual": "shrugging calmly"
+    },
+    {
+      "narration": "But here's the trap.",
+      "kind": "scene",
+      "visual": "a stick figure in a top hat about to step into a hidden pit covered with leaves in a forest"
+    },
+    {
+      "narration": "Twenty-six blacks from scratch? One in a hundred and thirty-seven million.",
+      "kind": "card",
+      "text": "1 in\n137,000,000"
+    },
+    {
+      "narration": "But once you've seen twenty-five, the last one's basically a coin flip.",
+      "kind": "scene",
+      "visual": "a stick figure in a suit flipping a big gold coin high in the air"
+    },
+    {
+      "narration": "They thought luck owed them one.",
+      "kind": "scene",
+      "visual": "a broke stick figure in a top hat with empty pockets turned inside out, walking in the rain at night"
+    },
+    {
+      "narration": "Luck didn't even know they were there.",
+      "kind": "scene",
+      "visual": "a round white ball with a cute face fast asleep and snoring on a wheel of plain red and black wedges"
+    }
+  ],
+  "tags": [
+    "gamblers fallacy",
+    "monte carlo 1913",
+    "roulette odds",
+    "probability explained",
+    "casino math",
+    "gambling math",
+    "math history",
+    "math shorts"
+  ]
+}

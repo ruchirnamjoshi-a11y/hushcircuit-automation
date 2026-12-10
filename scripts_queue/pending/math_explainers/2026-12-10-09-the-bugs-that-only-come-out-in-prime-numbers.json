@@ -1,0 +1,143 @@
+{
+  "id": "2026-12-10-09-the-bugs-that-only-come-out-in-prime-numbers",
+  "title": "The Bugs That Only Come Out in Prime Numbers",
+  "description": "Billions of cicadas hide for exactly 13 or 17 years, and the reason might be prime numbers. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "These bugs might be doing math.",
+      "kind": "scene",
+      "visual": "a cute chubby cartoon cicada bug wearing big round glasses, sitting on a branch"
+    },
+    {
+      "narration": "They hide underground for seventeen years.",
+      "kind": "scene",
+      "visual": "cutaway of underground soil with sleepy cartoon bugs in little holes between tree roots"
+    },
+    {
+      "narration": "Then billions crawl out, all at once.",
+      "kind": "scene",
+      "visual": "a forest full of cartoon bugs crawling up every tree, a terrified stick figure running away"
+    },
+    {
+      "narration": "Some wait thirteen years. Others, seventeen.",
+      "kind": "card",
+      "text": "13 or 17"
+    },
+    {
+      "narration": "Never twelve. Never eighteen.",
+      "kind": "host",
+      "visual": "wagging one finger, no"
+    },
+    {
+      "narration": "So why those two?",
+      "kind": "card",
+      "text": "Why?"
+    },
+    {
+      "narration": "Thirteen and seventeen are prime.",
+      "kind": "card",
+      "text": "17 = 17 x 1\n(that's it)"
+    },
+    {
+      "narration": "You can't split them into equal groups.",
+      "kind": "host",
+      "visual": "struggling to pull a big rope apart"
+    },
+    {
+      "narration": "Now say you're a cicada, and something wants to eat you.",
+      "kind": "scene",
+      "visual": "a trembling cartoon cicada bug on a branch looking up at a giant hungry bird"
+    },
+    {
+      "narration": "Say it has a big year every four years.",
+      "kind": "card",
+      "text": "4, 8, 12, 16"
+    },
+    {
+      "narration": "Come out every twelve? It's waiting for you every time.",
+      "kind": "grid",
+      "numbers": [
+        4,
+        8,
+        12,
+        16,
+        20,
+        24
+      ],
+      "highlights": [
+        12,
+        24
+      ]
+    },
+    {
+      "narration": "But come out every seventeen,",
+      "kind": "host",
+      "visual": "sneaking on tiptoe with a sly grin"
+    },
+    {
+      "narration": "and you only meet every sixty-eight years.",
+      "kind": "card",
+      "text": "4 x 17 = 68"
+    },
+    {
+      "narration": "The bird gives up.",
+      "kind": "scene",
+      "visual": "a skinny grumpy bird with a napkin around its neck sitting at an empty dinner table"
+    },
+    {
+      "narration": "Great story. One problem.",
+      "kind": "host",
+      "visual": "holding up one hand, wincing"
+    },
+    {
+      "narration": "Nobody's ever found an animal like that.",
+      "kind": "scene",
+      "visual": "a stick figure detective with a magnifying glass searching an empty forest"
+    },
+    {
+      "narration": "So other scientists think they're dodging each other.",
+      "kind": "scene",
+      "visual": "two groups of cartoon cicada bugs on two trees glaring at each other"
+    },
+    {
+      "narration": "If thirteens and seventeens mix, their kids might come out on the wrong year.",
+      "kind": "scene",
+      "visual": "one lonely confused baby cartoon bug standing in an empty snowy field"
+    },
+    {
+      "narration": "And primes keep them apart for ages.",
+      "kind": "card",
+      "text": "13 x 17\n= 221 years"
+    },
+    {
+      "narration": "We still don't know which one's right.",
+      "kind": "host",
+      "visual": "big shrug"
+    },
+    {
+      "narration": "But in twenty twenty-four, two of those giant groups finally lined up.",
+      "kind": "scene",
+      "visual": "stick figures with umbrellas walking through a town while cartoon bugs rain down from the sky"
+    },
+    {
+      "narration": "Next time: twenty-two forty-five.",
+      "kind": "card",
+      "text": "2245"
+    },
+    {
+      "narration": "The bugs are already counting.",
+      "kind": "scene",
+      "visual": "cozy underground hole with cute cartoon bugs sitting around a glowing candle, waiting"
+    }
+  ],
+  "tags": [
+    "cicadas prime numbers",
+    "17 year cicadas",
+    "math in nature",
+    "prime numbers explained",
+    "animal facts",
+    "nature math",
+    "cicada brood",
+    "math shorts"
+  ]
+}

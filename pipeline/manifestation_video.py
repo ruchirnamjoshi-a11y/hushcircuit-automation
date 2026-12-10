@@ -146,7 +146,7 @@ def synthesize_song(lyrics_text: str, style_tags: str, duration_seconds: float, 
             # pool congestion ("No GPU was available after 60s..."). Ones
             # not retried here, since neither clears in minutes.
             msg = str(e)
-            if "ZeroGPU quota" in msg or "No GPU was available" in msg:
+            if "ZeroGPU quota" in msg or "ZeroGPU runs limit" in msg or "No GPU was available" in msg:
                 raise ZeroGPUQuotaExhausted(msg) from e
             last_error = e
             suffix = f", retrying in {ACE_STEP_RETRY_DELAY_SECONDS}s" if attempt < ACE_STEP_RETRIES else ""

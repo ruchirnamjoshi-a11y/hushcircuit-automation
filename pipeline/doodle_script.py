@@ -132,10 +132,12 @@ def validate(data: dict) -> DoodleScript:
 
 
 def load_next_pending(queue_dir: Path) -> Optional[tuple[Path, DoodleScript]]:
-    pending = sorted(queue_dir.glob("*.json"))
-    if not pending:
-        return None
-    return pending[0], validate(json.loads(pending[0].read_text()))
+    for path in sorted(queue_dir.glob("*.json")):
+        try:
+            return path, validate(json.loads(path.read_text()))
+        except ValueError as e:  # one bad file mustn't block the ones behind it
+            print(f"::warning::Skipping unusable script {path.name}: {e}")
+    return None
 
 
 # --- writing new ones -----------------------------------------------------

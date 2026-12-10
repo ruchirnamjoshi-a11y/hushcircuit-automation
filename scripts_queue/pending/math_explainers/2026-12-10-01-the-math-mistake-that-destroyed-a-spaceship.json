@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-10-01-the-math-mistake-that-destroyed-a-spaceship",
+  "title": "The Math Mistake That Destroyed a Spaceship",
+  "description": "NASA lost a hundred-million-dollar spaceship, and nothing on it was broken. Somebody just forgot the units. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "NASA lost a spaceship to bad homework.",
+      "kind": "scene",
+      "visual": "a boxy cartoon space probe with one big solar panel tumbling out of control above a huge orange planet, starry black sky"
+    },
+    {
+      "narration": "A hundred and twenty-five million dollars. Gone.",
+      "kind": "card",
+      "text": "$125,000,000"
+    },
+    {
+      "narration": "Nothing broke. Nobody pushed the wrong button.",
+      "kind": "host",
+      "visual": "shrugging with both arms, totally baffled face"
+    },
+    {
+      "narration": "So what killed it?",
+      "kind": "card",
+      "text": "What happened?"
+    },
+    {
+      "narration": "In nineteen ninety-eight, it blasted off for Mars.",
+      "kind": "scene",
+      "visual": "a white rocket blasting off from a sandy beach with huge clouds of smoke, tiny stick figures cheering"
+    },
+    {
+      "narration": "It flew for nine months straight.",
+      "kind": "scene",
+      "visual": "a boxy cartoon space probe drifting peacefully past colorful planets and stars, seen from far away"
+    },
+    {
+      "narration": "On the way, it kept firing little thrusters to stay balanced.",
+      "kind": "scene",
+      "visual": "close-up of a boxy cartoon space probe puffing out tiny clouds of gas from its side in starry space"
+    },
+    {
+      "narration": "Every puff nudged it slightly off course.",
+      "kind": "host",
+      "visual": "being blown sideways by a gust of wind, leaning over, hair flying"
+    },
+    {
+      "narration": "So a computer on Earth added up all the nudges.",
+      "kind": "scene",
+      "visual": "a stick figure engineer in a white shirt and tie sitting at a huge old beige computer, seen from behind, in an office"
+    },
+    {
+      "narration": "That computer counted in pounds.",
+      "kind": "card",
+      "text": "Team A:\npounds"
+    },
+    {
+      "narration": "The navigation team thought it was newtons.",
+      "kind": "card",
+      "text": "Team B:\nnewtons"
+    },
+    {
+      "narration": "Same number. Totally different push.",
+      "kind": "host",
+      "visual": "looking confused, scratching its head with one hand"
+    },
+    {
+      "narration": "One pound of push is about four and a half newtons.",
+      "kind": "card",
+      "text": "1 pound =\n4.45 newtons"
+    },
+    {
+      "narration": "So every nudge was four and a half times stronger than they thought.",
+      "kind": "scene",
+      "visual": "a stick figure astronaut gently poking a space probe with one finger and the probe being flung violently away, starry space"
+    },
+    {
+      "narration": "But here's the worst part.",
+      "kind": "host",
+      "visual": "leaning forward with a worried grimace"
+    },
+    {
+      "narration": "Some of the navigators noticed something was off.",
+      "kind": "scene",
+      "visual": "a nervous stick figure in a shirt and tie looking through a big telescope in an office, sweating"
+    },
+    {
+      "narration": "They said so. It never got chased down.",
+      "kind": "scene",
+      "visual": "a stick figure boss with a mustache drinking coffee with feet up on a desk, ignoring a worried stick figure waving its arms"
+    },
+    {
+      "narration": "So the ship reached Mars,",
+      "kind": "scene",
+      "visual": "a boxy cartoon space probe flying straight toward a giant orange planet that fills half the picture"
+    },
+    {
+      "narration": "about a hundred miles lower than planned.",
+      "kind": "card",
+      "text": "100 miles\ntoo low"
+    },
+    {
+      "narration": "It dipped into the air, and nobody ever heard from it again.",
+      "kind": "scene",
+      "visual": "a burning space probe streaking like a fireball through an orange sky above red desert mountains"
+    },
+    {
+      "narration": "So next time you lose a point for forgetting the units,",
+      "kind": "scene",
+      "visual": "a grumpy stick figure teacher with a grey bun holding a big red pen at a classroom desk"
+    },
+    {
+      "narration": "just remember.",
+      "kind": "host",
+      "visual": "one hand on its heart, solemn sad face"
+    },
+    {
+      "narration": "NASA lost a whole spaceship.",
+      "kind": "scene",
+      "visual": "a sad stick figure astronaut in a white space suit sitting alone at a tiny school desk in a classroom"
+    }
+  ],
+  "tags": [
+    "mars climate orbiter",
+    "nasa math mistake",
+    "metric vs imperial",
+    "space disaster",
+    "unit conversion",
+    "math fails",
+    "nasa facts",
+    "math stories"
+  ]
+}
