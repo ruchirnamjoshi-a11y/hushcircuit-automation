@@ -50,9 +50,11 @@ don't affect the exit code.
 from __future__ import annotations
 
 import argparse
+import json
 import sys
 import traceback
 import zlib
+from datetime import datetime, timezone
 from pathlib import Path
 from typing import Optional
 
@@ -76,13 +78,18 @@ from pipeline.config import (
     Track,
     youtube_token_path,
 )
+from pipeline.doodle_script import DoodleScriptRejected, generate_doodle_script
+from pipeline.doodle_script import load_next_pending as load_next_pending_doodle
+from pipeline.doodle_script import to_dict as doodle_to_dict
+from pipeline.doodle_video import make_doodle_video
+from pipeline.kokoro_tts import KokoroUnavailable
 from pipeline.manifestation_lyrics import GeminiUnavailable
 from pipeline.feedback import get_recent_lessons, record_published_video
 from pipeline.manifestation_video import ACEStepUnavailable, ZeroGPUQuotaExhausted
 from pipeline.math_scripts import load_next_pending as load_next_pending_math
 from pipeline.scripts import Script, load_next_pending, mark_used
 from pipeline.shorts import assemble_short
-from pipeline.state import already_produced_today, mark_produced_today
+from pipeline.state import already_produced_today, days_since_produced, mark_produced_today
 from pipeline.thumbnail import generate_thumbnail
 from pipeline.tts import synthesize_script_for_track
 from pipeline.upload import upload_daily_video
@@ -441,6 +448,71 @@ def run_math_track(track: Track, dry_run: bool = False, privacy_status: str = "p
     return True
 
 
+# GitHub runs the "every 4 hours" schedule as rarely as twice a day, so from
+# this hour (UTC) on, a doodle track makes everything it still owes today
+# instead of one video per run.
+DOODLE_CATCH_UP_HOUR = 18
+# A must_post track this many days past its last upload fails the run, so
+# GitHub emails about it.
+MAX_QUIET_DAYS = 2
+
+
+def run_doodle_track(track: Track, dry_run: bool = False, privacy_status: str = "private") -> bool:
+    """Produces + uploads one-minute stick-figure explainers (see
+    pipeline.doodle_script / doodle_video). Uses the next queued script if
+    there is one, otherwise has Gemini write (and fact-check) a fresh one,
+    so it never runs dry."""
+    if not dry_run and not youtube_token_path(track.key).exists():
+        print(f"[{track.key}] No YouTube OAuth token yet for this channel — skipping until it's set up.")
+        return True
+    if not dry_run and already_produced_today(track.key, limit=track.videos_per_day):
+        print(f"[{track.key}] Already produced today's videos — skipping until tomorrow.")
+        return True
+
+    catching_up = not dry_run and datetime.now(timezone.utc).hour >= DOODLE_CATCH_UP_HOUR
+    while True:
+        _produce_doodle(track, dry_run, privacy_status)
+        if not catching_up or already_produced_today(track.key, limit=track.videos_per_day):
+            return True
+
+
+def _produce_doodle(track: Track, dry_run: bool, privacy_status: str) -> None:
+    used_dir = QUEUE_USED_DIR / track.key
+    queued = load_next_pending_doodle(QUEUE_PENDING_DIR / track.key)
+    if queued is not None:
+        script_path, script = queued
+    else:
+        print(f"[{track.key}] Queue empty — writing a new script (Gemini)...")
+        script_path, script = None, generate_doodle_script(track)
+    print(f"[{track.key}] Producing: {script.title} ({script.id})")
+
+    run_dir = OUTPUT_DIR / track.key / script.id
+    run_dir.mkdir(parents=True, exist_ok=True)
+    video_path, thumbnail_path = make_doodle_video(script, run_dir, track.voice, _story_seed(script.id))
+
+    print(f"[{track.key}] Uploading (dry_run={dry_run})...")
+    upload_result = upload_daily_video(
+        script, video_path, thumbnail_path, track,
+        privacy_status=privacy_status, dry_run=dry_run, is_short=True,
+    )
+    print(upload_result)
+    if dry_run:
+        return
+    # Recorded straight after the upload, and the used script is saved even
+    # when it was written on the spot: that's how later runs know which
+    # topics are already done.
+    mark_produced_today(track.key)
+    record_published_video(track.key, upload_result["video"]["video_id"], script.id, script.title)
+    if script_path is not None:
+        mark_used(script_path, used_dir)
+    else:
+        used_dir.mkdir(parents=True, exist_ok=True)
+        (used_dir / f"{script.id}.json").write_text(
+            json.dumps(doodle_to_dict(script), indent=2, ensure_ascii=False)
+        )
+    print(f"[{track.key}] Done.")
+
+
 def run_manifestation_track(track: Track, dry_run: bool = False, privacy_status: str = "private") -> bool:
     """Produces + uploads one manifestation/affirmation song video. Unlike
     every other track, there's no pre-authored queue to consume — lyrics
@@ -590,6 +662,8 @@ def run(dry_run: bool = False, privacy_status: str = "private", track_key: Optio
         try:
             if track.content_type == "canvas":
                 run_math_track(track, dry_run=dry_run, privacy_status=privacy_status)
+            elif track.content_type == "doodle":
+                run_doodle_track(track, dry_run=dry_run, privacy_status=privacy_status)
             elif track.content_type == "song":
                 run_manifestation_track(track, dry_run=dry_run, privacy_status=privacy_status)
             else:
@@ -632,6 +706,9 @@ def run(dry_run: bool = False, privacy_status: str = "private", track_key: Optio
             # timeouts, each an uncaught crash before this existed.
             print(f"[{track.key}] Cloudflare unavailable: {e}")
             print(f"[{track.key}] Aborting this track — will retry on the next scheduled run.")
+        except (KokoroUnavailable, DoodleScriptRejected) as e:
+            print(f"[{track.key}] {type(e).__name__}: {e}")
+            print(f"[{track.key}] Aborting this track — will retry on the next scheduled run.")
         except ACEStepUnavailable as e:
             # ACE-Step's Space itself flaked out (RepositoryNotFoundError,
             # a 403 fetching the generated file) across every retry, not a
@@ -646,6 +723,13 @@ def run(dry_run: bool = False, privacy_status: str = "private", track_key: Optio
             any_failed = True
             print(f"[{track.key}] FAILED:")
             traceback.print_exc()
+
+    if not dry_run:
+        for track in tracks:
+            quiet = days_since_produced(track.key) if track.must_post and not track.paused else None
+            if quiet is not None and quiet > MAX_QUIET_DAYS:
+                any_failed = True
+                print(f"::error::[{track.key}] Nothing has been posted for {quiet} days — see this run's log for why.")
 
     return 1 if any_failed else 0
 

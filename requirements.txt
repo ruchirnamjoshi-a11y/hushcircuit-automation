@@ -13,6 +13,8 @@ python-dotenv==1.0.1
 pytest==8.3.3
 playwright==1.62.0
 gradio_client==2.6.0
+# Fun By Math's voice (pipeline.kokoro_tts): open source, free, runs on CPU.
+kokoro-onnx==0.6.1
 faster-whisper==1.2.1
 # faster-whisper declares "av>=11" with no upper bound, so a fresh CI
 # install silently picks up whatever's newest -- PyAV 19.0.0 (2026-10)

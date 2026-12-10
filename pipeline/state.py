@@ -42,6 +42,16 @@ def already_produced_today(track_key: str, limit: int = 1, state_dir: Path = STA
     return produced_count_today(track_key, state_dir) >= limit
 
 
+def days_since_produced(track_key: str, state_dir: Path = STATE_DIR) -> int | None:
+    """Days since this track last posted, or None if it never has."""
+    path = _state_path(track_key, state_dir)
+    try:
+        last = json.loads(path.read_text()).get("last_produced_date")
+        return (date.today() - date.fromisoformat(last)).days
+    except (OSError, ValueError, TypeError):
+        return None
+
+
 def mark_produced_today(track_key: str, state_dir: Path = STATE_DIR) -> None:
     """Increments today's count (starting fresh at 1 if the stored state is
     from an earlier day, or this is the first video produced today)."""

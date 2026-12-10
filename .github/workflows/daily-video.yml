@@ -87,11 +87,13 @@ jobs:
       - name: Install Python dependencies
         run: pip install -r requirements.txt
 
-      - name: Install Playwright's Chromium (math_explainers track only)
-        # No AI video model involved — pipeline.canvas_video renders
-        # hand-authored canvas animations with a real headless browser.
-        # --with-deps pulls the system libs Chromium needs on a bare runner.
-        run: playwright install --with-deps chromium
+      - name: Cache the Kokoro voice model
+        # 350MB, downloaded and checksum-verified by pipeline.kokoro_tts on
+        # the first run only.
+        uses: actions/cache@v4
+        with:
+          path: models/kokoro
+          key: kokoro-model-files-v1.1
 
       - name: Restore YouTube OAuth tokens (one per channel/track)
         # A track's secret being unset is fine — run_daily.py skips that

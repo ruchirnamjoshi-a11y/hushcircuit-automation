@@ -11,6 +11,7 @@ was previously done interactively in Claude Code sessions. Daily production
 
 from __future__ import annotations
 
+import base64
 import json
 import re
 import time
@@ -161,12 +162,17 @@ GEMINI_503_MAX_RETRIES = 3
 GEMINI_503_RETRY_DELAY_SECONDS = 15
 
 
-def _call_gemini_raw(prompt: str, response_schema: dict) -> dict:
+def _call_gemini_raw(
+    prompt: str, response_schema: dict, model: str = GEMINI_MODEL, image_jpeg: Optional[bytes] = None,
+) -> dict:
     if not GEMINI_API_KEY:
         raise RuntimeError("GEMINI_API_KEY is not set")
-    url = f"https://generativelanguage.googleapis.com/v1beta/models/{GEMINI_MODEL}:generateContent"
+    url = f"https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent"
+    parts: list[dict] = [{"text": prompt}]
+    if image_jpeg is not None:
+        parts.append({"inline_data": {"mime_type": "image/jpeg", "data": base64.b64encode(image_jpeg).decode()}})
     body = {
-        "contents": [{"parts": [{"text": prompt}]}],
+        "contents": [{"parts": parts}],
         "generationConfig": {
             "responseMimeType": "application/json",
             "responseSchema": response_schema,

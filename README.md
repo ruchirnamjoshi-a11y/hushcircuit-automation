@@ -30,13 +30,38 @@ this changes if a track re-enables `Track.produce_long_form=True`.
 | **Adults & middle-aged** | Guy (warm, mature) | Cinematic, painterly, reflective | No | Standalone story per day |
 | **Women** | Jenny (warm, comforting) | Elegant, soft, rose-gold | No | Standalone story per day |
 | **Original hero saga** | Christopher (deep, dramatic) | Bold comic-book/graphic-novel | No | **Serialized** — one ongoing story, new episode each day, not standalone (see below) |
-| **Fun By Math** (`math_explainers`) | Christopher (edge-tts) | Hand-authored canvas animation — no AI images at all | No | Up to 2/day (`videos_per_day=2`); zero AI-generation cost (see below) |
+| **Fun By Math** (`math_explainers`) | Kokoro `am_onyx` | Stick-figure doodles, a new drawing every ~2.5s | No | Up to 2/day (`videos_per_day=2`), writes its own scripts (see below) |
 
 Configured in `pipeline/config.py`'s `TRACKS` dict — voice, illustration
 style prompt, YouTube category, `made_for_kids` flag, and extra tags per
 track all live there.
 
-### Fun By Math is a different content pipeline entirely — no AI images
+### Fun By Math: stick-figure doodle explainers
+
+`content_type="doodle"` — one-minute cartoons about surprising stories in
+numbers. Per video (`run_daily.run_doodle_track`):
+
+1. **Script** (`pipeline.doodle_script`) — the next file in
+   `scripts_queue/pending/math_explainers/`, or if there's none, Gemini picks
+   a topic, writes it, and a second pass fact-checks it and sends it back
+   until it passes. If nothing passes, nothing is posted that run.
+2. **Voice** (`pipeline.kokoro_tts`) — Kokoro, open source, runs on the CI
+   machine. Its per-sound timings are what the cuts and captions land on.
+3. **Pictures** (`pipeline.doodle_video`) — scenes and the blue-haired host
+   (`assets/doodle/host_ref.jpg`) come from Cloudflare; Gemini then looks at
+   every drawing and bad ones are redrawn, or replaced with a card. Anything
+   where the number matters (cards, dots, pies, grids) is drawn in code,
+   because image models can't count.
+
+`must_post=True` makes the run fail — so GitHub sends an email — if the
+channel goes more than two days without a video.
+
+### The older canvas pipeline (kept, unused)
+
+Before December 2026 this track used hand-authored canvas animations
+(`content_type="canvas"`, `run_daily.run_math_track`). No track uses it now,
+so CI no longer installs Playwright. The rest of this section describes it.
+
 
 Every other track illustrates each scene with an AI image (`pipeline.
 ai_image`, Cloudflare). `math_explainers` doesn't call any image-generation

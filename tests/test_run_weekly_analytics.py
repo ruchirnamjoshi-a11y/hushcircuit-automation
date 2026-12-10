@@ -5,7 +5,7 @@ from pipeline.config import TRACKS
 
 import run_weekly_analytics
 
-MATH_TRACK = TRACKS["math_explainers"]  # content_type="canvas", not auto-refilled
+MATH_TRACK = dataclasses.replace(TRACKS["math_explainers"], content_type="canvas")  # not auto-refilled
 
 
 def test_warn_if_queue_low_stays_silent_for_story_tracks():

@@ -8,7 +8,8 @@ from pipeline.config import TRACKS
 import run_daily
 
 TEENS_TRACK = TRACKS["teens"]  # produce_long_form=False, shares_images_with=""
-MATH_TRACK = TRACKS["math_explainers"]  # content_type="canvas"
+# No live track uses the canvas pipeline any more; this keeps it covered.
+MATH_TRACK = dataclasses.replace(TRACKS["math_explainers"], content_type="canvas")
 
 # kids/hindi_mythology were retired from production (2026-09-15) and no
 # longer exist in pipeline.config.TRACKS, but they were the only two real
@@ -111,7 +112,8 @@ def test_run_track_raises_quota_exhausted_from_reference_portrait_probe(tmp_path
 
 
 def test_run_skips_remaining_tracks_after_quota_exhaustion():
-    with patch("run_daily.run_track", side_effect=CloudflareQuotaExhausted("exhausted")) as mock_run_track:
+    with patch("run_daily.run_track", side_effect=CloudflareQuotaExhausted("exhausted")) as mock_run_track, \
+         patch("run_daily.days_since_produced", return_value=0):
         exit_code = run_daily.run(dry_run=False)
 
     # every track attempted exactly once before giving up (first raises,
@@ -549,6 +551,8 @@ def test_run_dispatches_canvas_tracks_to_run_math_track():
         raise AssertionError("run_track should not be called for a content_type='canvas' track")
 
     with patch("run_daily.run_track", side_effect=fake_run_track), \
+         patch.dict("run_daily.TRACKS", {"math_explainers": MATH_TRACK}), \
+         patch("run_daily.days_since_produced", return_value=0), \
          patch("run_daily.run_math_track", return_value=True) as mock_math:
         run_daily.run(dry_run=False, track_key="math_explainers")
 

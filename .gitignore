@@ -7,3 +7,4 @@ output/
 secrets/
 .pytest_cache/
 .DS_Store
+models/

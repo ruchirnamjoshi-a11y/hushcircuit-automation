@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-09-why-two-small-pizzas-are-a-total-scam",
+  "title": "Why Two Small Pizzas Are a Total Scam",
+  "description": "Two twelve-inch pizzas sound like more food than one eighteen-inch pizza, but geometry proves otherwise. The math reveals why you are paying for extra crust instead of delicious toppings. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "You are starving at a pizza parlor.",
+      "kind": "scene",
+      "visual": "A diner sitting at a checkered restaurant table rubbing their stomach hungrily."
+    },
+    {
+      "narration": "A pair of twelve-inch pies costs thirty bucks.",
+      "kind": "scene",
+      "visual": "A waiter balancing a tall stack of cardboard pizza boxes on a tray."
+    },
+    {
+      "narration": "One giant eighteen-inch pie costs the same.",
+      "kind": "scene",
+      "visual": "A pizza chef sliding a massive round pie out of a glowing stone brick oven."
+    },
+    {
+      "narration": "Which order actually gives you more food?",
+      "kind": "host",
+      "visual": "tapping chin with a thoughtful, puzzled look"
+    },
+    {
+      "narration": "Your brain says twelve and twelve makes twenty-four.",
+      "kind": "scene",
+      "visual": "A customer smiling smugly while tapping their temple like a genius."
+    },
+    {
+      "narration": "Twenty-four sounds way bigger than eighteen.",
+      "kind": "card",
+      "text": "12 + 12 = 24\n24 > 18"
+    },
+    {
+      "narration": "Your brain got tricked by basic geometry.",
+      "kind": "host",
+      "visual": "facepalming with an exasperated groan behind round glasses"
+    },
+    {
+      "narration": "You do not eat pizza across.",
+      "kind": "scene",
+      "visual": "A confused man in a restaurant holding a wooden ruler stick over a whole pizza on a table."
+    },
+    {
+      "narration": "You eat pizza by area.",
+      "kind": "card",
+      "text": "Area =\npi x r x r"
+    },
+    {
+      "narration": "A twelve-inch pie has a six-inch radius.",
+      "kind": "scene",
+      "visual": "A pizza chef in a tall white hat pointing a wooden spoon at the middle of one whole round pizza on a counter."
+    },
+    {
+      "narration": "That gives you one hundred thirteen square inches.",
+      "kind": "card",
+      "text": "3.14 x 6 x 6\n= 113 sq in"
+    },
+    {
+      "narration": "Double it, and you get two hundred twenty-six.",
+      "kind": "card",
+      "text": "113 + 113\n= 226 sq in"
+    },
+    {
+      "narration": "Now look at the eighteen-inch beast.",
+      "kind": "scene",
+      "visual": "A gigantic pizza completely covering the surface of a rustic wooden tabletop."
+    },
+    {
+      "narration": "Its radius is nine inches.",
+      "kind": "card",
+      "text": "3.14 x 9 x 9\n= 254 sq in"
+    },
+    {
+      "narration": "That single pie is two hundred fifty-four square inches.",
+      "kind": "host",
+      "visual": "jaw dropped with eyes wide open behind glasses"
+    },
+    {
+      "narration": "The big one wins by almost a whole slice.",
+      "kind": "scene",
+      "visual": "A single cheesy pizza slice resting on an antique brass balance scale."
+    },
+    {
+      "narration": "But here is the weird part.",
+      "kind": "host",
+      "visual": "leaning forward conspiratorially with a sly grin"
+    },
+    {
+      "narration": "With smaller pies, you bought way more crust.",
+      "kind": "scene",
+      "visual": "A messy pile of dry pizza crusts abandoned on a grease-stained plate."
+    },
+    {
+      "narration": "Two small pies give you seventy-five inches of edge.",
+      "kind": "scene",
+      "visual": "A pizza chef in a white hat looking at an enormous tangled pile of bread crusts taller than he is."
+    },
+    {
+      "narration": "The big pie gives you only fifty-seven.",
+      "kind": "card",
+      "text": "Crust edge:\nTwo 12s: 75 in\nOne 18: 57 in"
+    },
+    {
+      "narration": "The giant pie trades useless crust for pure cheese.",
+      "kind": "scene",
+      "visual": "A hand pulling a hot slice of pizza upwards with thick gooey cheese stretching down."
+    },
+    {
+      "narration": "So next time you are starving at that counter,",
+      "kind": "host",
+      "visual": "waving one hand dismissively with a confident smirk"
+    },
+    {
+      "narration": "never let a pizzeria sell you smaller circles.",
+      "kind": "scene",
+      "visual": "A delighted customer devouring a giant slice of pizza beside a stack of empty plates."
+    }
+  ],
+  "tags": [
+    "pizza math",
+    "math puzzles",
+    "geometry tricks",
+    "circle area",
+    "pizza scam",
+    "math shorts",
+    "fun math",
+    "geometry explained"
+  ]
+}

@@ -36,6 +36,7 @@ jobs:
           write_token adults "${{ secrets.YOUTUBE_TOKEN_B64_ADULTS }}"
           write_token women "${{ secrets.YOUTUBE_TOKEN_B64_WOMEN }}"
           write_token hero_saga "${{ secrets.YOUTUBE_TOKEN_B64_HERO_SAGA }}"
+          write_token math_explainers "${{ secrets.YOUTUBE_TOKEN_B64_MATH_EXPLAINERS }}"
 
       - name: Pull weekly analytics
         env:

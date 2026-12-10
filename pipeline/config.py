@@ -20,6 +20,11 @@ SECRETS_DIR = ROOT_DIR / "secrets"
 # math_explainers track — math_pieces/<piece_id>/piece.html, one directory
 # per piece. Not AI-generated visuals: real code, rendered deterministically.
 MATH_PIECES_DIR = ROOT_DIR / "math_pieces"
+# Downloaded TTS model files (gitignored; cached between CI runs).
+MODELS_DIR = ROOT_DIR / "models" / "kokoro"
+# The doodle track's caption/card font and its main character's reference art.
+DOODLE_FONT = ROOT_DIR / "assets" / "fonts" / "ComicNeue-Bold.ttf"
+DOODLE_HOST_REFERENCE = ROOT_DIR / "assets" / "doodle" / "host_ref.jpg"
 
 NICHE = os.environ.get("NICHE", "Daily stories for every age")
 
@@ -90,7 +95,9 @@ class Track:
     # hand-authored canvas-animation piece (pipeline.canvas_video,
     # run_daily.run_math_track) — no AI images at all, real code rendered
     # deterministically. image_style_prefix/suffix are unused for "canvas"
-    # tracks; pass empty strings.
+    # tracks; pass empty strings. "doodle": one-minute stick-figure
+    # explainers (pipeline.doodle_script + doodle_video, run_daily.
+    # run_doodle_track) -- a new AI drawing every couple of seconds.
     content_type: str = "story"
     # How many videos/day this track's daily-limit gate (pipeline.state)
     # allows before skipping for the rest of the day. 1 for every existing
@@ -114,6 +121,12 @@ class Track:
     # every time. Empty disables outlier research for this track (no
     # query = nothing sensible to search for).
     research_query: str = ""
+    # True for a live channel that's supposed to post every day: if it goes
+    # more than a couple of days without a successful upload, run_daily.py
+    # exits non-zero so GitHub emails about it. Without this, every "skip
+    # and retry next run" case shows as a green run forever (Fun By Math
+    # went quiet for two weeks that way).
+    must_post: bool = False
 
 
 # Category IDs are YouTube's fixed video categories (24 = Entertainment,
@@ -255,22 +268,20 @@ TRACKS: dict[str, Track] = {
     "math_explainers": Track(
         key="math_explainers",
         label="Fun By Math",
-        voice="en-US-ChristopherNeural",
-        image_style_prefix="",  # unused -- content_type="canvas", see pipeline.canvas_video
+        voice="am_onyx",  # Kokoro, see pipeline.kokoro_tts
+        image_style_prefix="",  # unused -- content_type="doodle", see pipeline.doodle_video
         image_style_suffix="",
         made_for_kids=False,
         category_id="27",  # Education
         story_guidance=(
-            "Not used for automated generation yet -- each piece is a "
-            "hand-authored canvas animation (math_pieces/<id>/piece.html, "
-            "built on pipeline/canvas_lib/helpers.js) paired with a short "
-            "narration-line script, queued the same way story scripts are. "
-            "See run_daily.run_math_track."
+            "Not used -- doodle scripts have their own prompts, see "
+            "pipeline.doodle_script."
         ),
         extra_tags=["math", "cool math facts", "math explained", "learn math"],
         produce_long_form=False,
-        content_type="canvas",
+        content_type="doodle",
         videos_per_day=2,
+        must_post=True,
     ),
     "manifestation": Track(
         key="manifestation",
