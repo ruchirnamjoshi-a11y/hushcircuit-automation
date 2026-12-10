@@ -1,6 +1,11 @@
 import json
-from unittest.mock import patch
+from unittest.mock import MagicMock, patch
 
+import pytest
+import requests
+
+import pipeline.manifestation_lyrics as ml
+import pipeline.story_writer as sw
 from pipeline.config import QUEUE_PENDING_DIR
 from pipeline.manifestation_lyrics import (
     SONG_KEYS,
@@ -73,3 +78,17 @@ def test_every_queued_song_is_usable():
         assert all(song.get(k) for k in SONG_KEYS), path.name
         pictured = {line.lower() for line in song["scenes"]}
         assert all(line.lower() in pictured for line in extract_lyric_lines(song["lyrics"])), path.name
+
+
+@pytest.mark.parametrize("call", [lambda: ml._call_gemini("p", {}), lambda: sw._call_gemini_raw("p", {})])
+def test_a_dropped_connection_is_retried(call):
+    good = MagicMock(status_code=200)
+    good.json.return_value = {"candidates": [{"content": {"parts": [{"text": '{"ok": 1}'}]}}]}
+    dropped = requests.exceptions.ConnectionError("Remote end closed connection")
+    with patch("requests.post", side_effect=[dropped, good]), patch("time.sleep"), \
+         patch.object(ml, "GEMINI_API_KEY", "k"), patch.object(sw, "GEMINI_API_KEY", "k"):
+        assert call() == {"ok": 1}
+    with patch("requests.post", side_effect=dropped), patch("time.sleep"), \
+         patch.object(ml, "GEMINI_API_KEY", "k"), patch.object(sw, "GEMINI_API_KEY", "k"):
+        with pytest.raises(ml.GeminiUnavailable):
+            call()

@@ -170,7 +170,7 @@ def _call_gemini(prompt: str, schema: dict) -> dict:
     for attempt in range(GEMINI_503_MAX_RETRIES + 1):
         try:
             response = requests.post(url, params={"key": GEMINI_API_KEY}, json=body, timeout=REQUEST_TIMEOUT_SECONDS)
-        except requests.exceptions.Timeout as e:
+        except (requests.exceptions.Timeout, requests.exceptions.ConnectionError) as e:
             # A read timeout raises before any response exists, so it never
             # reaches the status_code check below and skipped this retry
             # loop entirely (confirmed in production: run 32834495308 hit
@@ -179,7 +179,7 @@ def _call_gemini(prompt: str, schema: dict) -> dict:
             if attempt < GEMINI_503_MAX_RETRIES:
                 time.sleep(GEMINI_503_RETRY_DELAY_SECONDS)
                 continue
-            raise GeminiUnavailable(f"Gemini timed out on every retry: {e}") from e
+            raise GeminiUnavailable(f"Gemini timed out or dropped the connection on every retry: {e}") from e
         if response.status_code in (429, 503):
             if attempt < GEMINI_503_MAX_RETRIES:
                 time.sleep(GEMINI_503_RETRY_DELAY_SECONDS)
