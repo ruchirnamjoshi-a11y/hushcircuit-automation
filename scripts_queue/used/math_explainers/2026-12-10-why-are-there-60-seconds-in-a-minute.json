@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-10-why-are-there-60-seconds-in-a-minute",
+  "title": "Why Are There 60 Seconds in a Minute?",
+  "description": "You count everything in tens, except time. Blame the Babylonians, and their fingers. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Look at a clock.",
+      "kind": "scene",
+      "visual": "plain pure white background, a big round wall clock, plain white face with only tick marks, one short thick hand pointing up-left and one long hand pointing up-right, centered"
+    },
+    {
+      "narration": "Sixty seconds. Sixty minutes.",
+      "kind": "card",
+      "text": "60"
+    },
+    {
+      "narration": "But you count everything else in tens.",
+      "kind": "host",
+      "visual": "plain pure white background, the stick figure holding up both hands with all ten fingers spread wide, happy, full body"
+    },
+    {
+      "narration": "So why does time run on sixty?",
+      "kind": "card",
+      "text": "Why 60?"
+    },
+    {
+      "narration": "Blame the Babylonians.",
+      "kind": "scene",
+      "visual": "a stick figure man with a round white head and a long curly black beard wearing a simple tan robe, standing proudly with hands on hips in front of a huge stepped mud-brick ziggurat temple, desert, blue sky with small clouds"
+    },
+    {
+      "narration": "Four thousand years ago, they pressed their numbers into clay.",
+      "kind": "scene",
+      "visual": "close-up of a stick figure hand pushing a reed stick into a brown clay tablet covered in small wedge-shaped dents, on a wooden table"
+    },
+    {
+      "narration": "And they counted in sixties.",
+      "kind": "scene",
+      "visual": "a bearded stick figure in a tan robe sitting on the ground in a desert surrounded by dozens of small round pebbles arranged in neat rows, pointing at them, blue sky"
+    },
+    {
+      "narration": "One theory says it started on the hand.",
+      "kind": "host",
+      "visual": "plain pure white background, the stick figure staring with huge curious eyes at its own raised open hand, full body"
+    },
+    {
+      "narration": "Use your thumb to count the joints on your other four fingers.",
+      "kind": "hand",
+      "visual": "plain pure white background, one large simple cartoon human hand, open palm facing the viewer, four fingers straight up and the thumb folded across touching the index finger, clear lines at each finger joint"
+    },
+    {
+      "narration": "Three joints, four fingers: twelve.",
+      "kind": "card",
+      "text": "3 x 4 = 12"
+    },
+    {
+      "narration": "Every time you hit twelve, raise a finger on the other hand.",
+      "kind": "host",
+      "visual": "plain pure white background, the stick figure proudly raising one hand high with a single finger pointing up, full body"
+    },
+    {
+      "narration": "Five fingers, five twelves:",
+      "kind": "card",
+      "text": "5 x 12"
+    },
+    {
+      "narration": "that makes sixty.",
+      "kind": "card",
+      "text": "= 60"
+    },
+    {
+      "narration": "But here's why it stuck.",
+      "kind": "host",
+      "visual": "plain pure white background, the stick figure smiling slyly with one index finger raised, both eyes visible through clear glasses, full body"
+    },
+    {
+      "narration": "Sixty splits perfectly into halves, thirds, quarters, fifths, and sixths.",
+      "kind": "scene",
+      "visual": "plain pure white background, a big round pie seen from above cut into six equal slices slightly pulled apart, golden crust"
+    },
+    {
+      "narration": "Now try splitting a hundred into thirds.",
+      "kind": "scene",
+      "visual": "a stressed sweating stick figure merchant with a round white head at a wooden market stall, struggling to saw a gold coin in half, scattered gold coins, ancient market street"
+    },
+    {
+      "narration": "It's a mess.",
+      "kind": "card",
+      "text": "33.333…"
+    },
+    {
+      "narration": "France tried it anyway.",
+      "kind": "scene",
+      "visual": "a small crowd of cheering stick figures with round white heads wearing floppy red soft caps, fists raised, in an old Paris street, no flags"
+    },
+    {
+      "narration": "In seventeen ninety-three, they ordered ten-hour days, with a hundred minutes in every hour.",
+      "kind": "scene",
+      "visual": "a smug stick figure with a round white head wearing a wide sideways black Napoleon bicorne hat and a blue military coat, standing beside a giant round clock with a completely blank white face and two hands"
+    },
+    {
+      "narration": "Almost nobody used it.",
+      "kind": "scene",
+      "visual": "an annoyed stick figure with a round white head shrugging in front of a giant round clock with a completely blank white face and two hands, empty old town square, grey sky"
+    },
+    {
+      "narration": "Within two years, it was gone.",
+      "kind": "scene",
+      "visual": "plain pure white background, an old broken round clock with a completely blank white face sticking out of a metal trash can, a few flies buzzing"
+    },
+    {
+      "narration": "So every time you check the time,",
+      "kind": "host",
+      "visual": "plain pure white background, the stick figure looking down at a watch on its wrist, full body"
+    },
+    {
+      "narration": "you're still counting on a Babylonian's fingers.",
+      "kind": "scene",
+      "visual": "a giant smiling ancient king with a round white head and a very long curly black beard, tan robe, towering behind modern city skyscrapers at night, waving one big open hand, starry sky"
+    }
+  ],
+  "tags": [
+    "why 60 seconds in a minute",
+    "babylonian numbers",
+    "base 60",
+    "history of time",
+    "math history",
+    "number facts",
+    "decimal time",
+    "why 60 minutes in an hour"
+  ]
+}
