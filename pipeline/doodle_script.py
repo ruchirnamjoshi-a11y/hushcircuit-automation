@@ -51,6 +51,7 @@ class Shot:
     highlight: int = 0  # dots/pie: how many are coloured in
     numbers: list[int] = field(default_factory=list)  # grid
     highlights: list[int] = field(default_factory=list)  # grid: which of them are coloured in
+    claims: list[int] = field(default_factory=list)  # pipeline.research: which sourced claims this line rests on
 
 
 @dataclass
@@ -219,6 +220,25 @@ Already done, so don't repeat these or anything close to them:
 {lessons}
 Then set best_index (0-7) to the one a bored teenager would be least able to scroll past."""
 
+PICTURE_RULES = """EVERY SHOT HAS ONE PICTURE, showing precisely what that line says:
+- "host": our main character (a blue-haired stick figure with glasses) alone on white, doing something. \
+Put the action and emotion in `visual` ("shrugging with a confused face"). Use 4-6 times, never twice running.
+- "scene": a full cartoon scene. `visual` describes place, characters, action and props in one vivid \
+sentence. Use 8-12 times, each in a different setting. Illustrators draw words, flags, maps, clock faces, \
+calendars, dice, playing cards, screens, finger-counting and exact quantities WRONG, so never ask for those: \
+no writing, no digits, no "exactly seven". The picture must plainly show what the line says, not a \
+pretty place loosely related to it; if a line has no obvious picture, make it a host or card shot. No real person's name; describe them ("an old greek man with a \
+white beard in a toga"). Nothing gory or frightening.
+- "card": big handwritten text in `text`, for the key number, sum or word. At most 16 characters per line, \
+up to 4 lines, which appear one at a time ("47 x 99", "4700\\n- 47\\n= 4653"). Use 3-6 times, never more than three running.
+- "dots": a grid of `rows` by `cols` dots (max 12 each), the first `highlight` coloured in.
+- "pie": a circle cut into `slices` equal pieces, the first `highlight` coloured in.
+- "grid": a list of actual `numbers` (max 50) with the special ones listed in `highlights`.
+Anything where a QUANTITY matters must be card, dots, pie or grid -- never scene or host. At most 18 \
+host+scene shots.
+
+"""
+
 SCRIPT_PROMPT = """Write a one-minute cartoon Short for the YouTube channel "Fun By Math".
 
 Topic: {title}
@@ -241,24 +261,7 @@ at least once, with real numbers.
 - 18 to 24 shots, 130-170 spoken words in total. Each shot is ONE sentence or clause of 3-14 words. Spell \
 out every number the way it's said aloud ("seventeen ninety-three", "forty-nine"). No digits or symbols in narration.
 
-EVERY SHOT HAS ONE PICTURE, showing precisely what that line says:
-- "host": our main character (a blue-haired stick figure with glasses) alone on white, doing something. \
-Put the action and emotion in `visual` ("shrugging with a confused face"). Use 4-6 times, never twice running.
-- "scene": a full cartoon scene. `visual` describes place, characters, action and props in one vivid \
-sentence. Use 8-12 times, each in a different setting. Illustrators draw words, flags, maps, clock faces, \
-calendars, dice, playing cards, screens, finger-counting and exact quantities WRONG, so never ask for those: \
-no writing, no digits, no "exactly seven". The picture must plainly show what the line says, not a \
-pretty place loosely related to it; if a line has no obvious picture, make it a host or card shot. No real person's name; describe them ("an old greek man with a \
-white beard in a toga"). Nothing gory or frightening.
-- "card": big handwritten text in `text`, for the key number, sum or word. At most 16 characters per line, \
-up to 4 lines, which appear one at a time ("47 x 99", "4700\\n- 47\\n= 4653"). Use 3-6 times, never more than three running.
-- "dots": a grid of `rows` by `cols` dots (max 12 each), the first `highlight` coloured in.
-- "pie": a circle cut into `slices` equal pieces, the first `highlight` coloured in.
-- "grid": a list of actual `numbers` (max 50) with the special ones listed in `highlights`.
-Anything where a QUANTITY matters must be card, dots, pie or grid -- never scene or host. At most 18 \
-host+scene shots.
-
-Title: under 60 characters, a curiosity question or claim in plain words, no emoji, no hashtags.
+""" + PICTURE_RULES + """Title: under 60 characters, a curiosity question or claim in plain words, no emoji, no hashtags.
 Description: two friendly sentences plus "New math doodles every day." Tags: 8 short search phrases.
 
 Here's the narration of one that worked, for rhythm (don't reuse its content):
