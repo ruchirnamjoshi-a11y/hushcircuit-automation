@@ -2,13 +2,16 @@ name: Daily Video
 
 on:
   schedule:
-    # Every 4 hours, not once a day: if Cloudflare's free image quota is
+    # Many times a day, not once: if Cloudflare's free image quota is
     # exhausted, run_daily.py aborts the whole run rather than publishing a
     # video with no matching artwork (see run_daily.py's docstring) —
     # running repeatedly lets that abort get retried later the same day
     # once quota resets. pipeline/state.py stops a track that already
     # succeeded earlier in the day from being produced again.
-    - cron: '0 */4 * * *'
+    # Every 2 hours at :23, because GitHub silently skips most scheduled runs,
+    # especially on the hour: "0 */4" really fired about every 9 hours, with
+    # gaps up to 28. A run with nothing left to do finishes in a minute or two.
+    - cron: '23 */2 * * *'
   workflow_dispatch:
     inputs:
       privacy:
