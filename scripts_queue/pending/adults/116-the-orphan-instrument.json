@@ -1,0 +1,71 @@
+{
+  "id": "the-orphan-instrument",
+  "title": "The Orphan Instrument",
+  "description": "A retired music teacher restores a broken cello, finding his own lost voice in the process.",
+  "tags": [
+    "music",
+    "healing",
+    "retirement",
+    "passion",
+    "second chance"
+  ],
+  "character_reference": "a tall older man with deep laugh lines, wearing a thick cable-knit wool sweater with leather elbow patches",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The cello case had sat in the damp corner of the attic for thirty years, its strings rusted and silent.",
+      "on_screen_text": "THE SILENT CASE",
+      "duration_hint": 9.0,
+      "visual": "close-up of a dusty, scuffed velvet-lined wooden instrument case resting on dark floorboards in an attic with shafts of light"
+    },
+    {
+      "narration": "Julian lifted the battered wooden body, feeling the hollow weight of a career he had abandoned after the accident.",
+      "on_screen_text": "HOLDING THE PAST",
+      "duration_hint": 9.0,
+      "visual": "medium shot of an older man gently lifting a dark wooden cello from its open case, dust rising in a beam of warm sunlight"
+    },
+    {
+      "narration": "His fingers were stiff and calloused from years of manual labor, unaccustomed to the delicate geometry of wood.",
+      "on_screen_text": "STIFF FINGERS",
+      "duration_hint": 9.0,
+      "visual": "close-up of calloused, weathered hands carefully cleaning dust from the scroll and tuning pegs of a vintage wooden cello"
+    },
+    {
+      "narration": "Night after night, he sanded down the cracked bridge and replaced every snapped cord with careful precision.",
+      "on_screen_text": "RESTOUNDING REPAIR",
+      "duration_hint": 9.0,
+      "visual": "macro shot of hands using small metal tools to adjust the bridge of a cello on a workbench lit by a focused gooseneck lamp"
+    },
+    {
+      "narration": "When he finally drew the bow across the newly strung C-string, the resonant chord shook the silent room.",
+      "on_screen_text": "THE FIRST NOTE",
+      "duration_hint": 9.0,
+      "visual": "close-up of a horsehair bow being drawn smoothly across smooth wooden strings, creating visible vibration in the air"
+    },
+    {
+      "narration": "Tears welled in his eyes as decades of quiet loneliness dissolved into the soaring, bittersweet melody.",
+      "on_screen_text": "BREAKING THE SILENCE",
+      "duration_hint": 9.0,
+      "visual": "medium close-up of a man eyes closed playing the cello with deep emotional intensity, warm lamplight reflecting in his glasses"
+    },
+    {
+      "narration": "Neighbors stopped on the sidewalk outside, listening to the music that had finally returned to the old house.",
+      "on_screen_text": "HEARD OUTSIDE",
+      "duration_hint": 9.0,
+      "visual": "shot from inside a cozy room looking out a rain-streaked window onto a quiet evening street with warm streetlights glowing"
+    },
+    {
+      "narration": "This touching real-life account shows that our passions never truly die, they simply wait for us to return.",
+      "on_screen_text": "HEART TOUCHING",
+      "duration_hint": 9.0,
+      "visual": "close-up of a polished wooden cello leaning against a cozy armchair in a room filled with books, warm ambient glow"
+    },
+    {
+      "narration": "Follow along for more inspiring stories about rediscovering the music inside your soul.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.0,
+      "visual": "warm cinematic portrait of an older man smiling gently while holding a violin bow, peaceful and fulfilled expression"
+    }
+  ]
+}

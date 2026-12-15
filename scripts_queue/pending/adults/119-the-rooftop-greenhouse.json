@@ -1,0 +1,71 @@
+{
+  "id": "the-rooftop-greenhouse",
+  "title": "The Rooftop Greenhouse",
+  "description": "A retired urban worker transforms a concrete rooftop into a thriving garden, bringing neighbors together.",
+  "tags": [
+    "urban garden",
+    "community",
+    "retirement",
+    "nature",
+    "hope"
+  ],
+  "character_reference": "an elderly man with a white beard and weather-worn skin, wearing a plaid flannel shirt and denim overalls",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The concrete rooftop was barren and gray, baking under the harsh glare of the downtown summer sun.",
+      "on_screen_text": "THE BARREN ROOF",
+      "duration_hint": 9.0,
+      "visual": "wide shot of a vast empty grey concrete rooftop overlooking a sprawling city skyline under a bright hazy summer sky"
+    },
+    {
+      "narration": "Samuel carried up the first bag of rich black soil, determined to turn the wasteland into something green.",
+      "on_screen_text": "FIRST BAG OF SOIL",
+      "duration_hint": 9.0,
+      "visual": "medium shot of an elderly man carrying a heavy sack of dark soil across a sunny rooftop, wearing work overalls"
+    },
+    {
+      "narration": "Day after day, he hauled watering cans up four flights of stairs when the elevator stubbornly broke down.",
+      "on_screen_text": "HAULING WATER",
+      "duration_hint": 9.0,
+      "visual": "close-up of weathered hands pouring water from a galvanized metal watering can onto fresh green sprouts in a wooden planter"
+    },
+    {
+      "narration": "Passersby below laughed at the old man planting tomatoes on top of a forbidding industrial building.",
+      "on_screen_text": "DOUBTERS BELOW",
+      "duration_hint": 9.0,
+      "visual": "low angle shot looking up from a busy city street toward a distant rooftop figure tending plants against a blue sky"
+    },
+    {
+      "narration": "By autumn, however, lush green vines and vibrant red tomatoes spilled over the edge of homemade wooden crates.",
+      "on_screen_text": "THE HARVEST",
+      "duration_hint": 9.0,
+      "visual": "close-up of ripe red tomatoes hanging from lush green vines in a sunlit rooftop garden with wooden planters"
+    },
+    {
+      "narration": "Neighbors began coming upstairs with empty baskets, eager to share in the unexpected rooftop oasis.",
+      "on_screen_text": "NEIGHBORS GATHER",
+      "duration_hint": 9.0,
+      "visual": "medium shot of diverse neighbors smiling and sharing harvested vegetables on a green rooftop garden at golden hour"
+    },
+    {
+      "narration": "The grey city felt a little softer now that someone had taken the time to plant seeds of life.",
+      "on_screen_text": "CITY OASIS",
+      "duration_hint": 9.0,
+      "visual": "wide panoramic shot of a lush green rooftop garden contrasting against a glowing sunset city skyline, warm golden light"
+    },
+    {
+      "narration": "True stories of community remind us that one person's vision can bring an entire neighborhood to life.",
+      "on_screen_text": "TRUE STORY",
+      "duration_hint": 9.0,
+      "visual": "close-up of fresh green herbs growing in a wooden planter box catching warm evening sunlight, peaceful and serene"
+    },
+    {
+      "narration": "Follow along for more inspiring stories about building beauty in the middle of concrete jungles.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.0,
+      "visual": "warm portrait of an elderly man smiling gently in a rooftop garden surrounded by lush green foliage at sunset"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "the-botanical-journal",
+  "title": "The Botanical Journal",
+  "description": "A botanical illustrator abandons commercial advertising commissions to document rare alpine flora in remote wilderness reserves.",
+  "tags": [
+    "botany",
+    "art",
+    "nature",
+    "solitude",
+    "passion"
+  ],
+  "character_reference": "a woman in her early thirties with short dark pixie-cut hair, wearing a forest green cardigan and ink-stained fingers",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They told you that painting wild mosses and endangered ferns wouldn't pay the rent in a fast-paced digital world.",
+      "on_screen_text": "WILD MOSSES",
+      "duration_hint": 9.1,
+      "visual": "close up of a fine-tip watercolor brush applying vibrant green pigment onto textured cotton paper"
+    },
+    {
+      "narration": "For years, I spent my days designing sterile corporate logos that vanished from memory before the week was even over.",
+      "on_screen_text": "STERILE LOGOS",
+      "duration_hint": 9.5,
+      "visual": "medium shot of a glowing computer monitor displaying minimalist vector graphics in a drab office cubicle"
+    },
+    {
+      "narration": "They wanted bright commercial flash while my heart lived in the quiet details of damp woodland undergrowth.",
+      "on_screen_text": "QUIET DETAILS",
+      "duration_hint": 9.1,
+      "visual": "low angle shot of a ceramic palette filled with earthy watercolors resting on a rustic wooden tabletop"
+    },
+    {
+      "narration": "Closing the design software for the final time felt like opening a heavy window to let fresh pine air indoors.",
+      "on_screen_text": "CLOSING THE APP",
+      "duration_hint": 9.5,
+      "visual": "close up of a hand clicking a mouse to shut down a glowing laptop screen in a dim room"
+    },
+    {
+      "narration": "With my leather satchel and heavy watercolor blocks, I set up my camp deep within the protected mountain valley.",
+      "on_screen_text": "THE MOUNTAIN VALLEY",
+      "duration_hint": 9.5,
+      "visual": "medium wide shot of a small wooden camp stool set up beside a rushing mountain stream surrounded by ferns"
+    },
+    {
+      "narration": "Hours passed as I studied the intricate symmetry of a rare alpine blossom blooming against gray granite stones.",
+      "on_screen_text": "STUDYING THE BLOOM",
+      "duration_hint": 9.1,
+      "visual": "close up of a magnifying glass held over a delicate white mountain flower growing out of mossy rock crevices"
+    },
+    {
+      "narration": "When your work reflects the patient rhythm of the natural world, you never have to chase trends again.",
+      "on_screen_text": "PATIENT RHYTHM",
+      "duration_hint": 9.1,
+      "visual": "warm natural sunlight falling across open pages of a watercolor journal filled with detailed botanical sketches"
+    },
+    {
+      "narration": "If you are ready to cultivate a life rooted in your truest passions, follow along for more daily inspiration.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.5,
+      "visual": "soft morning light filtering through dense pine canopy onto a rustic wooden drawing table outdoors"
+    }
+  ]
+}

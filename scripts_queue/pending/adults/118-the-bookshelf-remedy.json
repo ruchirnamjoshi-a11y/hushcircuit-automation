@@ -1,0 +1,71 @@
+{
+  "id": "the-bookshelf-remedy",
+  "title": "The Bookshelf Remedy",
+  "description": "A woman inherits her grandmother's dusty used bookstore and discovers forgotten letters between the pages.",
+  "tags": [
+    "bookstore",
+    "heritage",
+    "letters",
+    "discovery",
+    "nostalgia"
+  ],
+  "character_reference": "a woman in her late thirties with wavy dark hair tied in a messy scarf, wearing a thrifted green cardigan and round glasses",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The little bookstore smelled of old paper, vanilla, and fifty years of accumulated quiet memories.",
+      "on_screen_text": "THE OLD BOOKSHOP",
+      "duration_hint": 9.0,
+      "visual": "wide shot of tall wooden bookshelves overflowing with vintage books in a cozy independent bookshop lit by warm overhead pendants"
+    },
+    {
+      "narration": "Clara dusted off the high shelves, preparing to sell the building and leave her past behind for good.",
+      "on_screen_text": "PREPARING TO SELL",
+      "duration_hint": 9.0,
+      "visual": "medium shot of a woman standing on a wooden library ladder wiping dust from a leather book spine with a soft white cloth"
+    },
+    {
+      "narration": "As she opened a heavy leather-bound poetry collection, a faded envelope slipped out onto the floor.",
+      "on_screen_text": "A HIDDEN LETTER",
+      "duration_hint": 9.0,
+      "visual": "close-up of an aged cream-colored envelope falling through the air between towering rows of rustic wooden bookshelves"
+    },
+    {
+      "narration": "The handwriting belonged to her grandfather, written during a summer they spent apart before she was born.",
+      "on_screen_text": "GRANDFATHER'S HAND",
+      "duration_hint": 9.0,
+      "visual": "close-up of hands unfolding a delicate handwritten letter covered in fountain pen ink, soft window light filtering through dust"
+    },
+    {
+      "narration": "Reading his words, she understood the deep roots that kept her grandmother anchored to this very corner.",
+      "on_screen_text": "DISCOVERING ROOTS",
+      "duration_hint": 9.0,
+      "visual": "medium close-up of a woman reading a vintage letter with an emotional, reflective expression, warm cozy interior lighting"
+    },
+    {
+      "narration": "Clara walked over to the front door and quietly flipped the weathered 'For Sale' sign back to closed.",
+      "on_screen_text": "CHANGING HER MIND",
+      "duration_hint": 9.0,
+      "visual": "close-up of hands turning a rustic wooden plaque on a glass shop door from 'For Sale' to 'Open', warm interior glow"
+    },
+    {
+      "narration": "Some inheritances are not measured in money, but in the places that hold our family's beating heart.",
+      "on_screen_text": "FAMILY HEART",
+      "duration_hint": 9.0,
+      "visual": "sunlight streaming through a dusty bookshop window illuminating floating dust motes and cozy reading armchairs"
+    },
+    {
+      "narration": "Heart-touching stories like this remind us to look closer at the treasures left behind by those we love.",
+      "on_screen_text": "HEART TOUCHING",
+      "duration_hint": 9.0,
+      "visual": "close-up of antique books stacked neatly on a wooden table beside a steaming ceramic mug of tea, cozy atmosphere"
+    },
+    {
+      "narration": "Follow along for more daily stories about finding your true purpose in unexpected places.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.0,
+      "visual": "warm cinematic portrait of a smiling woman standing among cozy bookshelves with soft amber background lighting"
+    }
+  ]
+}

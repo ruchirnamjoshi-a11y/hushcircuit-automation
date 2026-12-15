@@ -1,0 +1,71 @@
+{
+  "id": "the-potters-apprentice",
+  "title": "The Potter's Apprentice",
+  "description": "An aging artisan learns that true mastery comes from letting go of perfection.",
+  "tags": [
+    "artisan",
+    "craft",
+    "acceptance",
+    "wisdom",
+    "growth"
+  ],
+  "character_reference": "a weathered elderly woman with silver hair tied back in a loose bun, wearing a clay-stained canvas apron over a linen tunic",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Martha watched the clay spin on the wheel, its asymmetrical curve defying every rule she had spent decades teaching.",
+      "on_screen_text": "THE IMPERFECT BOWL",
+      "duration_hint": 9.0,
+      "visual": "close-up of wet gray clay spinning rapidly on a wooden pottery wheel, hands gently guiding the uneven surface, flying clay mist"
+    },
+    {
+      "narration": "Her young apprentice stood nervously by the kiln, waiting for the harsh judgment she always delivered.",
+      "on_screen_text": "WAITING FOR VERDICT",
+      "duration_hint": 9.0,
+      "visual": "medium shot of a young apprentice wiping clay from dusty hands, looking anxiously toward a gray-haired mentor in a rustic studio"
+    },
+    {
+      "narration": "For forty years, Martha had broken every vessel that strayed even a fraction of an inch from absolute symmetry.",
+      "on_screen_text": "FORTY YEARS OF RULES",
+      "duration_hint": 9.0,
+      "visual": "macro shot of shelves lined with rows of identical, perfectly round white ceramic bowls under cool overhead workshop light"
+    },
+    {
+      "narration": "She traced the crooked rim of the new bowl, feeling the unexpected warmth of its accidental grace.",
+      "on_screen_text": "ACCIDENTAL GRACE",
+      "duration_hint": 9.0,
+      "visual": "close-up of wrinkled fingers gently tracing the irregular, wavy rim of an unglazed earthenware bowl, dust motes in sunbeams"
+    },
+    {
+      "narration": "Instead of crushing the clay back into a lump, she smiled and placed it carefully onto the drying shelf.",
+      "on_screen_text": "SAVING THE FLAW",
+      "duration_hint": 9.0,
+      "visual": "medium close-up of hands placing a rustic crooked clay bowl onto a worn wooden shelf beside other pottery pieces, warm amber lighting"
+    },
+    {
+      "narration": "The apprentice stared in disbelief as the master craftsman accepted the mistake as a masterpiece.",
+      "on_screen_text": "A RARE SMILE",
+      "duration_hint": 9.0,
+      "visual": "medium shot of an elderly woman smiling warmly at a surprised young apprentice inside a sunlit craft workshop, cozy atmosphere"
+    },
+    {
+      "narration": "Life, she realized, was never meant to be a symmetrical vessel molded without scars.",
+      "on_screen_text": "LIFE'S SCARS",
+      "duration_hint": 9.0,
+      "visual": "sunlight streaming through a dusty studio window illuminating floating dust motes and rows of handmade pottery, peaceful mood"
+    },
+    {
+      "narration": "This heartwarming true story reminds us that beauty often lives inside our deepest flaws.",
+      "on_screen_text": "TRUE STORY",
+      "duration_hint": 9.0,
+      "visual": "close-up of a clay mug catching golden hour sunlight through a workshop window, textured earthy glaze, beautiful natural shadows"
+    },
+    {
+      "narration": "Follow along for more daily stories about finding grace in the unexpected turns of life.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.0,
+      "visual": "wide shot of a rustic artisan workshop illuminated by warm pendant lights as evening settles outside, tranquil and inviting"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "orbital-breach",
+  "title": "Neon Pulse — Episode 93: Orbital Breach",
+  "description": "Kael faces a massive enforcer lockdown after uploading the golden data core, forcing him into a desperate dash toward the upper atmospheric platforms.",
+  "tags": [
+    "action",
+    "sci-fi",
+    "superhero",
+    "thriller",
+    "animation"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 93,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The data core upload echoes through the chamber, triggering a deafening lockdown across the entire subterranean sector.",
+      "on_screen_text": "SYSTEM LOCKDOWN",
+      "duration_hint": 4.5,
+      "visual": "Wide angle view of a dark underground control room with heavy steel blast doors closing shut as fierce red warning lights flash rapidly across metal panels."
+    },
+    {
+      "narration": "Heavy enforcer units breach the lower tunnels, their weapons charging with blinding pulses of blue energy.",
+      "on_screen_text": "THE PURSUIT BEGINS",
+      "duration_hint": 4.3,
+      "visual": "Low angle shot of armored guards stepping out from heavy smoke in a narrow tunnel, holding advanced rifles that emit glowing blue light."
+    },
+    {
+      "narration": "Channeling the amber energy from his jacket, Kael shatters the overhead ventilation grate with a sudden kinetic shockwave.",
+      "on_screen_text": "DESPERATE EXIT",
+      "duration_hint": 5.2,
+      "visual": "Close-up action shot of glowing amber sparks flying outward as a gloved hand punches hard against a rusted metal ceiling grate, sending debris showering down."
+    },
+    {
+      "narration": "He hauls himself upward into the shaft just as a volley of plasma fire scorches the steel edges below.",
+      "on_screen_text": "NARROW ESCAPE",
+      "duration_hint": 4.5,
+      "visual": "Dynamic upward shot of a man climbing swiftly into a dark vertical vent pipe while bright blue energy blasts illuminate the smoky opening below."
+    },
+    {
+      "narration": "Crawling through the metallic maze, the holographic transmission from the mysterious woman flashes faintly in his mind.",
+      "on_screen_text": "FLASHING VISION",
+      "duration_hint": 4.5,
+      "visual": "Medium close-up of a man crawling through a narrow metallic tunnel, his eyes wide with concentration while a faint translucent blue glow reflects on his face."
+    },
+    {
+      "narration": "He kicks open an access hatch and emerges onto a dizzying open-air platform overlooking a vast neon-lit city at night.",
+      "on_screen_text": "CITY HIGH ALTITUDE",
+      "duration_hint": 4.8,
+      "visual": "Wide scenic shot from a towering skyscraper edge at night, showing endless glowing neon skylines under a dark cloudy sky with a lone figure standing tall."
+    },
+    {
+      "narration": "Suddenly, a colossal aerial gunship rises from the fog, locking its primary targeting laser directly onto his position.",
+      "on_screen_text": "SKYLINE AMBUSH",
+      "duration_hint": 4.8,
+      "visual": "Dramatic low angle shot of a massive sleek futuristic aircraft hovering menacingly among dark clouds, casting a sharp crimson laser beam downward."
+    },
+    {
+      "narration": "If you want to see how Kael survives the orbital strike and uncovers the truth, make sure to subscribe and follow along for the next chapter.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.6,
+      "visual": "Cinematic medium shot of a man turning sharply toward a massive approaching airship, holding out his glowing arm as crackling energy builds up around his fists."
+    }
+  ]
+}

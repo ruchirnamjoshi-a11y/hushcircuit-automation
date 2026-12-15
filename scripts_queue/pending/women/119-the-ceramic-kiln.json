@@ -1,0 +1,65 @@
+{
+  "id": "the-ceramic-kiln",
+  "title": "The Ceramic Kiln",
+  "description": "A potter breaks away from producing mass-market tableware to sculpt unpredictable, large-scale ceramic installations.",
+  "tags": [
+    "pottery",
+    "ceramics",
+    "sculpture",
+    "freedom",
+    "art"
+  ],
+  "character_reference": "a woman in her late twenties with curly dark brown hair tied in a messy scarf, wearing a clay-dusted canvas apron over a gray tee",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They told you to stick to matching dinnerware sets because unique sculptural pieces were too difficult to sell.",
+      "on_screen_text": "STICK TO SETS",
+      "duration_hint": 9.1,
+      "visual": "close up of wet gray clay spinning rapidly on a mechanical pottery wheel under bright overhead light"
+    },
+    {
+      "narration": "Catalog orders demanded identical bowls and uniform glazes that drained all the joy from working with raw earth.",
+      "on_screen_text": "UNIFORM GLAZES",
+      "duration_hint": 9.5,
+      "visual": "medium shot of shelves stacked with hundreds of identical white ceramic plates in a brightly lit industrial studio"
+    },
+    {
+      "narration": "They warned that stepping outside the commercial catalog would leave my studio empty and my shelves bare.",
+      "on_screen_text": "EMPTY SHELVES",
+      "duration_hint": 9.1,
+      "visual": "low angle shot looking up at tall metal shelving units holding stacks of heavy stoneware pottery"
+    },
+    {
+      "narration": "Instead of centering another batch of teacups, I wedged a fifty-pound block of heavy grogged clay onto the wheel.",
+      "on_screen_text": "THE HEAVY BLOCK",
+      "duration_hint": 9.5,
+      "visual": "close up of strong hands forcefully kneading and slamming a large lump of grey clay on a wooden wedging board"
+    },
+    {
+      "narration": "I let the clay rise into asymmetric, twisting forms that embraced every crack and fingerprint left behind.",
+      "on_screen_text": "ASYMMETRIC FORMS",
+      "duration_hint": 9.1,
+      "visual": "medium close up of fingers shaping a tall, organic, twisting earthenware vessel on a spinning pottery wheel"
+    },
+    {
+      "narration": "Opening the kiln after a high-firing revealed unpredictable flashes of iron and cobalt that no catalog could ever replicate.",
+      "on_screen_text": "THE KILN OPENING",
+      "duration_hint": 9.5,
+      "visual": "warm glowing interior of a brick kiln lighting up dark studio space as heavy metal door swings open"
+    },
+    {
+      "narration": "Imperfections aren't flaws in your art; they are the undeniable proof of your own free hand.",
+      "on_screen_text": "YOUR OWN HAND",
+      "duration_hint": 9.1,
+      "visual": "close up of textured glazed pottery surface showing rich earthy tones catching bright side lighting"
+    },
+    {
+      "narration": "If you are ready to break the mold and create without limits, follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.1,
+      "visual": "warm amber studio lighting reflecting off clay dust motes dancing in the quiet afternoon air"
+    }
+  ]
+}

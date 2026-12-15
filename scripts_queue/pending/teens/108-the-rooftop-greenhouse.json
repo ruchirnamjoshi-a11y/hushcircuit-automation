@@ -1,0 +1,65 @@
+{
+  "id": "the-rooftop-greenhouse",
+  "title": "The Rooftop Greenhouse",
+  "description": "An amateur gardener fights to save fragile seedlings through an unexpected cold snap.",
+  "tags": [
+    "gardening",
+    "resilience",
+    "plants",
+    "nature",
+    "hobby"
+  ],
+  "character_reference": "a tall teenager with wire-rimmed glasses, wearing a faded green hoodie and thick leather gardening gloves",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Wait for it. When the weather app drops the temperature to freezing overnight, your entire summer project is suddenly on the line.",
+      "on_screen_text": "FROST WARNING",
+      "duration_hint": 7.4,
+      "visual": "extreme close-up of frost crystals forming on the edge of a small ceramic planter, cold blue morning light"
+    },
+    {
+      "narration": "I spent three months nursing these heirloom tomato seedlings from tiny specks of green into actual thriving stems.",
+      "on_screen_text": "MONTHS OF WORK",
+      "duration_hint": 6.5,
+      "visual": "close-up of dirt-covered hands gently adjusting tiny green stems sprouting from dark compost inside a wooden box"
+    },
+    {
+      "narration": "Finding out about the frost advisory at eleven PM meant dropping everything and sprinting up the apartment fire escape.",
+      "on_screen_text": "MIDNIGHT DASH",
+      "duration_hint": 6.5,
+      "visual": "low angle shot running up metal stairs under a dark night sky, flashlight beam bouncing wildly against brick walls"
+    },
+    {
+      "narration": "The rooftop wind was brutal, threatening to rip the protective plastic sheeting right out of my cold fingers.",
+      "on_screen_text": "THE STRUGGLE",
+      "duration_hint": 6.1,
+      "visual": "medium shot fighting to secure flapping clear plastic over wooden plant beds against strong nighttime wind"
+    },
+    {
+      "narration": "Working alone by flashlight, I wrapped every single container in old wool sweaters and secured them with twine.",
+      "on_screen_text": "MAKESHIFT SHIELD",
+      "duration_hint": 6.1,
+      "visual": "close-up of fingers tying thick twine tightly around a burlap-wrapped ceramic pot, cold breath visible in the air"
+    },
+    {
+      "narration": "By the time I crawled back inside, my hands were entirely numb and I had zero clue if it would actually work.",
+      "on_screen_text": "FROZEN FINGERS",
+      "duration_hint": 6.5,
+      "visual": "indoor medium shot rubbing cold hands together under a yellow kitchen light, shadows cast against wooden cabinets"
+    },
+    {
+      "narration": "Opening the covers at sunrise revealed every single green leaf standing proud and completely untouched by the ice.",
+      "on_screen_text": "SURVIVED THE NIGHT",
+      "duration_hint": 7.0,
+      "visual": "close-up of dewdrops glistening on vibrant green leaves under warm golden hour sunlight, blurred background"
+    },
+    {
+      "narration": "Follow along for more everyday victories and close calls.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.8,
+      "visual": "portrait of a relaxed face smiling warmly while holding a small ceramic watering can indoors"
+    }
+  ]
+}

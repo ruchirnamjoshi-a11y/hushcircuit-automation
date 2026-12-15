@@ -1,0 +1,71 @@
+{
+  "id": "the-lighthouse-keeper",
+  "title": "The Lighthouse Keeper",
+  "description": "A retiring lighthouse keeper passes down his coastal post to a skeptical young newcomer.",
+  "tags": [
+    "lighthouse",
+    "tradition",
+    "coast",
+    "mentor",
+    "passing the torch"
+  ],
+  "character_reference": "a rugged elderly man with deep-set windburned eyes and a thick white beard, wearing a heavy navy pea coat",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "For forty years, Robert polished the giant brass lens that guided ships safely past the jagged rocky coast.",
+      "on_screen_text": "THE BRASS LENS",
+      "duration_hint": 9.0,
+      "visual": "close-up of weathered hands polishing a massive rotating glass and brass lighthouse lamp inside a gleaming white tower"
+    },
+    {
+      "narration": "A young engineer arrived with a digital tablet, muttering about how automation made the old keeper obsolete.",
+      "on_screen_text": "THE NEW ARRIVAL",
+      "duration_hint": 9.0,
+      "visual": "medium shot of a young technician holding a tablet while looking unimpressed inside a rustic coastal lighthouse room"
+    },
+    {
+      "narration": "Robert didn't argue; he simply handed the youth a frayed cotton rag and pointed to the salt-streaked glass.",
+      "on_screen_text": "THE LESSON BEGINS",
+      "duration_hint": 9.0,
+      "visual": "medium close-up of an elderly man handing a white cloth to a hesitant younger man inside a sunlit glass tower"
+    },
+    {
+      "narration": "Through the stormy nights, they watched the fierce waves crash against the stone foundation far below.",
+      "on_screen_text": "THE MIDNIGHT STORM",
+      "duration_hint": 9.0,
+      "visual": "dramatic wide shot of massive ocean waves crashing against a sturdy stone lighthouse base during a dark stormy night"
+    },
+    {
+      "narration": "The young man finally understood that machines could track coordinates, but only human care could keep watch.",
+      "on_screen_text": "REALIZATION",
+      "duration_hint": 9.0,
+      "visual": "close-up of a young technician looking out a rain-streaked lighthouse window with an expression of deep respect"
+    },
+    {
+      "narration": "When Robert finally packed his duffel bag, he left his brass pocket compass on the wooden desk.",
+      "on_screen_text": "THE FAREWELL GIFT",
+      "duration_hint": 9.0,
+      "visual": "close-up of an old silver pocket compass resting on a worn wooden desk beside a window overlooking the vast ocean"
+    },
+    {
+      "narration": "The beacon continued its steady sweep across the dark horizon, guided now by a new set of hands.",
+      "on_screen_text": "THE STEADY BEACON",
+      "duration_hint": 9.0,
+      "visual": "wide shot of a powerful beam of light sweeping across a dark ocean horizon from a tall white coastal lighthouse"
+    },
+    {
+      "narration": "Heart-touching stories celebrate the traditions that pass wisdom from one generation to the next.",
+      "on_screen_text": "HEART TOUCHING",
+      "duration_hint": 9.0,
+      "visual": "close-up of a coastal lighthouse railing catching the warm golden glow of a breaking sunrise over the ocean"
+    },
+    {
+      "narration": "Follow along for more inspiring tales of dedication, heritage, and timeless human connection.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.0,
+      "visual": "warm cinematic portrait of an older lighthouse keeper smiling peacefully against a backdrop of rolling ocean waves"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "the-sound-of-her-cello",
+  "title": "The Sound of Her Cello",
+  "description": "A classical musician leaves a restrictive orchestral chair to play the haunting, complex pieces she truly loves.",
+  "tags": [
+    "music",
+    "art",
+    "courage",
+    "passion",
+    "individuality"
+  ],
+  "character_reference": "a woman in her late twenties with cascading wavy auburn hair, wearing a deep emerald velvet dress and a silver pendant",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They told you that your interpretation of the concerto was too fierce, too emotional, too loud for polite concert halls.",
+      "on_screen_text": "PLAY IT QUIETLY",
+      "duration_hint": 9.1,
+      "visual": "close up of wooden pegs and strings on a polished cello neck under warm stage spotlight illumination"
+    },
+    {
+      "narration": "Sitting in the back row of the symphony section, I spent years muting my bow to match the rigid mediocrity around me.",
+      "on_screen_text": "MUTED STRINGS",
+      "duration_hint": 9.5,
+      "visual": "medium shot of an empty wooden orchestra riser with music stands casting long shadows in a dim auditorium"
+    },
+    {
+      "narration": "They wanted a predictable instrument that played the classical canon without ever questioning the conductor's heavy hand.",
+      "on_screen_text": "THE ENFORCED ROLE",
+      "duration_hint": 9.1,
+      "visual": "close up of a hand holding a bow with tense knuckles against polished dark wood"
+    },
+    {
+      "narration": "During the final rehearsal, I closed the sheet music folder, stood up from the wooden chair, and walked off the stage.",
+      "on_screen_text": "WALKING OFF STAGE",
+      "duration_hint": 9.5,
+      "visual": "wide shot from backstage looking out at empty red velvet auditorium seats as a figure walks toward the wings"
+    },
+    {
+      "narration": "Out on the brick patio beneath the evening sky, I lifted my bow and let the heavy, melancholic notes ring out unchecked.",
+      "on_screen_text": "UNRESTRAINED MELODY",
+      "duration_hint": 9.5,
+      "visual": "medium close up of someone playing a cello with intense emotion outdoors at dusk with warm string lights glowing softly"
+    },
+    {
+      "narration": "Passersby stopped walking on the pavement, drawn not by institutional prestige, but by the raw honesty of the song.",
+      "on_screen_text": "STOPPING THE CROWD",
+      "duration_hint": 9.1,
+      "visual": "low angle shot looking up at warm glowing string lights stretched across a quiet evening courtyard"
+    },
+    {
+      "narration": "When you stop playing for the critics, your true voice finally fills the entire room.",
+      "on_screen_text": "YOUR OWN TONE",
+      "duration_hint": 8.3,
+      "visual": "close up of closed eyes and relaxed features while drawing a bow smoothly across heavy cello strings"
+    },
+    {
+      "narration": "If your art has been silenced by expectations, follow along for more stories of quiet courage.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.7,
+      "visual": "warm amber candlelight flickering gently against the varnished scroll of a wooden string instrument"
+    }
+  ]
+}

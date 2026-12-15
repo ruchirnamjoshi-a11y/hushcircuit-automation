@@ -1,0 +1,71 @@
+{
+  "id": "neon-pulse-episode-94",
+  "title": "Neon Pulse — Episode 94: Gunship Descent",
+  "description": "Kael faces a colossal aerial gunship on a high-altitude platform.",
+  "tags": [
+    "action",
+    "scifi",
+    "superhero",
+    "thriller",
+    "animation"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 94,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Heavy turbine wash tears across the landing pad as the colossal gunship locks its heavy pulse cannons directly onto my position.",
+      "on_screen_text": "TARGET LOCKED",
+      "duration_hint": 5.0,
+      "visual": "Low angle shot of a massive armored aerial gunship hovering close, glowing red targeting lasers converging on an empty metal platform amidst swirling wind and debris"
+    },
+    {
+      "narration": "Amber energy surges down my sleeves, reacting to the imminent threat and supercharging my reflexes beyond human limits.",
+      "on_screen_text": "SURGING POWER",
+      "duration_hint": 5.0,
+      "visual": "Close up on glowing amber circuitry lines pulsing brightly along dark fabric sleeves while sparks and energetic static crackle outward into the air"
+    },
+    {
+      "narration": "The gunship opens fire, unleashing a barrage of kinetic rounds that pulverize the concrete barrier inches from where I stand.",
+      "on_screen_text": "DEVASTATING BARRAGE",
+      "duration_hint": 5.0,
+      "visual": "Explosive impact spraying concrete dust and glowing debris across a high altitude platform as heavy artillery fire tears through metal grating"
+    },
+    {
+      "narration": "I leap off the crumbling edge into freefall, trusting my volatile abilities to catch me before the drop becomes fatal.",
+      "on_screen_text": "LEAP OF FAITH",
+      "duration_hint": 5.0,
+      "visual": "Dynamic mid air shot looking down past a falling figure tumbling backward off a high altitude platform against a vast cloudy sky backdrop"
+    },
+    {
+      "narration": "Slapping my hands against the sheer glass wall of the tower, I channel the pulse to magnetize my descent and slow my speed.",
+      "on_screen_text": "WALL SLIDE",
+      "duration_hint": 5.0,
+      "visual": "Side view of a person sliding down a smooth vertical glass skyscraper wall with glowing amber handprints leaving trails of light against the surface"
+    },
+    {
+      "narration": "I crash through a reinforced observation window, rolling across shattered glass to find cover deep inside the shadowy interior.",
+      "on_screen_text": "CRASHING THROUGH",
+      "duration_hint": 5.0,
+      "visual": "Shattered glass flying inward as a figure tumbles through a large office window into a dark, abandoned industrial interior floor filled with overturned furniture"
+    },
+    {
+      "narration": "Footsteps echo from the upper stairwell, proving the syndicate forces followed me right through the breach.",
+      "on_screen_text": "THEY FOUND ME",
+      "duration_hint": 4.5,
+      "visual": "Low angle view up a dark metallic stairwell casting long shadows while heavy tactical boots descend from the upper level"
+    },
+    {
+      "narration": "As the heavy blast doors begin to slide open, a familiar voice crackles over my comm link, offering a dangerous ultimatum.",
+      "on_screen_text": "VOICE FROM THE DARK",
+      "duration_hint": 5.0,
+      "visual": "Close up of a hand pressing against an active glowing comm device on a collar while shadows loom in the background of a dimly lit corridor"
+    },
+    {
+      "narration": "Follow along for more of the Original Hero Saga every single week by hitting subscribe below.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.5,
+      "visual": "Cinematic wide angle of a lone figure standing bravely in a moody cyberpunk corridor looking toward a distant glowing doorway"
+    }
+  ]
+}

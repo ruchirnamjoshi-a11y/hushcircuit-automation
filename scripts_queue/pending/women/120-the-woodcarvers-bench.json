@@ -1,0 +1,65 @@
+{
+  "id": "the-woodcarvers-bench",
+  "title": "The Woodcarver's Bench",
+  "description": "A traditional woodcarver rejects sterile machine-cut orders to craft heirloom rocking chairs using ancient hand tools.",
+  "tags": [
+    "woodworking",
+    "craftsmanship",
+    "heritage",
+    "patience",
+    "tradition"
+  ],
+  "character_reference": "a woman in her early forties with silver-streaked dark hair braided down her back, wearing a flannel work shirt and leather thumb guards",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They told you that hand-carving joint by joint was a waste of time when automated routers could cut a hundred chairs a day.",
+      "on_screen_text": "AUTOMATED ROUTERS",
+      "duration_hint": 9.5,
+      "visual": "close up of a sharp gouge chisel peeling a long curly shaving of aromatic walnut wood off a curved seat"
+    },
+    {
+      "narration": "Factory owners wanted speed and cheap veneer, trading genuine durability for quick profit margins.",
+      "on_screen_text": "CHEAP VENEER",
+      "duration_hint": 9.1,
+      "visual": "medium shot of a cluttered woodworking bench covered in wood shavings, clamps, and hand planes"
+    },
+    {
+      "narration": "They assumed a solo artisan working with hand saws couldn't survive in a market built on disposable furniture.",
+      "on_screen_text": "DISPOSABLE FURNITURE",
+      "duration_hint": 9.5,
+      "visual": "low angle shot focusing on heavy wooden clamps holding a carved chair arm securely to a sturdy workbench"
+    },
+    {
+      "narration": "Instead of turning on the deafening factory machinery, I picked up my grandfather's broadaxe and a smooth oilstone.",
+      "on_screen_text": "THE OLD TOOLS",
+      "duration_hint": 9.5,
+      "visual": "close up of a whetstone being lubricated with mineral oil before sharpening a steel wood chisel blade"
+    },
+    {
+      "narration": "For weeks, the rhythmic scrape of hand planes filled my barn workshop as walnut boards transformed into smooth curves.",
+      "on_screen_text": "SMOOTH CURVES",
+      "duration_hint": 9.5,
+      "visual": "medium close up of a worker's hands guiding a wooden spokeshave smoothly along the crest rail of a rocking chair"
+    },
+    {
+      "narration": "When the finished rocking chair was finally rubbed down with linseed oil, the rich grain glowed with a deep, warm luster.",
+      "on_screen_text": "THE WARM LUSTER",
+      "duration_hint": 9.5,
+      "visual": "close up of a rag rubbing amber-colored linseed oil across polished dark walnut wood grain revealing deep patterns"
+    },
+    {
+      "narration": "Things built with genuine patience and your own hands will outlast every passing trend in the world.",
+      "on_screen_text": "BUILT TO LAST",
+      "duration_hint": 9.1,
+      "visual": "warm golden sunlight streaming through a dusty barn window onto a finished wooden rocking chair"
+    },
+    {
+      "narration": "If you value things built with real patience and care, follow along for more daily inspiration.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.1,
+      "visual": "soft ambient barn lighting highlighting organized rows of vintage hand saws hanging neatly on a wooden wall"
+    }
+  ]
+}

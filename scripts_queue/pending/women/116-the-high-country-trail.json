@@ -1,0 +1,65 @@
+{
+  "id": "the-high-country-trail",
+  "title": "The High Country Trail",
+  "description": "A woman leaves a suffocating family dynamic behind to complete a solo mountain trek she was told she could never finish.",
+  "tags": [
+    "nature",
+    "adventure",
+    "independence",
+    "strength",
+    "mountains"
+  ],
+  "character_reference": "a woman in her mid-twenties with sun-kissed skin, messy blonde braids, wearing a heavy canvas hiking jacket and leather boots",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They laughed when you packed your rucksack, saying the mountain trails were far too dangerous for someone alone.",
+      "on_screen_text": "TOO DANGEROUS",
+      "duration_hint": 9.1,
+      "visual": "close up of heavy brass buckles being fastened tightly on a weathered canvas hiking rucksack"
+    },
+    {
+      "narration": "For years, my life was dictated by what family gatherings required and what opinions demanded I stay safe indoors.",
+      "on_screen_text": "SAFE INDOORS",
+      "duration_hint": 9.5,
+      "visual": "medium shot looking through a frosted windowpane at a grey overcast landscape with bare autumn tree branches"
+    },
+    {
+      "narration": "They warned that the steep alpine ridge would break my spirit before I ever reached the timberline.",
+      "on_screen_text": "THE STEEP RIDGE",
+      "duration_hint": 9.1,
+      "visual": "low angle shot of heavy leather hiking boots stepping firmly onto rocky alpine terrain covered in dry pine needles"
+    },
+    {
+      "narration": "With every upward step into the cold morning mist, the pressure of their expectations slipped down the mountainside.",
+      "on_screen_text": "SHEDDING THE WEIGHT",
+      "duration_hint": 9.5,
+      "visual": "medium wide shot of a solo figure walking up a winding mountain trail enveloped in wispy morning fog"
+    },
+    {
+      "narration": "When the wind whipped fiercely across the granite pass, I didn't turn back; I adjusted my straps and leaned into it.",
+      "on_screen_text": "LEANING INTO THE WIND",
+      "duration_hint": 9.5,
+      "visual": "close up profile shot of someone looking intently toward a steep rocky horizon with wind blowing loose hair strands"
+    },
+    {
+      "narration": "Standing alone on the summit peak, watching the clouds part below, I finally breathed mountain air that was entirely mine.",
+      "on_screen_text": "THE SUMMIT VIEW",
+      "duration_hint": 9.5,
+      "visual": "wide panoramic view of dramatic mountain peaks piercing through a sea of white morning clouds under bright blue sky"
+    },
+    {
+      "narration": "The highest peaks are never conquered by listening to the doubters waiting at the trailhead.",
+      "on_screen_text": "CLIMBING HIGHER",
+      "duration_hint": 8.7,
+      "visual": "close up of a smiling face flushed with cold air and sunlight looking out across a vast wilderness expanse"
+    },
+    {
+      "narration": "If you are ready to claim your own path to the summit, follow along for more inspiring stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.1,
+      "visual": "warm golden sunset light illuminating a wooden trail marker post on a peaceful alpine ridge"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "the-solo-exhibit",
+  "title": "The Solo Exhibit",
+  "description": "A young artist struggles with self-doubt before hanging their first community art display.",
+  "tags": [
+    "art",
+    "anxiety",
+    "confidence",
+    "creativity",
+    "youth"
+  ],
+  "character_reference": "a young person with messy dark curls, wearing an oversized corduroy jacket and paint-stained fingers",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Who else has spent an entire night staring at a blank canvas convinced every single stroke looks like absolute garbage?",
+      "on_screen_text": "THE BLANK PAGE",
+      "duration_hint": 7.8,
+      "visual": "close-up of hands trembling over a messy desk illuminated by a single warm desk lamp, scattered charcoal pencils"
+    },
+    {
+      "narration": "My first community center art showcase was tomorrow morning, and my best piece was still sitting half-finished against the wall.",
+      "on_screen_text": "COUNTDOWN",
+      "duration_hint": 7.4,
+      "visual": "wide shot of a cluttered bedroom corner at night, canvas leaning against a bare plaster wall, shadows stretching"
+    },
+    {
+      "narration": "I told myself I should just pack up my supplies and cancel the submission before anyone had to witness the inevitable disaster.",
+      "on_screen_text": "THE DOUBT",
+      "duration_hint": 7.0,
+      "visual": "medium shot looking down at a backpack half-filled with scattered sketchbooks, fingers nervously clutching a brush"
+    },
+    {
+      "narration": "Instead of quitting, I grabbed a palette knife, squeezed out a thick glob of bright cobalt blue, and forced myself to ignore the perfectionism.",
+      "on_screen_text": "BREAKING THE FEAR",
+      "duration_hint": 8.3,
+      "visual": "close-up of a palette knife violently smearing bright blue paint across raw canvas texture, flying droplets"
+    },
+    {
+      "narration": "By three in the morning, the canvas wasn't neat or academic, but it was honest, messy, and entirely mine.",
+      "on_screen_text": "RAW HONESTY",
+      "duration_hint": 6.1,
+      "visual": "medium shot of the finished painting glowing under a flashlight beam in a dark room, dynamic lighting"
+    },
+    {
+      "narration": "Walking into the gallery space the next afternoon, my stomach did absolute backflips as I mounted the frame on the hook.",
+      "on_screen_text": "THE GALLERY WALL",
+      "duration_hint": 7.0,
+      "visual": "over-the-shoulder shot leveling a framed abstract painting against a neutral wall, bright natural daylight streaming from windows"
+    },
+    {
+      "narration": "When a stranger stopped and actually smiled at the chaotic brushwork, that knot in my chest finally loosened into pride.",
+      "on_screen_text": "FIRST SMILE",
+      "duration_hint": 7.4,
+      "visual": "profile shot of someone gazing thoughtfully at a framed canvas on a white gallery wall, soft ambient lighting"
+    },
+    {
+      "narration": "Follow along for more stories about pushing past the fear of being seen.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.8,
+      "visual": "warm cinematic portrait of a smiling face looking directly at the camera with soft bokeh background lights"
+    }
+  ]
+}

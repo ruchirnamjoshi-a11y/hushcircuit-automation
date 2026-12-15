@@ -1,0 +1,65 @@
+{
+  "id": "the-restored-harpsichord",
+  "title": "The Restored Harpsichord",
+  "description": "An antique restorer turns down a lucrative forgery job to dedicate her workshop to reviving forgotten female composers.",
+  "tags": [
+    "craftsmanship",
+    "history",
+    "integrity",
+    "restoration",
+    "art"
+  ],
+  "character_reference": "a woman in her late thirties with dark curly hair tied back with a leather cord, wearing a smudge-stained linen apron over a dark sweater",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They offered you a small fortune to forge the signature on a damaged instrument and keep quiet about the origin.",
+      "on_screen_text": "THE LUCRATIVE OFFER",
+      "duration_hint": 9.1,
+      "visual": "close up of a hand holding a tiny wooden restoration chisel near an intricate marquetry soundboard"
+    },
+    {
+      "narration": "Collectors wanted historical prestige without the messy truth of who actually built and played the forgotten pieces.",
+      "on_screen_text": "PRESTIGE OVER TRUTH",
+      "duration_hint": 9.5,
+      "visual": "medium shot of a workbench cluttered with antique brass hinges, wood glue bottles, and scattered hand tools"
+    },
+    {
+      "narration": "They assumed an independent restorer with a dusty shop would jump at the chance for easy money and elite approval.",
+      "on_screen_text": "EASY MONEY",
+      "duration_hint": 9.5,
+      "visual": "low angle shot focusing on brass spectacles resting beside an open ledger filled with handwritten restoration notes"
+    },
+    {
+      "narration": "Instead of reaching for the contract, I slid the forged appraisal papers back across the workbench toward the door.",
+      "on_screen_text": "SLIDING IT BACK",
+      "duration_hint": 9.5,
+      "visual": "close up of a hand firmly pushing a crisp white envelope across a scarred wooden workbench surface"
+    },
+    {
+      "narration": "I turned my attention back to the battered mahogany case sitting in the corner, gently brushing away decades of neglect.",
+      "on_screen_text": "THE TRUE PIECE",
+      "duration_hint": 9.5,
+      "visual": "medium close up of a person using a soft horsehair brush to clean dust from carved wooden rose soundholes"
+    },
+    {
+      "narration": "When the restored instrument finally chimed its first clear chord in over a century, the workshop rang with authentic history.",
+      "on_screen_text": "THE FIRST CHORD",
+      "duration_hint": 9.5,
+      "visual": "close up of fingers pressing polished bone keyboard jacks inside an open vintage instrument case"
+    },
+    {
+      "narration": "True craftsmanship cannot be forged, and integrity is worth far more than any collector's coin.",
+      "on_screen_text": "TRUE CRAFT",
+      "duration_hint": 8.7,
+      "visual": "warm golden light reflecting off polished wood grain and antique brass fittings in a quiet studio"
+    },
+    {
+      "narration": "If you believe in honoring genuine stories and staying true to your craft, follow along for more.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.1,
+      "visual": "soft ambient workshop lighting highlighting organized rows of wooden carving tools on a pegboard wall"
+    }
+  ]
+}

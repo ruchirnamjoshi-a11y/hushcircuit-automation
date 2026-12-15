@@ -1,0 +1,65 @@
+{
+  "id": "the-fretboard-spark",
+  "title": "The Fretboard Spark",
+  "description": "A self-taught guitarist finally masters a notoriously fast fingerpicking pattern.",
+  "tags": [
+    "guitar",
+    "music",
+    "practice",
+    "skills",
+    "patience"
+  ],
+  "character_reference": "a young musician with tousled sandy hair, wearing an oversized thrifted sweater and wooden bead bracelets",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Who else has spent three straight weeks practicing a single guitar riff until their fingertips felt like raw hamburger meat?",
+      "on_screen_text": "THE IMPOSSIBLE RIFF",
+      "duration_hint": 7.4,
+      "visual": "close-up of fingers pressing steel guitar strings against silver frets on a dark wooden fretboard, warm lamp glow"
+    },
+    {
+      "narration": "The alternating bass pattern in the second measure kept tripping up my thumb like it had a mind of its own.",
+      "on_screen_text": "STUCK IN PLACE",
+      "duration_hint": 6.5,
+      "visual": "close-up of right hand hovering awkwardly over a wooden guitar soundhole, fingers frozen mid-motion"
+    },
+    {
+      "narration": "At midnight, frustration peaked when I missed the exact same chord transition for the hundredth time.",
+      "on_screen_text": "PEAK FRUSTRATION",
+      "duration_hint": 6.5,
+      "visual": "medium shot resting chin on guitar headstock while sitting cross-legged on a bedroom rug, looking down dejectedly"
+    },
+    {
+      "narration": "Instead of smashing something, I slowed the metronome down to an agonizingly sluggish sixty beats per minute.",
+      "on_screen_text": "SLOWING DOWN",
+      "duration_hint": 6.5,
+      "visual": "close-up of a vintage mechanical metronome swinging its brass pendulum back and forth on a wooden tabletop"
+    },
+    {
+      "narration": "By forcing my hand to move in slow motion, my muscle memory finally figured out where it was supposed to go.",
+      "on_screen_text": "MUSCLE MEMORY",
+      "duration_hint": 7.0,
+      "visual": "close-up of left hand fingers smoothly transitioning between intricate chord shapes on polished wood"
+    },
+    {
+      "narration": "Gradually bumping the tempo back up, the notes stopped feeling clumsy and started flowing together like liquid.",
+      "on_screen_text": "IN THE GROOVE",
+      "duration_hint": 6.5,
+      "visual": "medium shot strumming an acoustic guitar enthusiastically in a cozy room filled with warm string lights"
+    },
+    {
+      "narration": "Playing the entire piece from start to finish without a single stumble gave me a rush better than sugar.",
+      "on_screen_text": "CLEAN RUN",
+      "duration_hint": 7.0,
+      "visual": "close-up of fingers picking clean arpeggios across guitar strings, soft focus background with glowing lights"
+    },
+    {
+      "narration": "Follow along for more musical journeys and practice sessions.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.8,
+      "visual": "warm portrait of a smiling musician looking into the lens with an acoustic guitar slung over the shoulder"
+    }
+  ]
+}

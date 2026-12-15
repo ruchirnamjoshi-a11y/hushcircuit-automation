@@ -1,0 +1,71 @@
+{
+  "id": "pulse-extraction",
+  "title": "Neon Pulse — Episode 90: Pulse Extraction",
+  "description": "Kael faces an ambush in the cave while attempting to purge the tracking beacon from his bloodstream.",
+  "tags": [
+    "action",
+    "scifi",
+    "hero",
+    "thriller",
+    "survival"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 90,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Heavy footsteps echo against the wet stone walls of the cave as elite syndicate enforcers close in on my position.",
+      "on_screen_text": "THE ENEMY CLOSES IN",
+      "duration_hint": 7.0,
+      "visual": "Low-angle shot of armed tactical mercenaries moving cautiously through a dark, dripping subterranean cavern holding high-intensity flashlights beam cutting through thick dust particles in the damp air"
+    },
+    {
+      "narration": "I press my palm hard against my forearm, trying to disrupt the glowing subcutaneous beacon pulsing beneath my skin.",
+      "on_screen_text": "INTERNAL THREAT",
+      "duration_hint": 7.0,
+      "visual": "Extreme close-up on a bare forearm where faint red light pulses underneath the epidermis near pulsing veins while fingers grip tightly trying to stop the movement"
+    },
+    {
+      "narration": "A plasma grenade rolls into the cavern chamber, sparking violently against the rocky floor just feet away.",
+      "on_screen_text": "EXPLOSIVE AMBUSH",
+      "duration_hint": 7.0,
+      "visual": "Dynamic shot of a cylindrical high-tech device spinning on dark wet ground emitting dangerous blue electrical sparks and bright warning flares before detonation"
+    },
+    {
+      "narration": "I dive behind a massive stalagmite just as the blast shatters the stone, sending sharp shrapnel raining down all around me.",
+      "on_screen_text": "NARROW ESCAPE",
+      "duration_hint": 7.0,
+      "visual": "Action shot of the protagonist lunging sideways through the air away from a massive fiery explosion that fractures stalagmites and throws debris across the cave floor"
+    },
+    {
+      "narration": "Channeling my remaining energy, I concentrate the amber circuit patterns on my sleeves to forge a protective plasma shield.",
+      "on_screen_text": "ENERGIZE DEFENSES",
+      "duration_hint": 7.0,
+      "visual": "Medium shot focusing on glowing amber energy radiating fiercely from sleeve circuits outward to form a shimmering translucent barrier protecting against incoming enemy fire"
+    },
+    {
+      "narration": "I fire a concentrated burst of kinetic force down the tunnel, scattering the lead assault team into the shadows.",
+      "on_screen_text": "COUNTER ATTACK",
+      "duration_hint": 7.0,
+      "visual": "Over-the-shoulder shot discharging a bright stream of blue and amber shockwaves down a narrow rocky corridor knocking armored adversaries backward off balance"
+    },
+    {
+      "narration": "Using the chaos, I wrench the tracking device straight from my arm, leaving a smoking metallic chip on the stone floor.",
+      "on_screen_text": "BEACON REMOVAL",
+      "duration_hint": 7.0,
+      "visual": "Close-up of a bloodied mechanical microchip held in trembling fingers dropped onto damp stone beside glowing embers of discarded tech equipment"
+    },
+    {
+      "narration": "Without the beacon tracking me, I slip deeper into the uncharted cave network, but a chilling holographic transmission flickers to life ahead.",
+      "on_screen_text": "NEW DISCOVERY",
+      "duration_hint": 7.0,
+      "visual": "Wide shot of a lone figure walking down a dark winding tunnel toward a glowing blue holographic projection hovering mysteriously in the center of the cavern"
+    },
+    {
+      "narration": "The syndicate knows every move I make, and the person leading the hunt is someone from my forgotten past.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 7.0,
+      "visual": "Dramatic close-up on intense focused eyes looking forward in shock as a flickering facial hologram slowly resolves into view within the dark subterranean passage"
+    }
+  ]
+}

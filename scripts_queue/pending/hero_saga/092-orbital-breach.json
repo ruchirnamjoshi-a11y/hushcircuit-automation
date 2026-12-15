@@ -1,0 +1,65 @@
+{
+  "id": "orbital-breach",
+  "title": "Neon Pulse — Episode 92: Orbital Breach",
+  "description": "Kael defends the subterranean chamber against heavy enforcer forces while uploading the golden data core into the orbital network.",
+  "tags": [
+    "action",
+    "cyberpunk",
+    "scifi",
+    "superhero",
+    "thriller"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 92,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Heavy enforcer fire shatters the cavern walls as Kael grips the glowing golden data core tightly. There is no time to hesitate now.",
+      "on_screen_text": "ENFORCER ASSAULT",
+      "duration_hint": 9.0,
+      "visual": "Wide low-angle shot, chaotic cavern interior, rocky debris flying from heavy energy blasts, dodging behind a jagged stone pillar while shielding a glowing golden object"
+    },
+    {
+      "narration": "He thrusts the core directly into the ancient orbital terminal. Amber energy surges up his arms and connects with the mainframe.",
+      "on_screen_text": "CONNECTING THE CORE",
+      "duration_hint": 8.5,
+      "visual": "Close-up over-the-shoulder shot, hands inserting a glowing golden artifact into a massive stone-and-metal console, brilliant amber light casting deep shadows across a dark subterranean chamber"
+    },
+    {
+      "narration": "A blinding wave of data rushes through the subterranean network. Screens flicker to life overhead displaying orbital coordinates.",
+      "on_screen_text": "DATA FLOOD",
+      "duration_hint": 8.0,
+      "visual": "Medium front shot, standing before a wall of holographic glowing blue and amber displays, wind-swept hair from a sudden surge of air pressure, intense focused expression"
+    },
+    {
+      "narration": "Footsteps echo heavily from the tunnel entrance behind him. The syndicate forces are breaching the inner sanctum right now.",
+      "on_screen_text": "BREACHING THE INNER SANCTUM",
+      "duration_hint": 8.5,
+      "visual": "Medium tracking shot looking back down a dark rocky tunnel, heavy iron blast doors slowly buckling inward under immense explosive pressure, sparks raining down"
+    },
+    {
+      "narration": "Kael channels the network energy into his palms, forming a crackling shield of raw amber light. He braces for the inevitable clash.",
+      "on_screen_text": "AMBER SHIELD",
+      "duration_hint": 8.5,
+      "visual": "Medium close-up shot, crouching low behind a stone barrier, both hands raised forward generating a glowing semi-transparent shield of crackling amber energy with swirling circuit patterns"
+    },
+    {
+      "narration": "The upload progress bar hits one hundred percent. A digitized voice echoes through the cavern confirming the orbital sync is complete.",
+      "on_screen_text": "UPLOAD COMPLETE",
+      "duration_hint": 8.5,
+      "visual": "Wide angle shot, massive circular vault door in the background glowing brilliantly with synchronized amber light codes while energy pulses outward across the cavern floor"
+    },
+    {
+      "narration": "Before the enforcers can surround him, the terminal projection shifts to reveal the woman from his forgotten past smiling faintly.",
+      "on_screen_text": "THE TRANSMISSION",
+      "duration_hint": 8.0,
+      "visual": "Close-up shot, staring in utter astonishment at a shimmering holographic projection of a mysterious woman appearing above the active console, illuminating a dark stone room"
+    },
+    {
+      "narration": "She whispers a single warning as the ceiling begins to collapse above them. Follow along for more of the journey next time.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.0,
+      "visual": "Medium profile shot, looking upward as massive chunks of rock begin falling from the cavern ceiling, glowing amber energy swirling wildly around the glowing terminal"
+    }
+  ]
+}

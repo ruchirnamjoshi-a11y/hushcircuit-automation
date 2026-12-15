@@ -1,0 +1,65 @@
+{
+  "id": "the-bouldering-beta",
+  "title": "The Bouldering Beta",
+  "description": "A beginner climber finally solves a notoriously tricky gym route after dozens of falls.",
+  "tags": [
+    "climbing",
+    "bouldering",
+    "sports",
+    "perseverance",
+    "fitness"
+  ],
+  "character_reference": "an athletic teen with short braided auburn hair, wearing a chalk-dusted teal tank top and stretchy climbing pants",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Who else has stared up at an indoor climbing route and immediately wondered why they paid money to suffer?",
+      "on_screen_text": "THE CRUX",
+      "duration_hint": 7.4,
+      "visual": "low angle view looking straight up a towering indoor climbing wall covered in bright plastic holds and gray mats"
+    },
+    {
+      "narration": "The V3 overhang had rejected me fifteen times in a row, tearing up my calluses and destroying my confidence.",
+      "on_screen_text": "FIFTEEN FALLS",
+      "duration_hint": 6.5,
+      "visual": "close-up of chalk-covered hands gripping a rough wooden hangboard with taped fingers and minor scrapes"
+    },
+    {
+      "narration": "My forearms felt like solid concrete, and every muscle in my upper body was screaming to just go home.",
+      "on_screen_text": "PUMPED OUT",
+      "duration_hint": 6.5,
+      "visual": "medium shot shaking out tired arms while standing on blue padded flooring, breathing heavily with chalk dust in air"
+    },
+    {
+      "narration": "A seasoned climber walked over, pointed to a tiny crimson foothold I kept ignoring, and completely changed my beta.",
+      "on_screen_text": "THE NEW BETA",
+      "duration_hint": 7.4,
+      "visual": "over-the-shoulder perspective pointing up toward a specific textured neon foothold on an angled wall"
+    },
+    {
+      "narration": "Stepping back onto the wall with the new sequence, I forced my hips closer to the panel and trusted my feet.",
+      "on_screen_text": "SECOND ATTEMPT",
+      "duration_hint": 7.0,
+      "visual": "medium action shot of feet carefully smearing rubber climbing shoes against a steep textured wall surface"
+    },
+    {
+      "narration": "Reaching up for the final dynamic move, my fingers locked onto the sloping top hold and refused to slip.",
+      "on_screen_text": "THE TOP OUT",
+      "duration_hint": 6.5,
+      "visual": "close-up of chalky fingers dynamically grasping a large textured yellow top hold on an overhanging wall"
+    },
+    {
+      "narration": "Dropping back down onto the thick foam mats with a breathless laugh made every single scraped knuckle totally worth it.",
+      "on_screen_text": "STOKED",
+      "duration_hint": 7.0,
+      "visual": "medium shot landing on soft floor mats, throwing arms up with a triumphant grin, gym lights in background"
+    },
+    {
+      "narration": "Follow along for more stories about sticking the landing.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.8,
+      "visual": "portrait of a joyful face laughing with chalk dust smudged on the cheek, bright indoor lighting"
+    }
+  ]
+}

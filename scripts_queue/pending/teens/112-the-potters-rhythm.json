@@ -1,0 +1,65 @@
+{
+  "id": "the-potters-rhythm",
+  "title": "The Potter's Rhythm",
+  "description": "A ceramics student learns to let go of control when shaping clay on the wheel.",
+  "tags": [
+    "ceramics",
+    "pottery",
+    "craft",
+    "mindfulness",
+    "art"
+  ],
+  "character_reference": "a young apprentice with dark hair tied in a loose bun, wearing a splattered canvas apron over a linen shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Who else has watched a three-pound lump of clay collapse into a useless puddle because you pushed it just a fraction too hard?",
+      "on_screen_text": "THE COLLAPSE",
+      "duration_hint": 7.8,
+      "visual": "close-up of hands covered in wet gray clay as a spinning mound suddenly twists sideways and caves in on itself"
+    },
+    {
+      "narration": "My fourth attempt at throwing a symmetrical vase was currently resembling a lopsided mud pancake.",
+      "on_screen_text": "LOPSIDED",
+      "duration_hint": 6.1,
+      "visual": "close-up of wet clay spinning rapidly on a pottery wheel head, water splashing outward in droplets"
+    },
+    {
+      "narration": "The workshop was quiet except for the hum of the motor and my own mounting irritation.",
+      "on_screen_text": "THE WORKSHOP",
+      "duration_hint": 5.7,
+      "visual": "wide shot of a sunlit studio filled with wooden shelves stacked with drying ceramic pots and pottery wheels"
+    },
+    {
+      "narration": "Instead of forcing the clay to obey my will, my instructor told me to center my own breathing first.",
+      "on_screen_text": "RESET",
+      "duration_hint": 6.5,
+      "visual": "close-up of hands resting gently on a wet clay mound, shoulders dropping as tension releases"
+    },
+    {
+      "narration": "With a lighter touch and steady pressure, the clay finally rose up between my palms like magic.",
+      "on_screen_text": "CENTERED",
+      "duration_hint": 6.5,
+      "visual": "close-up of wet clay rising smoothly into a tall elegant cylinder between cupped hands on a spinning wheel"
+    },
+    {
+      "narration": "Pulling up the walls with a wooden rib tool, I watched a sleek, graceful curve emerge from the mud.",
+      "on_screen_text": "THE CURVE",
+      "duration_hint": 6.5,
+      "visual": "close-up of a metal rib tool smoothing the outer wall of a spinning clay vessel, glossy water sheen"
+    },
+    {
+      "narration": "Lifting the finished piece off the bat with a wire tool felt like watching a tiny miracle unfold.",
+      "on_screen_text": "WIRE CUT",
+      "duration_hint": 6.5,
+      "visual": "close-up of a thin wire slicing smoothly through the base of a wet clay pot on a spinning wheel head"
+    },
+    {
+      "narration": "Follow along for more stories about mastering craft and patience.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.8,
+      "visual": "portrait of a smiling artisan with clay smudged on their cheek, standing in a bright sunny studio"
+    }
+  ]
+}

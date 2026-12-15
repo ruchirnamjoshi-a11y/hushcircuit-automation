@@ -1,0 +1,71 @@
+{
+  "id": "the-overtime-ledger",
+  "title": "The Overtime Ledger",
+  "description": "A quiet story about a weary accountant realizing he has missed every family dinner for twenty years.",
+  "tags": [
+    "life choices",
+    "career",
+    "family",
+    "regret",
+    "new beginning"
+  ],
+  "character_reference": "a middle-aged man with thinning gray hair, round wire-rimmed glasses, wearing a rumpled navy blue suit jacket and a loosened silk tie",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Arthur closed the heavy leather ledger, the office clock ticking loudly past midnight in the empty room.",
+      "on_screen_text": "THE FINAL ENTRY",
+      "duration_hint": 9.0,
+      "visual": "close-up of tired hands closing a dark leather-bound book on a wooden desk under a single warm green desk lamp, heavy shadows"
+    },
+    {
+      "narration": "For twenty years, he had balanced columns of figures while his children grew up entirely without him.",
+      "on_screen_text": "TWENTY YEARS LOST",
+      "duration_hint": 9.0,
+      "visual": "medium shot of a man staring blankly at a row of empty chairs around a polished dark wooden conference table, moody cinematic lighting"
+    },
+    {
+      "narration": "A stack of unread birthday cards sat tucked away inside his bottom desk drawer, forgotten and pristine.",
+      "on_screen_text": "THE FORGOTTEN DRAWER",
+      "duration_hint": 9.0,
+      "visual": "close-up of wooden desk drawer pulled open revealing colorful unopened envelopes tied with faded ribbon, soft cinematic focus"
+    },
+    {
+      "narration": "He looked at the framed photograph of his wife and daughter, realizing he could not remember the sound of their laughter.",
+      "on_screen_text": "FADING MEMORIES",
+      "duration_hint": 9.0,
+      "visual": "close-up shot of a small silver framed photograph showing a smiling woman and young girl, dusty surface catching faint ambient light"
+    },
+    {
+      "narration": "With trembling fingers, Arthur picked up his fountain pen and wrote a single word of resignation across the page.",
+      "on_screen_text": "THE RESIGNATION",
+      "duration_hint": 9.0,
+      "visual": "macro shot of a fountain pen nib writing bold ink words on white paper, shallow depth of field, warm highlights"
+    },
+    {
+      "narration": "He packed his few personal belongings into a cardboard box and stepped out into the crisp autumn night air.",
+      "on_screen_text": "STEPPING OUTSIDE",
+      "duration_hint": 9.0,
+      "visual": "low angle shot of a man carrying a small cardboard box walking out through heavy glass doors into a cool twilight street"
+    },
+    {
+      "narration": "For the first time in decades, he did not turn toward the subway station that led back to the office.",
+      "on_screen_text": "A DIFFERENT PATH",
+      "duration_hint": 9.0,
+      "visual": "over-the-shoulder shot of a man standing at a city pavement fork in the road, looking down an unfamiliar tree-lined residential street"
+    },
+    {
+      "narration": "True stories of quiet life changes remind us that it is never too late to turn around and go home.",
+      "on_screen_text": "HEART TOUCHING",
+      "duration_hint": 9.0,
+      "visual": "warm glowing porch light illuminating the wooden steps of a cozy suburban home at dusk, soft gentle shadows"
+    },
+    {
+      "narration": "Follow along for more reflective stories about finding your way back to what truly matters.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.0,
+      "visual": "soft focus portrait of a smiling middle-aged man looking up toward a warm evening sky, peaceful expression, cinematic lens flare"
+    }
+  ]
+}

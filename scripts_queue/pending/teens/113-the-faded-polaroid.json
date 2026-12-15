@@ -1,0 +1,65 @@
+{
+  "id": "the-faded-polaroid",
+  "title": "The Faded Polaroid",
+  "description": "A vintage film enthusiast captures an impromptu golden hour portrait.",
+  "tags": [
+    "photography",
+    "film",
+    "analog",
+    "vintage",
+    "art"
+  ],
+  "character_reference": "a teenager with tousled curly hair, wearing a striped vintage polo shirt and a chunky leather camera strap",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Who else knows the agonizing wait of watching a polaroid image slowly develop in your trembling hands?",
+      "on_screen_text": "THE WAIT",
+      "duration_hint": 7.0,
+      "visual": "close-up of hands holding a blank square instant film photo while faint shapes begin bleeding into the paper"
+    },
+    {
+      "narration": "With only one shot left in the vintage camera body, missing the lighting meant losing the moment forever.",
+      "on_screen_text": "ONE SHOT",
+      "duration_hint": 6.5,
+      "visual": "close-up of a retro analog camera body being adjusted, fingers turning the focus ring with textured grip"
+    },
+    {
+      "narration": "The golden hour light was fading fast behind the apartment buildings, casting long amber shadows across the pavement.",
+      "on_screen_text": "GOLDEN HOUR",
+      "duration_hint": 7.0,
+      "visual": "wide shot of warm sunlight streaming down an empty residential alleyway, long dramatic shadows stretching out"
+    },
+    {
+      "narration": "My subject was laughing at a terrible joke, completely unposed and entirely natural in the evening glow.",
+      "on_screen_text": "CANDID MOMENT",
+      "duration_hint": 6.5,
+      "visual": "medium portrait of someone laughing genuinely with head tilted back, bathed in warm orange sunset light"
+    },
+    {
+      "narration": "I lifted the viewfinder, focused the split-image patch, and pressed the heavy mechanical shutter release.",
+      "on_screen_text": "THE CLICK",
+      "duration_hint": 6.5,
+      "visual": "close-up of a finger pressing a mechanical camera shutter button, gear mechanism clicking inward"
+    },
+    {
+      "narration": "The camera whined as it spat out the fresh white square into my waiting palm under the warm sky.",
+      "on_screen_text": "THE EJECT",
+      "duration_hint": 6.5,
+      "visual": "close-up of an instant film photo sliding out from the bottom slot of a retro camera into a hand"
+    },
+    {
+      "narration": "Peering at the fully developed image, the warm tones and soft grain captured the exact feeling of that summer evening.",
+      "on_screen_text": "PERFECT FRAME",
+      "duration_hint": 7.4,
+      "visual": "close-up of a sharp, vibrant instant photo held up against a glowing sunset sky background"
+    },
+    {
+      "narration": "Follow along for more analog photography adventures and stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.8,
+      "visual": "warm portrait of a smiling photographer holding a vintage camera up to chest level outdoors"
+    }
+  ]
+}

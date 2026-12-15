@@ -1,0 +1,71 @@
+{
+  "id": "the-late-shift-railway",
+  "title": "The Late Shift Railway",
+  "description": "A lonely station master finds connection through brief midnight interactions with travelers.",
+  "tags": [
+    "connection",
+    "loneliness",
+    "railway",
+    "night shift",
+    "humanity"
+  ],
+  "character_reference": "a stout middle-aged man with a graying mustache, wearing a dark wool station master coat and a flat cap",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "At two in the morning, the small rural train station was visited only by the howling winter wind.",
+      "on_screen_text": "THE MIDNIGHT PLATFORM",
+      "duration_hint": 9.0,
+      "visual": "wide shot of a solitary platform light glowing in falling snow at a rural train station during a dark winter night"
+    },
+    {
+      "narration": "Thomas checked his pocket watch for the third time, making sure the midnight express was running on schedule.",
+      "on_screen_text": "CHECKING THE TIME",
+      "duration_hint": 9.0,
+      "visual": "close-up of hands opening a heavy silver pocket watch revealing ticking hands, warm golden light reflecting on polished metal"
+    },
+    {
+      "narration": "Most nights passed without a single soul stepping onto the platform, leaving him alone with his thoughts.",
+      "on_screen_text": "SOLITARY HOURS",
+      "duration_hint": 9.0,
+      "visual": "medium shot of a man in a thick woolen coat standing alone on an empty railway platform under foggy amber lights"
+    },
+    {
+      "narration": "Tonight, however, a young traveler with a heavy suitcase stepped off the train looking utterly lost.",
+      "on_screen_text": "THE UNEXPECTED PASSENGER",
+      "duration_hint": 9.0,
+      "visual": "medium shot of a weary traveler stepping down from a dark train carriage onto a snowy platform holding a heavy leather bag"
+    },
+    {
+      "narration": "Without a word, Thomas offered the stranger a steaming cup of tea from his battered thermos flask.",
+      "on_screen_text": "A WARM GESTURE",
+      "duration_hint": 9.0,
+      "visual": "close-up of two hands exchanging a steaming tin mug of tea on a cold snowy railway platform, rising steam in cold air"
+    },
+    {
+      "narration": "They spoke in quiet whispers about missed connections and the courage it takes to start over somewhere new.",
+      "on_screen_text": "MIDNIGHT CONVERSATION",
+      "duration_hint": 9.0,
+      "visual": "two-shot of two people talking earnestly under a shelter on a snowy platform, warm breath visible in the freezing air"
+    },
+    {
+      "narration": "As the train pulled away into the dark, Thomas realized he hadn't felt lonely for the entire hour.",
+      "on_screen_text": "DEPARTING LIGHTS",
+      "duration_hint": 9.0,
+      "visual": "rear view of a train with glowing red tail-lights disappearing into a snowy tunnel amid billowing white steam"
+    },
+    {
+      "narration": "True stories remind us that a simple act of kindness can completely change someone's darkest night.",
+      "on_screen_text": "TRUE STORY",
+      "duration_hint": 9.0,
+      "visual": "close-up of a glowing railway lantern casting warm amber light on frosted wooden railings, cozy atmosphere"
+    },
+    {
+      "narration": "Follow along for more heartwarming accounts of humanity found in the quietest corners of the world.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.0,
+      "visual": "cinematic shot of a station master smiling warmly under a glowing lantern light during a peaceful snowfall"
+    }
+  ]
+}
