@@ -1,0 +1,130 @@
+{
+  "id": "2026-12-20-the-burger-that-failed-because-of-bad-math",
+  "title": "The Burger That Failed Because of Bad Math",
+  "description": "A bigger burger at the same price seemed like a guaranteed hit until customer math got involved. Here is how fractions ruined a fast food war. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Picture a thick beef burger.",
+      "kind": "host",
+      "visual": "holding up both hands to frame an invisible sandwich"
+    },
+    {
+      "narration": "Now picture one that is even bigger.",
+      "kind": "scene",
+      "visual": "a diner cook proudly setting an enormous patty onto a sizzling grill"
+    },
+    {
+      "narration": "Sold for the exact same price.",
+      "kind": "host",
+      "visual": "holding up an empty palm with a puzzled expression"
+    },
+    {
+      "narration": "Why would almost nobody buy it?",
+      "kind": "scene",
+      "visual": "a customer in a coat frowning and turning away from a fast food counter"
+    },
+    {
+      "narration": "In the nineteen eighties, A and W challenged McDonald's.",
+      "kind": "scene",
+      "visual": "two restaurant buildings facing each other across an asphalt parking lot"
+    },
+    {
+      "narration": "McDonald's was crushing it with the quarter pounder.",
+      "kind": "pie",
+      "visual": "a circle divided into four equal slices with one slice highlighted in orange",
+      "slices": 4
+    },
+    {
+      "narration": "So A and W offered a third of a pound.",
+      "kind": "pie",
+      "visual": "a circle divided into three equal slices with one slice highlighted in blue",
+      "slices": 3
+    },
+    {
+      "narration": "It tasted better and gave you more meat.",
+      "kind": "scene",
+      "visual": "two customers at a booth smiling happily while eating burgers"
+    },
+    {
+      "narration": "Yet the burger completely flopped.",
+      "kind": "host",
+      "visual": "dropping hands to the sides with a slump of disappointment"
+    },
+    {
+      "narration": "According to the owner's legendary memoir,",
+      "kind": "scene",
+      "visual": "an executive in a suit pacing thoughtfully across a boardroom"
+    },
+    {
+      "narration": "focus groups gave a ridiculous reason.",
+      "kind": "scene",
+      "visual": "a row of people sitting in plastic chairs talking with confused gestures"
+    },
+    {
+      "narration": "Customers genuinely thought one fourth was bigger than one third.",
+      "kind": "card",
+      "text": "1/4 > 1/3"
+    },
+    {
+      "narration": "Because four is bigger than three.",
+      "kind": "card",
+      "text": "4 > 3"
+    },
+    {
+      "narration": "Whether that focus group was folklore or fact,",
+      "kind": "scene",
+      "visual": "a historian in a library shrugging over an open book"
+    },
+    {
+      "narration": "here is the weird part.",
+      "kind": "host",
+      "visual": "leaning forward with raised eyebrows and a knowing grin"
+    },
+    {
+      "narration": "Decades later, the chain leaned into the joke.",
+      "kind": "scene",
+      "visual": "a marketing team laughing around a conference table"
+    },
+    {
+      "narration": "They rebranded the exact same sandwich.",
+      "kind": "card",
+      "text": "NEW NAME\nSAME BURGER"
+    },
+    {
+      "narration": "They called it the three ninths pound burger.",
+      "kind": "card",
+      "text": "3/9 POUND"
+    },
+    {
+      "narration": "Three ninths is still just one third.",
+      "kind": "pie",
+      "visual": "a circle divided into nine equal slices with three slices highlighted in green",
+      "slices": 9
+    },
+    {
+      "narration": "Yet this time, sales exploded.",
+      "kind": "scene",
+      "visual": "a cheerful crowd lining up out the restaurant doors"
+    },
+    {
+      "narration": "Because nine is bigger than four.",
+      "kind": "card",
+      "text": "9 > 4"
+    },
+    {
+      "narration": "So to sell a bigger burger, just write a bigger number.",
+      "kind": "host",
+      "visual": "pointing straight at the viewer with a wink"
+    }
+  ],
+  "tags": [
+    "math fails",
+    "burger history",
+    "fractions",
+    "a and w burger",
+    "quarter pounder",
+    "math logic",
+    "fast food facts",
+    "fun math"
+  ]
+}
