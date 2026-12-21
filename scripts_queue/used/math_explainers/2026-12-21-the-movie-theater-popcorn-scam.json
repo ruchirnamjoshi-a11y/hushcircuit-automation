@@ -1,0 +1,113 @@
+{
+  "id": "2026-12-21-the-movie-theater-popcorn-scam",
+  "title": "The Movie Theater Popcorn Scam",
+  "description": "The price jump from medium to large popcorn hides a clever mathematical trick. The math behind cylinder volume explains who really wins at the snack counter. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "You're standing at the movie concession stand.",
+      "kind": "scene",
+      "visual": "A movie theater lobby where a customer stares up at a colorful concession board above the counter."
+    },
+    {
+      "narration": "A medium popcorn is eight dollars.",
+      "kind": "host",
+      "visual": "holding a medium popcorn tub with a thoughtful frown"
+    },
+    {
+      "narration": "The large is nine dollars.",
+      "kind": "card",
+      "text": "Medium: $8\nLarge: $9"
+    },
+    {
+      "narration": "Which one is the real ripoff?",
+      "kind": "host",
+      "visual": "scratching head with a puzzled look"
+    },
+    {
+      "narration": "Most people grab the medium.",
+      "kind": "scene",
+      "visual": "A smiling cashier hands a striped paper tub over the counter to a customer."
+    },
+    {
+      "narration": "You walk away feeling like you saved a dollar.",
+      "kind": "host",
+      "visual": "grinning proudly while tucking paper cash into a jacket pocket"
+    },
+    {
+      "narration": "But popcorn buckets are cylinders.",
+      "kind": "scene",
+      "visual": "A silver popping machine warms up on a wooden counter next to stacks of nested paper buckets."
+    },
+    {
+      "narration": "Making a cylinder one inch wider does something sneaky.",
+      "kind": "card",
+      "text": "Radius Squared\n= Huge Volume"
+    },
+    {
+      "narration": "You square the radius to find the volume.",
+      "kind": "host",
+      "visual": "tracing an invisible expanding cylinder in the air with animated gestures"
+    },
+    {
+      "narration": "That tiny extra inch nearly doubles the tub's space.",
+      "kind": "scene",
+      "visual": "A bird's-eye view shows an empty small tub sitting centered inside an empty wider tub."
+    },
+    {
+      "narration": "The large holds eighty-five ounces to the medium's forty-five.",
+      "kind": "card",
+      "text": "Medium: 45 oz\nLarge: 85 oz"
+    },
+    {
+      "narration": "So the large gives double the corn for one dollar.",
+      "kind": "scene",
+      "visual": "A mountain of fluffy yellow popcorn spills freely over the rim of an enormous paper bucket."
+    },
+    {
+      "narration": "But here's the weird part.",
+      "kind": "host",
+      "visual": "leaning forward toward the camera with a sly grin"
+    },
+    {
+      "narration": "The theater actually wants you to buy the medium.",
+      "kind": "scene",
+      "visual": "A cinema manager in a bowtie happily sorts neat stacks of cash inside a private office."
+    },
+    {
+      "narration": "Raw kernels cost them pennies per scoop.",
+      "kind": "scene",
+      "visual": "A heavy burlap sack overflowing with dry yellow corn kernels leans against a brick warehouse wall."
+    },
+    {
+      "narration": "That eight-dollar medium tub costs eighty cents to make.",
+      "kind": "card",
+      "text": "Cost: $0.80\nPrice: $8.00"
+    },
+    {
+      "narration": "The theater pockets a nine-hundred percent profit margin.",
+      "kind": "pie",
+      "visual": "A pie chart showing ninety percent pure profit slice highlighted in yellow gold against base production cost slice in dark red.",
+      "slices": 10
+    },
+    {
+      "narration": "It's the most expensive snack per kernel in the building.",
+      "kind": "host",
+      "visual": "staring with wide eyes at a single tiny popped kernel pinched between two fingers"
+    },
+    {
+      "narration": "That dollar you saved went straight into their pockets.",
+      "kind": "scene",
+      "visual": "Moviegoers sitting in velvet theater seats happily munch snacks while facing the glow of a cinema screen."
+    }
+  ],
+  "tags": [
+    "math",
+    "geometry",
+    "cylinder volume",
+    "pricing tricks",
+    "popcorn math",
+    "fun math",
+    "everyday math",
+    "concession economics"
+  ]
+}
