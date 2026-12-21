@@ -1,0 +1,65 @@
+{
+  "id": "the-corner-bakery",
+  "title": "The Corner Bakery",
+  "description": "An exhausted nurse trades night shifts for flour and yeast to reclaim her peace of mind.",
+  "tags": [
+    "burnout",
+    "baking",
+    "career shift",
+    "peace",
+    "midlife"
+  ],
+  "character_reference": "a woman in her late forties with curly dark hair tied back in a messy bun, wearing a flour-dusted canvas apron over a dark sweater",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "For fifteen years, my life was measured in hospital alarms and emergency room fluorescent lights. I finally handed in my badge.",
+      "on_screen_text": "THE FINAL SHIFT",
+      "duration_hint": 9.0,
+      "visual": "close-up of a hospital security ID badge being placed face down on a stainless steel counter and pushed away"
+    },
+    {
+      "narration": "The silence of the predawn kitchen felt heavy at first, broken only by the hum of an old oven.",
+      "on_screen_text": "PREDAWN SILENCE",
+      "duration_hint": 8.0,
+      "visual": "wide shot of a dark domestic kitchen illuminated only by the orange glow coming through the glass door of an oven"
+    },
+    {
+      "narration": "I measured flour and water, letting the rhythmic kneading quiet the anxiety that lived in my chest.",
+      "on_screen_text": "KNEADING PEACE",
+      "duration_hint": 8.0,
+      "visual": "close-up of flour-covered hands firmly pressing and folding a smooth round mound of dough on a wooden butcher block"
+    },
+    {
+      "narration": "Neighbors began stopping by just for the smell of cinnamon and crusty sourdough rising in the morning air.",
+      "on_screen_text": "MORNING AROMA",
+      "duration_hint": 8.0,
+      "visual": "low angle shot of golden loaves of bread resting on cooling racks next to a misty windowpane catching early sunlight"
+    },
+    {
+      "narration": "I didn't cure patients anymore, but breaking warm bread with strangers offered a different kind of healing.",
+      "on_screen_text": "A DIFFERENT CURE",
+      "duration_hint": 8.0,
+      "visual": "medium close-up of hands slicing a warm, crusty loaf of bread with a serrated knife, sending a wisp of steam into the air"
+    },
+    {
+      "narration": "My feet still ache at the end of the day, but the exhaustion belongs to me now, not a machine.",
+      "on_screen_text": "MY OWN EXHAUSTION",
+      "duration_hint": 8.0,
+      "visual": "close-up of tired feet in comfortable woolen socks resting on a wooden stool near a warm hearth"
+    },
+    {
+      "narration": "Healing comes in many forms, and sometimes the best medicine is simply starting over from scratch.",
+      "on_screen_text": "STARTING OVER",
+      "duration_hint": 8.0,
+      "visual": "person gently sweeping stray flour off a wooden counter with a small brush in a sunlit room"
+    },
+    {
+      "narration": "Follow along for more stories about ordinary people finding extraordinary peace.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 7.0,
+      "visual": "warm portrait of a person smiling softly while holding a tray of freshly baked pastries toward the camera"
+    }
+  ]
+}

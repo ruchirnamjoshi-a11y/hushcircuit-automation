@@ -1,0 +1,71 @@
+{
+  "id": "canyon-ambush",
+  "title": "Neon Pulse — Episode 101: Subterranean Stand",
+  "description": "Cornered inside the deep canyon bunker, Kael faces the syndicate enforcers while his glowing tactical jacket awakens.",
+  "tags": [
+    "action",
+    "cyberpunk",
+    "scifi",
+    "superhero",
+    "thriller"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 101,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Heavy footsteps echo through the concrete corridor. The syndicate enforcers close in from both ends.",
+      "on_screen_text": "CORNERED",
+      "duration_hint": 4.5,
+      "visual": "Low angle shot inside a dark concrete bunker corridor, tense man bracing against a wall, dramatic shadows cast by harsh overhead lighting, cinematic lighting, photorealistic style, 8k resolution, highly detailed surface textures, moody atmosphere without text or signs anywhere in the frame"
+    },
+    {
+      "narration": "The amber circuitry along the jacket sleeves begins to pulse violently. Raw energy surges up into his fingertips.",
+      "on_screen_text": "POWER SURGE",
+      "duration_hint": 5.0,
+      "visual": "Close up shot of arms and sleeves glowing with intense amber light patterns, sparks flying in the dark underground facility, cinematic action photography, highly detailed, dramatic lighting, no text or symbols in the background"
+    },
+    {
+      "narration": "He thrusts his hand forward. A shockwave of pure thermal force shatters the reinforced blast doors.",
+      "on_screen_text": "BLAST WAVE",
+      "duration_hint": 5.5,
+      "visual": "Dynamic action shot of a man throwing his hand forward, massive explosion of glowing amber energy bursting through heavy metal doors, flying debris, smoke and sparks, high speed motion capture, no signage or readable text"
+    },
+    {
+      "narration": "Alarm klaxons shriek overhead as armed operatives scramble through the smoke. There is no time to hesitate.",
+      "on_screen_text": "RED ALERT",
+      "duration_hint": 5.0,
+      "visual": "Wide shot of a ruined subterranean chamber filled with thick smoke and flashing red emergency lights, silhouettes of armed tactical guards rushing forward, cinematic framing, no text or banners"
+    },
+    {
+      "narration": "Kael vaults over a shattered terminal and dashes down a descending maintenance shaft.",
+      "on_screen_text": "THE DESCENT",
+      "duration_hint": 4.5,
+      "visual": "Motion blur action shot of a man leaping over industrial machinery in a deep underground facility, metallic catwalks and pipes, dramatic lighting, high contrast, no signs or letters"
+    },
+    {
+      "narration": "Deep below the surface facility, a massive subterranean mag-train hums with readiness. This is the only way out.",
+      "on_screen_text": "THE ESCAPE",
+      "duration_hint": 5.0,
+      "visual": "Wide angle shot of a sleek futuristic high-speed train parked inside a cavernous underground cavern lit by neon strips, moody shadows, photorealistic, highly detailed, no readable text or advertisements"
+    },
+    {
+      "narration": "He leaps aboard just as the heavy iron gates slam shut behind him. But the data core in his pocket begins to burn.",
+      "on_screen_text": "HIDDEN DANGER",
+      "duration_hint": 5.5,
+      "visual": "Close up shot of a man pressing his hand against his pocket where a bright golden glow radiates through heavy fabric, worried expression, train interior background, cinematic lighting, no text or signs"
+    },
+    {
+      "narration": "A holographic projection flickers to life above the control console, displaying a star map he never expected to see.",
+      "on_screen_text": "THE REVELATION",
+      "duration_hint": 5.5,
+      "visual": "Medium shot of a man staring in disbelief at glowing 3D holographic star charts floating in a dark cabin, blue and gold ambient light illuminating his face, photorealistic, no visible text or symbols"
+    },
+    {
+      "narration": "Join us for the next chapter as the journey continues. Follow along for more original sci-fi adventures.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "Cinematic wide angle shot of a futuristic mag-train speeding through a glowing neon tunnel into the dark distance, motion blur, highly detailed, atmospheric, no text or logos"
+    }
+  ]
+}

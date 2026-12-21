@@ -1,0 +1,65 @@
+{
+  "id": "the-glass-blower-studio",
+  "title": "The Glass Blower Studio",
+  "description": "An apprentice silences the workshop critics by creating a new technique that changes blown glass art forever.",
+  "tags": [
+    "art",
+    "mastery",
+    "resilience",
+    "creativity",
+    "boundaries"
+  ],
+  "character_reference": "a woman with soot-dusted silver hair tied in a messy bun wearing a heavy cotton utility shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Working the scrap furnace was supposed to be her permanent station in the glassworks, according to the master artisans.",
+      "on_screen_text": "THE SCRAP FURNACE",
+      "duration_hint": 6.5,
+      "visual": "close-up of glowing orange molten glass gathered at the tip of a long steel blowpipe"
+    },
+    {
+      "narration": "While everyone else went home when the evening whistle blew, she stayed behind to experiment with mineral oxides in the heat.",
+      "on_screen_text": "AFTER HOURS",
+      "duration_hint": 6.0,
+      "visual": "medium shot of a glowing kiln door casting warm orange light across a dark brick workshop wall"
+    },
+    {
+      "narration": "The head artisan laughed when he saw her working with colored powders, calling it a waste of pure silica.",
+      "on_screen_text": "THE LAUGHTER",
+      "duration_hint": 6.0,
+      "visual": "close-up of small ceramic bowls filled with vibrant blue and green mineral powders on a wooden counter"
+    },
+    {
+      "narration": "She ignored the noise, kept turning the pipe with steady precision, and let the molten colors fuse together naturally.",
+      "on_screen_text": "PURE FOCUS",
+      "duration_hint": 6.5,
+      "visual": "close-up of hands rotating a metal rod back and forth with rhythmic, practiced movements"
+    },
+    {
+      "narration": "When she pulled the finished vase from the cooling annealing oven, it shimmered with an entirely new iridescent depth.",
+      "on_screen_text": "THE REVEAL",
+      "duration_hint": 6.5,
+      "visual": "medium shot of a glossy translucent glass vessel catching bright light on a dark wooden table"
+    },
+    {
+      "narration": "The critics who mocked her experiment suddenly crowded around the workbench, asking for the formula she had discovered.",
+      "on_screen_text": "THE SHIFT",
+      "duration_hint": 6.0,
+      "visual": "close-up of hands resting calmly beside a finished glass sculpture reflecting warm interior lighting"
+    },
+    {
+      "narration": "She smiled, wrapped the piece in protective cloth, and walked out to open her own independent studio down the street.",
+      "on_screen_text": "HER OWN SHOP",
+      "duration_hint": 6.5,
+      "visual": "wide shot of a clean wooden workbench illuminated by soft afternoon light through a large window"
+    },
+    {
+      "narration": "Your unique vision is your greatest asset. Follow along for more stories of quiet triumph.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.0,
+      "visual": "close-up of a pair of heavy iron shears resting on a rustic workbench surface"
+    }
+  ]
+}

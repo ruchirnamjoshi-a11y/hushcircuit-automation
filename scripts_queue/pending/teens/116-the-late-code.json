@@ -1,0 +1,65 @@
+{
+  "id": "the-late-code",
+  "title": "The Late Code",
+  "description": "A young programmer debugs a stubborn project just before the morning deadline.",
+  "tags": [
+    "coding",
+    "late-night",
+    "determination",
+    "tech",
+    "success"
+  ],
+  "character_reference": "a determined young adult with messy hair wearing a simple black t-shirt and blue light glasses",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "At three in the morning, every single line of code starts looking like nonsense.",
+      "on_screen_text": "3 AM BLUES",
+      "duration_hint": 4.5,
+      "visual": "close-up of tired eyes reflecting glowing blue light from a computer monitor in a dark room"
+    },
+    {
+      "narration": "The project was due in four hours, and the compiler kept throwing errors.",
+      "on_screen_text": "FATAL ERROR",
+      "duration_hint": 4.5,
+      "visual": "medium shot of fingers rapidly tapping on a mechanical keyboard with colorful keycaps"
+    },
+    {
+      "narration": "I rubbed my tired eyes and forced myself to trace the logic from the very top.",
+      "on_screen_text": "BACK TO START",
+      "duration_hint": 4.5,
+      "visual": "profile view of a hand rubbing the back of a tired neck while staring intently at a screen"
+    },
+    {
+      "narration": "That is when I saw it—a tiny misplaced semicolon hiding in plain sight.",
+      "on_screen_text": "FOUND IT",
+      "duration_hint": 4.0,
+      "visual": "close-up of a computer screen highlighting a single tiny punctuation mark inside lines of text"
+    },
+    {
+      "narration": "I smashed the run button and held my breath as the compiler processed.",
+      "on_screen_text": "BUILDING",
+      "duration_hint": 4.0,
+      "visual": "finger hovering over the enter key with a tense expression on the face"
+    },
+    {
+      "narration": "Green text flashed across the bottom of the screen. It finally compiled.",
+      "on_screen_text": "SUCCESS",
+      "duration_hint": 4.0,
+      "visual": "bright green text glowing against a dark monitor background reflecting on glasses"
+    },
+    {
+      "narration": "Exhausted but smiling, I leaned back in my chair as the sun began to rise.",
+      "on_screen_text": "SUNRISE",
+      "duration_hint": 4.0,
+      "visual": "wide shot of a desk setup near a window where warm golden morning light begins to pour in"
+    },
+    {
+      "narration": "Every tough problem breaks down if you stay with it. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "smiling portrait of a relieved programmer looking directly into the camera with a cup of coffee"
+    }
+  ]
+}

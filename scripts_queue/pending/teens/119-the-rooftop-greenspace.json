@@ -1,0 +1,65 @@
+{
+  "id": "the-rooftop-greenspace",
+  "title": "The Rooftop Greenspace",
+  "description": "A city teen revives a forgotten patch of soil on top of an apartment building.",
+  "tags": [
+    "plants",
+    "gardening",
+    "urban",
+    "growth",
+    "nature"
+  ],
+  "character_reference": "a friendly young adult with braided dark hair wearing a muddy canvas apron over a striped shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Concrete jungles can feel pretty gray until you decide to add some green.",
+      "on_screen_text": "GRAY CITY",
+      "duration_hint": 4.5,
+      "visual": "wide shot of a barren gravel rooftop looking across distant brick apartment blocks"
+    },
+    {
+      "narration": "This forgotten corner of the terrace had nothing growing except stubborn weeds.",
+      "on_screen_text": "EMPTY PLOT",
+      "duration_hint": 4.0,
+      "visual": "medium shot of cracked gray soil with dry dirt clumps and small unwanted weeds"
+    },
+    {
+      "narration": "I hauled five bags of fresh compost up three flights of stairs by myself.",
+      "on_screen_text": "THE HAUL",
+      "duration_hint": 4.0,
+      "visual": "profile view of someone dragging a heavy black soil bag across rooftop pavement"
+    },
+    {
+      "narration": "Kneeling in the dirt, I planted tiny tomato and basil seeds with careful hands.",
+      "on_screen_text": "PLANTING SEEDS",
+      "duration_hint": 4.5,
+      "visual": "close-up of dark potting soil being gently patted down over tiny seeds by gloved fingers"
+    },
+    {
+      "narration": "Every morning before class, I carried up water in a bright green watering can.",
+      "on_screen_text": "WATERING",
+      "duration_hint": 4.0,
+      "visual": "water droplets sprinkling out from a metal spout onto fresh green sprout leaves"
+    },
+    {
+      "narration": "Weeks of patience paid off when the first bright green leaves poked through.",
+      "on_screen_text": "FIRST SPROUT",
+      "duration_hint": 4.0,
+      "visual": "macro shot of a tiny vibrant green seedling emerging from rich dark soil"
+    },
+    {
+      "narration": "Standing among the thriving plants, the old rooftop felt like a brand new world.",
+      "on_screen_text": "OASIS",
+      "duration_hint": 4.0,
+      "visual": "medium shot of lush green potted plants arranged neatly against a sunny terrace wall"
+    },
+    {
+      "narration": "You can cultivate beauty anywhere you put down roots. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "smiling portrait of a gardener holding a small potted herb plant toward the camera"
+    }
+  ]
+}

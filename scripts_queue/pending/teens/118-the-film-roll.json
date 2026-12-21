@@ -1,0 +1,65 @@
+{
+  "id": "the-film-roll",
+  "title": "The Film Roll",
+  "description": "An amateur photographer waits nervously to see if their first manual film roll turned out.",
+  "tags": [
+    "photography",
+    "film",
+    "vintage",
+    "analog",
+    "patience"
+  ],
+  "character_reference": "a thoughtful teen with messy platinum hair wearing a vintage leather strap camera around their neck",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Shooting on analog film means you have zero idea if your shots actually worked.",
+      "on_screen_text": "BLIND FAITH",
+      "duration_hint": 4.5,
+      "visual": "close-up of hands pulling a black plastic film canister from an old mechanical camera body"
+    },
+    {
+      "narration": "I spent two weeks capturing candid moments around the neighborhood.",
+      "on_screen_text": "TWO WEEKS",
+      "duration_hint": 3.5,
+      "visual": "medium shot of fingers holding a strip of exposed film up toward soft window light"
+    },
+    {
+      "narration": "Unspooling the canister in total darkness took every ounce of my patience.",
+      "on_screen_text": "DARKROOM",
+      "duration_hint": 4.0,
+      "visual": "close-up of hands deftly guiding photographic film onto a plastic development reel in dim red light"
+    },
+    {
+      "narration": "The chemical baths smelled sharp and vinegary as the timer ticked down.",
+      "on_screen_text": "THE BATH",
+      "duration_hint": 4.0,
+      "visual": "stainless steel development tank being gently swirled over a white countertop workspace"
+    },
+    {
+      "narration": "When I finally rinsed the negatives and held them up to the light, I held my breath.",
+      "on_screen_text": "THE REVEAL",
+      "duration_hint": 4.5,
+      "visual": "close-up of transparent film strips showing crisp black and white shadows against a light table"
+    },
+    {
+      "narration": "The street portraits were sharp, perfectly exposed, and full of genuine life.",
+      "on_screen_text": "PERFECT SHOT",
+      "duration_hint": 4.0,
+      "visual": "magnifying glass resting over a clear film negative revealing fine portrait details"
+    },
+    {
+      "narration": "Waiting for the results made the victory feel so much sweeter.",
+      "on_screen_text": "WORTH THE WAIT",
+      "duration_hint": 4.0,
+      "visual": "wide shot of a tidy desk covered in drying photo strips and camera lenses"
+    },
+    {
+      "narration": "Good things take time to develop. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "portrait of a smiling photographer looking down at a newly printed photograph with joy"
+    }
+  ]
+}

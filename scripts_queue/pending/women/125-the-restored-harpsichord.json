@@ -1,0 +1,65 @@
+{
+  "id": "the-restored-harpsichord",
+  "title": "The Restored Harpsichord",
+  "description": "An antique restorer refuses to sell a rare instrument to a greedy collector, choosing to return it to a community music school instead.",
+  "tags": [
+    "restoration",
+    "integrity",
+    "music",
+    "values",
+    "strength"
+  ],
+  "character_reference": "a woman with short dark waves wearing a brass-buttoned waistcoat over a cream linen blouse",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They thought she was just a quiet repairwoman who would gladly take a quick payout to hand over the historic instrument.",
+      "on_screen_text": "THE RARE FIND",
+      "duration_hint": 6.5,
+      "visual": "close-up of delicate carved wooden rose detail inside the soundboard of an antique instrument"
+    },
+    {
+      "narration": "For months, she spent her nights cleaning dust from the delicate quill jacks and tuning every single string by ear.",
+      "on_screen_text": "PATIENT LABOR",
+      "duration_hint": 6.0,
+      "visual": "close-up of a small tuning hammer tightening a metal hitch pin on a wooden pinblock"
+    },
+    {
+      "narration": "A wealthy buyer offered double her asking price on the condition she locked it away in a private gallery collection.",
+      "on_screen_text": "THE OFFER",
+      "duration_hint": 6.5,
+      "visual": "medium shot of a leather briefcase filled with currency resting on a polished wooden workbench"
+    },
+    {
+      "narration": "The collector sneered when she hesitated, assuming no craftsperson would ever turn down that much quick cash.",
+      "on_screen_text": "THE ASSUMPTION",
+      "duration_hint": 6.0,
+      "visual": "close-up of a hand gently brushing dust off a polished walnut keyboard edge"
+    },
+    {
+      "narration": "She closed the lid with a soft click and told him that true instruments belong where people can play them.",
+      "on_screen_text": "SETTING TERMS",
+      "duration_hint": 6.0,
+      "visual": "close-up of polished brass hinges coming together as a wooden lid closes smoothly"
+    },
+    {
+      "narration": "Instead of delivering it to the mansion, she loaded it onto a truck bound for the neighborhood youth music academy.",
+      "on_screen_text": "THE REAL HOME",
+      "duration_hint": 6.5,
+      "visual": "medium shot of sunlight shining through a tall workshop window onto wooden floorboards"
+    },
+    {
+      "narration": "Watching children gather around to hear the first chord played aloud proved she made the only choice that mattered.",
+      "on_screen_text": "TRUE VALUE",
+      "duration_hint": 6.5,
+      "visual": "wide angle of a sunlit room featuring wooden furniture and warm ambient lighting"
+    },
+    {
+      "narration": "Never let a price tag outweigh your principles. Follow along for more inspiring everyday choices.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.0,
+      "visual": "close-up of an antique brass key resting inside a small velvet-lined wooden box"
+    }
+  ]
+}

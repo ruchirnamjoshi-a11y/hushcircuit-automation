@@ -1,0 +1,65 @@
+{
+  "id": "badlands-approach",
+  "title": "Neon Pulse — Episode 99: Badlands Approach",
+  "description": "Kael races toward the secret badlands coordinates discovered in the syndicate vault, only to find the terrain rigged with deadly autonomous defenses.",
+  "tags": [
+    "cyberpunk",
+    "action",
+    "scifi",
+    "thriller",
+    "originalhero"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 99,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The speeder bike tore across the jagged wasteland, kicking up towering plumes of rust-colored dust against the darkening horizon.",
+      "on_screen_text": "DESERT RUN",
+      "duration_hint": 7.4,
+      "visual": "Speeding motorcycle racing across a cracked desert salt flat, low sun casting long shadows, intense motion blur, dynamic low angle shot"
+    },
+    {
+      "narration": "Glowing amber lines flickered on his sleeve as the stolen data drive pulsed in rhythm with an unknown remote transmission.",
+      "on_screen_text": "PULSING DRIVE",
+      "duration_hint": 7.0,
+      "visual": "Close up on glowing amber circuitry lines pulsing on fabric sleeve inside a dimly lit cockpit, holographic data reflections dancing on skin"
+    },
+    {
+      "narration": "Without warning, twin energy beams scorched the earth mere inches from his front tire, melting the jagged rock into molten glass.",
+      "on_screen_text": "SUDDEN AMBUSH",
+      "duration_hint": 7.4,
+      "visual": "Bright searing energy beam striking rocky ground, exploding into sparks and molten debris, chaotic wide angle shot of sudden attack"
+    },
+    {
+      "narration": "He swerved hard into a narrow canyon pass just as a barrage of automated defense drones dropped from the canyon walls.",
+      "on_screen_text": "CANYON EVASION",
+      "duration_hint": 7.4,
+      "visual": "Sharp motorcycle turn into a deep shadowed canyon, metallic robotic drones descending from steep cliff edges, dramatic action framing"
+    },
+    {
+      "narration": "Leaping from the moving bike, he rolled hard across the gravel and drew his energy sidearm to face the descending machines.",
+      "on_screen_text": "GROUND COMBAT",
+      "duration_hint": 7.0,
+      "visual": "Mid-air tumbling pose transitioning into a tactical kneel on rocky terrain, raising a glowing weapon in defense, gritty cinematic lighting"
+    },
+    {
+      "narration": "A concentrated blast shattered the lead drone into a shower of sparks, but three more emerged from the cavern shadows above.",
+      "on_screen_text": "MORE TARGETS",
+      "duration_hint": 7.0,
+      "visual": "Bright energy discharge hitting a hovering mechanical drone, exploding into flying sparks, multiple glowing red optical sensors closing in"
+    },
+    {
+      "narration": "The coordinates were not a refuge at all, but a heavily fortified perimeter guarding something far worse beneath the sand.",
+      "on_screen_text": "HIDDEN TRUTH",
+      "duration_hint": 7.4,
+      "visual": "Looking up toward a massive concealed metal blast door embedded in a canyon cliffside, glowing warning lights reflecting on wet stone"
+    },
+    {
+      "narration": "Catch what comes next as the bunker doors finally begin to grind open. Follow along for more original sci-fi action.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 7.4,
+      "visual": "Massive steel heavy doors parting with a burst of steam and glowing blue energy leakage, deep shadows, cinematic wide composition"
+    }
+  ]
+}

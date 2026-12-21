@@ -1,0 +1,65 @@
+{
+  "id": "neon-pulse-ep-98",
+  "title": "Neon Pulse — Episode 98: Collapsing Vault Trap",
+  "description": "Kael faces a deadly trap in the collapsing underground vault.",
+  "tags": [
+    "action",
+    "superhero",
+    "scifi",
+    "thriller",
+    "suspense"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 98,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Heavy steel beams slam downward as the floor fractures beneath my boots. The trap is completely sprung, and the walls are closing in fast.",
+      "on_screen_text": "THE TRAP SPRINGS",
+      "duration_hint": 10.0,
+      "visual": "dynamic low angle shot of a man dodging heavy falling steel beams inside a crumbling underground concrete vault filled with sparks and dust clouds, intense cinematic lighting, photorealistic action still"
+    },
+    {
+      "narration": "Through the blinding dust, a familiar silhouette watches from the control platform above. They planned this exact moment from the very beginning.",
+      "on_screen_text": "A FAMILIAR FIGURE",
+      "duration_hint": 9.5,
+      "visual": "medium shot looking up toward a high metallic catwalk where a shadowy adversary stands calmly watching through smoke and glowing amber warning lights, tense atmosphere"
+    },
+    {
+      "narration": "The amber circuitry on my sleeves flares brightly, absorbing the kinetic shock of a falling concrete slab. I push back with every ounce of my strength.",
+      "on_screen_text": "POWER OVERLOAD",
+      "duration_hint": 10.0,
+      "visual": "close up shot of glowing amber patterns flaring brightly on fabric sleeves while hands strain against a massive falling slab of fractured concrete in a dark subterranean chamber"
+    },
+    {
+      "narration": "Alarms wail in a deafening crescendo as emergency bulkheads drop to seal off the chamber. There is only one narrow gap left before total burial.",
+      "on_screen_text": "THE NARROW GAP",
+      "duration_hint": 9.5,
+      "visual": "wide cinematic shot of heavy steel bulkheads slamming shut from all sides in an underground corridor with bright red emergency strobe lights flashing across cracked stone walls"
+    },
+    {
+      "narration": "I lunge forward into the sliding gap, sliding across the shaking floor just as tons of masonry crush the space I occupied a second before.",
+      "on_screen_text": "NARROW ESCAPE",
+      "duration_hint": 9.5,
+      "visual": "action shot of a man diving headfirst through a closing metal doorway just as an avalanche of heavy debris crashes down behind him into complete darkness"
+    },
+    {
+      "narration": "Coughing in the smoke, I check the golden data core safely secured in my tactical pouch. Whatever game they are playing, I have just taken the prize.",
+      "on_screen_text": "THE PRIZE SECURED",
+      "duration_hint": 10.0,
+      "visual": "medium close up shot of a man kneeling in a smoky industrial hallway, holding a glowing golden data drive and looking down with a determined expression, dramatic shadows"
+    },
+    {
+      "narration": "A hidden holographic projection flickers to life from the retrieved drive, displaying coordinates to an unknown off-grid facility deep in the badlands.",
+      "on_screen_text": "COORDINATES REVEALED",
+      "duration_hint": 10.0,
+      "visual": "close up of a glowing blue holographic map projecting complex wireframe terrain coordinates into the dark air from a small handheld device in a dusty room"
+    },
+    {
+      "narration": "The trap only delayed the inevitable confrontation. Follow along for more chapters of Neon Pulse as the hunt for the syndicate continues.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 9.5,
+      "visual": "atmospheric medium shot of a man standing alone at the edge of a high cliff overlooking a sprawling futuristic cityscape at night under a starry sky, cinematic composition"
+    }
+  ]
+}

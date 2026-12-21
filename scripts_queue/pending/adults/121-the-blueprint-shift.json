@@ -1,0 +1,65 @@
+{
+  "id": "the-blueprint-shift",
+  "title": "The Blueprint Shift",
+  "description": "A veteran architect abandons twenty years of corporate skyscrapers to design accessible homes for marginalized communities.",
+  "tags": [
+    "career change",
+    "architecture",
+    "midlife",
+    "purpose",
+    "social impact"
+  ],
+  "character_reference": "a middle-aged man with thinning gray-streaked hair, wire-rimmed glasses, wearing a worn wool vest over a plaid shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "For twenty years, I drew glass towers that ordinary people could never afford to enter. Today, I threw away the final corporate portfolio.",
+      "on_screen_text": "THE TURNING POINT",
+      "duration_hint": 10.0,
+      "visual": "close-up of hands forcefully shoving a thick stack of glossy architectural blueprints into a recycling bin inside a dimly lit office"
+    },
+    {
+      "narration": "My daughter found me sitting alone at the kitchen table, staring at a blank sheet of grid paper.",
+      "on_screen_text": "EMPTY GRID",
+      "duration_hint": 7.0,
+      "visual": "medium shot of a person looking down at an empty piece of paper spread across a wooden kitchen table illuminated by a single pendant light"
+    },
+    {
+      "narration": "She slid a pamphlet across the wood. It was an invitation to redesign a neighborhood community center facing demolition.",
+      "on_screen_text": "THE INVITATION",
+      "duration_hint": 8.0,
+      "visual": "close-up of a hand sliding a folded paper pamphlet across a scarred wooden surface toward the center of the frame"
+    },
+    {
+      "narration": "I walked through the cracked foundation of the old building, listening to families talk about what they actually needed.",
+      "on_screen_text": "LISTENING CLOSELY",
+      "duration_hint": 8.0,
+      "visual": "low angle shot looking at a person crouching down to inspect cracked concrete flooring in an abandoned hall while taking notes"
+    },
+    {
+      "narration": "No more glass monuments to corporate wealth. Just ramps, wide doorways, and warm communal spaces built with dignity.",
+      "on_screen_text": "DIGNITY IN DESIGN",
+      "duration_hint": 8.0,
+      "visual": "over-the-shoulder shot of a hand sketching clean minimalist lines of a wheelchair ramp onto drafting paper using a wooden pencil"
+    },
+    {
+      "narration": "The pay is a fraction of what I used to make, but for the first time in decades, my hands don't shake when I hold the pencil.",
+      "on_screen_text": "STEADY HANDS",
+      "duration_hint": 9.0,
+      "visual": "extreme close-up of fingers gripping a wooden pencil, focused and steady, drawing precise architectural lines on warm paper"
+    },
+    {
+      "narration": "It is never too late to redraw the lines of your life and build something that truly matters.",
+      "on_screen_text": "REDRAWING LIFE",
+      "duration_hint": 7.0,
+      "visual": "profile shot of a person looking out a window at a sunrise, holding a freshly drawn floor plan close to their chest"
+    },
+    {
+      "narration": "Follow along for more quiet stories of reinvention and finding your true path.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 7.0,
+      "visual": "warm indoor medium shot of a person smiling gently while stacking colored sketching pencils inside a cozy wooden studio"
+    }
+  ]
+}

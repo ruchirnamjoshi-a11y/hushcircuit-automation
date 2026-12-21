@@ -1,0 +1,65 @@
+{
+  "id": "the-midnight-score",
+  "title": "The Midnight Score",
+  "description": "A rehearsal pianist steps out from the shadows of the orchestra pit to play her own symphony.",
+  "tags": [
+    "music",
+    "courage",
+    "dreams",
+    "art",
+    "empowerment"
+  ],
+  "character_reference": "a woman with curly auburn hair pinned up loosely wearing a tailored black velvet jacket",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "For five years, she played the notes that others wrote, sitting quietly in the orchestra pit while the conductors took the bows.",
+      "on_screen_text": "THE UNSEEN MUSICIAN",
+      "duration_hint": 6.5,
+      "visual": "close-up of fingers moving across black and white piano keys under the warm glow of a brass desk lamp"
+    },
+    {
+      "narration": "Every night after the concert hall emptied, she stayed behind to work on the melody hidden inside her own notebook.",
+      "on_screen_text": "LATE NIGHT NOTES",
+      "duration_hint": 6.0,
+      "visual": "medium shot of a sheet of manuscript paper covered in handwritten musical notes scattered across a polished wooden bench"
+    },
+    {
+      "narration": "When the symphony director dropped the seasonal showcase score, she realized she could keep waiting or finally speak up.",
+      "on_screen_text": "THE DECISION",
+      "duration_hint": 6.0,
+      "visual": "close-up of a hand pausing mid-air over the keys of a grand piano in a vast empty auditorium"
+    },
+    {
+      "narration": "She walked onto the echoing stage during the morning rehearsal and set her own leather-bound composition on the conductor's stand.",
+      "on_screen_text": "STEPPING UP",
+      "duration_hint": 6.5,
+      "visual": "wide shot of a solitary figure standing center stage in a grand concert hall facing empty velvet seats"
+    },
+    {
+      "narration": "The lead violinist scoffed, asking if she thought she could arrange an entire movement without formal backing.",
+      "on_screen_text": "THE CHALLENGE",
+      "duration_hint": 6.0,
+      "visual": "medium close-up of a person holding a violin bow with a skeptical expression in a sunlit rehearsal room"
+    },
+    {
+      "narration": "Without a word of defense, she sat down at the keyboard and played the opening chords that left the entire room breathless.",
+      "on_screen_text": "THE FIRST NOTE",
+      "duration_hint": 6.5,
+      "visual": "close-up of hands striking piano keys with intense emotion as dust motes dance in a beam of sunlight"
+    },
+    {
+      "narration": "The applause started from the back row and rolled forward, drowning out every single doubt that had ever been spoken.",
+      "on_screen_text": "THE OVATION",
+      "duration_hint": 6.0,
+      "visual": "wide shot of empty concert hall seats bathed in dramatic spotlight illumination from above"
+    },
+    {
+      "narration": "Your music deserves to be heard by the world. Follow along for more stories of women choosing themselves.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.0,
+      "visual": "close-up of a vintage metronome ticking steadily on top of a dark polished wooden piano lid"
+    }
+  ]
+}

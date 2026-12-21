@@ -1,0 +1,65 @@
+{
+  "id": "the-repair-shop-ledger",
+  "title": "The Repair Shop Ledger",
+  "description": "An aging clockmaker finds purpose by fixing broken pocket watches for people carrying heavy grief.",
+  "tags": [
+    "grief",
+    "clocks",
+    "time",
+    "healing",
+    "community"
+  ],
+  "character_reference": "an elderly man with a round face, thick-rimmed spectacles perched on his nose, wearing a dark waistcoat over a white rolled-up shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "People only bring you their broken heirlooms when they are trying to fix something broken inside themselves.",
+      "on_screen_text": "BROKEN HEIRLOOMS",
+      "duration_hint": 8.0,
+      "visual": "close-up of an elderly hand placing a tarnished silver pocket watch gently onto a green felt repair mat"
+    },
+    {
+      "narration": "A young woman handed me her late grandfather's stopped watch, whispering that it hadn't ticked since the funeral.",
+      "on_screen_text": "STOPPED TIME",
+      "duration_hint": 9.0,
+      "visual": "extreme close-up of a watch face with hands frozen permanently at ten past two, lit by a magnifying desk lamp"
+    },
+    {
+      "narration": "I peered through my loupe, searching the tiny brass gears for the microscopic obstruction that halted time.",
+      "on_screen_text": "THE LOUPE",
+      "duration_hint": 8.0,
+      "visual": "close-up of a person with a jeweler's loupe pressed to one eye, peering intently into the intricate open back of a watch"
+    },
+    {
+      "narration": "With a pair of fine tweezers, I lifted away a single grain of hardened dust that jammed the balance wheel.",
+      "on_screen_text": "THE OBSTRUCTION",
+      "duration_hint": 9.0,
+      "visual": "extreme macro shot of fine metal tweezers delicately lifting a microscopic speck of dust off a gold gear"
+    },
+    {
+      "narration": "The spring uncoiled with a soft, steady hum. The second hand began its rhythmic sweep once more.",
+      "on_screen_text": "TICKING AGAIN",
+      "duration_hint": 8.0,
+      "visual": "close-up of a small second hand on a watch dial smoothly jumping forward as the internal mechanism springs back to life"
+    },
+    {
+      "narration": "When I handed it back, she held it to her ear and closed her eyes, tears spilling over her lashes.",
+      "on_screen_text": "HEARING THE TICK",
+      "duration_hint": 9.0,
+      "visual": "close-up of a person holding a pocket watch to their ear with eyes closed in quiet emotional relief"
+    },
+    {
+      "narration": "Time doesn't heal every wound, but sometimes hearing it move forward helps you take the next step.",
+      "on_screen_text": "MOVING FORWARD",
+      "duration_hint": 9.0,
+      "visual": "person gently closing the polished metal cover of a pocket watch with a soft metallic click"
+    },
+    {
+      "narration": "Follow along for more stories of healing, time, and human connection.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 7.0,
+      "visual": "warm indoor shot of a workbench filled with ticking clocks of various shapes and sizes in soft morning light"
+    }
+  ]
+}

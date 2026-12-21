@@ -1,0 +1,65 @@
+{
+  "id": "the-climbing-hold",
+  "title": "The Climbing Hold",
+  "description": "A beginner boulderer overcomes a tricky route after multiple frustrating falls.",
+  "tags": [
+    "climbing",
+    "bouldering",
+    "sports",
+    "perseverance",
+    "gym"
+  ],
+  "character_reference": "an athletic young adult with short blonde hair wearing a bright orange chalk bag around their waist",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "If your forearms are burning and your grip is slipping, you are probably on the hardest move.",
+      "on_screen_text": "THE CRUX",
+      "duration_hint": 4.5,
+      "visual": "close-up of chalk-covered hands gripping tightly onto a textured plastic wall hold"
+    },
+    {
+      "narration": "I had fallen off this exact blue hold four times already today.",
+      "on_screen_text": "AGAIN",
+      "duration_hint": 4.0,
+      "visual": "medium shot looking up a tall colorful indoor climbing wall filled with protruding grips"
+    },
+    {
+      "narration": "My friends shouted encouragement from the padded floor below.",
+      "on_screen_text": "THE CREW",
+      "duration_hint": 3.5,
+      "visual": "over-the-shoulder shot looking down at friendly faces smiling upward from blue safety mats"
+    },
+    {
+      "narration": "I shook out my arms, stepped back on the starting rubber, and reset my focus.",
+      "on_screen_text": "RESET",
+      "duration_hint": 4.5,
+      "visual": "profile view of someone dusting white chalk off their palms and looking up with determination"
+    },
+    {
+      "narration": "This time, I kept my hips close to the wall instead of leaning away.",
+      "on_screen_text": "BALANCE",
+      "duration_hint": 4.0,
+      "visual": "low-angle shot of climbing shoes pressing firmly against small plastic footholds"
+    },
+    {
+      "narration": "I reached up, caught the tricky pinch, and matched my hands smoothly.",
+      "on_screen_text": "THE REACH",
+      "duration_hint": 4.0,
+      "visual": "dynamic action shot of an arm stretching upward to grab a difficult orange colored grip"
+    },
+    {
+      "narration": "Clipping the top chain felt like conquering a mountain.",
+      "on_screen_text": "TOPPED OUT",
+      "duration_hint": 3.5,
+      "visual": "two hands grabbing the top edge of the wooden training wall in triumph"
+    },
+    {
+      "narration": "Progress happens one hard try at a time. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "smiling portrait of a climber sitting on safety padding with chalk dust on their cheeks"
+    }
+  ]
+}

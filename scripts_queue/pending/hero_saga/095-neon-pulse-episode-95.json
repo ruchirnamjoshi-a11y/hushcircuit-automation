@@ -1,0 +1,71 @@
+{
+  "id": "neon-pulse-episode-95",
+  "title": "Neon Pulse — Episode 95: Closing In",
+  "description": "Trapped inside the high-rise tower after a gunship assault, Kael must navigate hostile syndicate operatives hunting him floor by floor.",
+  "tags": [
+    "action",
+    "scifi",
+    "superhero",
+    "thriller",
+    "escape"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 95,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Glass crunches underfoot as I slip through the shattered window frame into the dim, smoke-filled hallway. Heavy boots echo from the stairwell just yards away.",
+      "on_screen_text": "THE GLASS CORRIDOR",
+      "duration_hint": 7.8,
+      "visual": "Low angle shot of a narrow hallway covered in broken glass and white smoke, tense crouching pose near a blown-out window, dramatic blue lighting, cinematic composition"
+    },
+    {
+      "narration": "I press my back against the cold concrete wall and tap my forearm interface. The amber circuitry flares to life, casting harsh shadows across the corridor.",
+      "on_screen_text": "INTERFACE PULSE",
+      "duration_hint": 7.4,
+      "visual": "Close-up shot of a hand tapping a glowing wrist-mounted display, dark industrial interior background, shallow depth of field, vibrant orange light reflection on skin"
+    },
+    {
+      "narration": "Heavy footsteps march closer, and the cold barrel of a mercenary rifle sweeps around the corner. I have seconds to move before they spot me.",
+      "on_screen_text": "CORNER ENCOUNTER",
+      "duration_hint": 7.4,
+      "visual": "Over-the-shoulder shot looking down a dim corridor toward an approaching shadowy silhouette holding a weapon, high contrast shadows, gritty atmosphere"
+    },
+    {
+      "narration": "Channeling every ounce of stored energy, I release a sudden kinetic burst. The shockwave shatters the remaining lights and sends the mercenaries stumbling backward.",
+      "on_screen_text": "KINETIC SHOCKWAVE",
+      "duration_hint": 7.8,
+      "visual": "Medium shot of an explosive energy discharge rippling through the air, overhead fluorescent lights shattering into sparks, dynamic action blur, dark interior"
+    },
+    {
+      "narration": "I bolt toward the central elevator shaft, dodging through the haze. The cables groan overhead, offering a perilous route straight down to the lower levels.",
+      "on_screen_text": "SHAFT DESCENT",
+      "duration_hint": 7.4,
+      "visual": "Wide shot looking down a massive elevator shaft with exposed steel cables and glowing industrial lights, tense sprinting pose on a concrete ledge"
+    },
+    {
+      "narration": "Grabbing a loose guide cable, I drop into the dark abyss. Wind rushes past my face as I slide downward, leaving the syndicate hunters scrambling above.",
+      "on_screen_text": "FREE FALL",
+      "duration_hint": 7.0,
+      "visual": "Dynamic vertical shot looking up as a figure plunges down a dark industrial shaft, glowing amber trails blurring against deep shadows, cinematic motion"
+    },
+    {
+      "narration": "I impact hard against a maintenance platform several floors below, rolling to absorb the momentum. My chest heaves, but I am still alive.",
+      "on_screen_text": "IMPACT LANDING",
+      "duration_hint": 7.0,
+      "visual": "Medium shot of a breathless landing on a grated metal platform, exhausted posture, dramatic backlighting from a distant doorway, industrial textures"
+    },
+    {
+      "narration": "As I catch my breath, the entire platform shudders. A secondary containment bulkhead seals shut ahead, projecting a menacing red security grid.",
+      "on_screen_text": "THE RED GRID",
+      "duration_hint": 7.4,
+      "visual": "Frontal shot of a heavy steel door covered by glowing red laser security beams, ominous crimson illumination reflecting off metallic surfaces, tight framing"
+    },
+    {
+      "narration": "If you want to find out how Kael breaches the final lockdown and confronts the syndicate leader, make sure to follow along for more.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.1,
+      "visual": "Medium close-up portrait shot looking directly at the camera with a resolute expression, dark cyberpunk background with soft glowing ambient lights"
+    }
+  ]
+}

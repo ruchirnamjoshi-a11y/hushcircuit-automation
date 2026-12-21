@@ -1,0 +1,65 @@
+{
+  "id": "vault-of-echoes",
+  "title": "Neon Pulse — Episode 97: Vault of Echoes",
+  "description": "Kael triggers a hidden trap in the syndicate vault and faces a dangerous new adversary.",
+  "tags": [
+    "action",
+    "scifi",
+    "superhero",
+    "cyberpunk",
+    "thriller"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 97,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The heavy steel vault doors slammed shut behind him with a deafening ring. Amber circuitry flared bright across the dark room as automated defense turrets rose from the floor.",
+      "on_screen_text": "THE TRAP SPRINGS",
+      "duration_hint": 12.0,
+      "visual": "Low-angle shot of metallic defense turrets rising from a grated floor, glowing red laser sights crisscrossing a dark subterranean chamber, tense atmosphere, cinematic lighting"
+    },
+    {
+      "narration": "Kael threw himself sideways, sliding across the polished concrete just as twin plasma beams scorched the air above him. The heat washed over his face.",
+      "on_screen_text": "NARROW ESCAPE",
+      "duration_hint": 11.5,
+      "visual": "Dynamic side-profile action shot of the hero diving low under glowing red energy beams inside a concrete bunker, sparks flying, cinematic motion blur"
+    },
+    {
+      "narration": "He slammed both palms against the floor, releasing a furious kinetic shockwave that shattered the surrounding machinery into a cloud of sharp debris.",
+      "on_screen_text": "KINETIC BLAST",
+      "duration_hint": 11.0,
+      "visual": "Close-up of hands striking concrete with visible ripples of kinetic energy expanding outward, metallic fragments and dust exploding into the air, dramatic rim lighting"
+    },
+    {
+      "narration": "Through the swirling smoke, heavy footsteps echoed from the shadows above. A figure stepped out onto the upper catwalk, watching him with cold amusement.",
+      "on_screen_text": "THE WATCHER",
+      "duration_hint": 11.5,
+      "visual": "Looking up from a smoky industrial room toward a dark overhead metal catwalk where an imposing silhouette stands in shadow, eerie blue overhead spotlight"
+    },
+    {
+      "narration": "You walked right into the cage, Kael. The voice cut through the hum of dying systems, dripping with dark familiarity and mocking coldness.",
+      "on_screen_text": "A FAMILIAR VOICE",
+      "duration_hint": 11.5,
+      "visual": "Medium close-up of a stern face looking upward with narrowed eyes, sweat gleaming on the skin, tense expression, background filled with drifting grey smoke"
+    },
+    {
+      "narration": "Kael gritted his teeth, recognizing the cadence of a ghost from his past. The golden data core in his tactical pocket began to pulse erratically.",
+      "on_screen_text": "GHOSTS OF THE PAST",
+      "duration_hint": 11.0,
+      "visual": "Extreme close-up of a hand resting over a pocket where a small golden device glows intensely through dark fabric, pulsing amber and gold light spilling out"
+    },
+    {
+      "narration": "Before he could draw his weapon, the ceiling above began to groan and buckle under an immense, unseen pressure. The entire vault was collapsing.",
+      "on_screen_text": "CEILING COLLAPSE",
+      "duration_hint": 11.5,
+      "visual": "Wide shot of concrete ceiling slabs cracking and fracturing downward, dust and debris raining into the dark chamber as the hero braces for impact"
+    },
+    {
+      "narration": "Follow along for more of the Neon Pulse saga as the battle for survival continues into the deepest shadows of the syndicate.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "Dramatic hero portrait looking toward a bright breach in a crumbling subterranean wall, glowing amber lights fading in the background, cinematic framing"
+    }
+  ]
+}

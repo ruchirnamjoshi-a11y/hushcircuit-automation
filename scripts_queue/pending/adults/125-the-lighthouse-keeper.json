@@ -1,0 +1,65 @@
+{
+  "id": "the-lighthouse-keeper",
+  "title": "The Lighthouse Keeper",
+  "description": "A retired mariner tends a decommissioned coastal beacon, helping travelers find their emotional bearings.",
+  "tags": [
+    "coastal",
+    "solitude",
+    "lighthouse",
+    "reflection",
+    "guidance"
+  ],
+  "character_reference": "a weathered man with deep sea-weathered wrinkles, striking blue eyes, wearing a coarse wool fisherman's sweater",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Everyone thinks living alone out on the point is lonely. To me, the silence is just room to breathe.",
+      "on_screen_text": "THE POINT",
+      "duration_hint": 8.0,
+      "visual": "wide shot of a rugged stone lighthouse standing against a dramatic gray ocean under overcast skies"
+    },
+    {
+      "narration": "A traveler knocked on my heavy oak door late one stormy evening, soaked and carrying no luggage.",
+      "on_screen_text": "THE STRANGER",
+      "duration_hint": 8.0,
+      "visual": "medium shot of a person opening a heavy wooden door to reveal wind-swept rain outside under a porch light"
+    },
+    {
+      "narration": "I poured him hot tea and said nothing. Sometimes people don't need advice; they just need shelter from the gale.",
+      "on_screen_text": "HOT TEA",
+      "duration_hint": 9.0,
+      "visual": "close-up of hands wrapping around a steaming ceramic mug on a dark wooden table next to a flickering oil lamp"
+    },
+    {
+      "narration": "He talked until midnight about the career he walked away from and the family he felt he had failed.",
+      "on_screen_text": "MIDNIGHT CONFESSION",
+      "duration_hint": 8.0,
+      "visual": "profile shot of a person sitting across a wooden table, listening intently with hands folded thoughtfully"
+    },
+    {
+      "narration": "I pointed out the old lantern lens upstairs. Even when the official light went dark, the glass still caught the moon.",
+      "on_screen_text": "CATCHING THE MOON",
+      "duration_hint": 9.0,
+      "visual": "upward angle shot through a curved glass lens capturing moonlight streaming into a high stone tower room"
+    },
+    {
+      "narration": "He left before sunrise, but the heavy slump in his shoulders was gone. He walked upright into the dawn.",
+      "on_screen_text": "WALKING UPRIGHT",
+      "duration_hint": 9.0,
+      "visual": "silhouette of a person walking along a rocky coastal path away from a stone tower toward a brightening horizon"
+    },
+    {
+      "narration": "You don't need a burning beacon to guide someone. Sometimes just being there in the dark is enough.",
+      "on_screen_text": "BEING THERE",
+      "duration_hint": 9.0,
+      "visual": "person looking out a narrow arched window at the rolling ocean waves catching the first pink rays of dawn"
+    },
+    {
+      "narration": "Follow along for daily reflections on solitude, kindness, and finding your way home.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.0,
+      "visual": "warm shot of a brass oil lamp sitting on a wooden windowsill overlooking a peaceful misty sea"
+    }
+  ]
+}

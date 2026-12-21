@@ -1,0 +1,65 @@
+{
+  "id": "the-bronze-chisel",
+  "title": "The Bronze Chisel",
+  "description": "A master stonecutter's daughter refuses to be treated as a mere helper and claims the central monument commission for herself.",
+  "tags": [
+    "craftsmanship",
+    "boundary",
+    "art",
+    "resilience",
+    "self-worth"
+  ],
+  "character_reference": "a young woman with tied-back dark hair wearing a dust-covered leather apron and a linen work tunic",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They called her the workshop assistant for ten years, never imagining she was the one actually designing every single statue.",
+      "on_screen_text": "THE HIDDEN TALENT",
+      "duration_hint": 6.0,
+      "visual": "close-up of hands holding a fine metal chisel against a rough block of grey stone in a dimly lit dusty studio"
+    },
+    {
+      "narration": "When the city council announced the grand monument commission, the senior guild masters assumed the application was just paperwork for her to file.",
+      "on_screen_text": "THE COMMISSION",
+      "duration_hint": 7.0,
+      "visual": "medium shot of a person sliding a heavy rolled parchment across a wide oak desk toward an ornate brass inkwell"
+    },
+    {
+      "narration": "Instead of handing over the sketches to her supervisor, she stepped forward and placed her own name directly at the top of the proposal.",
+      "on_screen_text": "CLAIMING HER WORK",
+      "duration_hint": 7.0,
+      "visual": "close-up of a hand pressing a wooden seal firmly onto the corner of a heavy paper document"
+    },
+    {
+      "narration": "The room fell completely silent as the elder architects looked from the detailed blueprints up to her steady, unblinking gaze.",
+      "on_screen_text": "THE SILENCE",
+      "duration_hint": 6.5,
+      "visual": "wide angle of a vaulted stone hall with several seated men staring in astonishment toward the center of the room"
+    },
+    {
+      "narration": "One master muttered that monument design required a lifetime of experience, implying she lacked the decades of standing required.",
+      "on_screen_text": "THE DOUBT",
+      "duration_hint": 6.0,
+      "visual": "low angle shot of an older man pointing a wrinkled finger skeptically toward a spread of architectural drawings"
+    },
+    {
+      "narration": "She did not raise her voice or argue back; she simply pointed out the structural flaws in every single one of their competing entries.",
+      "on_screen_text": "FACTS OVER FEAR",
+      "duration_hint": 7.0,
+      "visual": "close-up of a charcoal pencil tapping firmly on a sketched line of a complex archway design"
+    },
+    {
+      "narration": "By the end of the afternoon, the guild seal was pressed onto her contract, securing her place as the lead sculptor.",
+      "on_screen_text": "VICTORY",
+      "duration_hint": 6.0,
+      "visual": "medium shot of a heavy brass medallion catching the warm golden light streaming through a tall arched window"
+    },
+    {
+      "narration": "Never let anyone else hold the pen to your own story. Follow along for more daily journeys of quiet strength.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.0,
+      "visual": "warm interior shot of a wooden table featuring a lit candle and a leather-bound journal resting open"
+    }
+  ]
+}

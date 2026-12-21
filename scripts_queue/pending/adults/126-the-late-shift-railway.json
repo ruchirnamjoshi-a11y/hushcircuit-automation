@@ -1,0 +1,65 @@
+{
+  "id": "the-late-shift-railway",
+  "title": "The Late Shift Railway",
+  "description": "A quiet station master leaves behind a sterile corporate life to help midnight commuters find their grounding.",
+  "tags": [
+    "railway",
+    "nightshift",
+    "commute",
+    "connection",
+    "reflection"
+  ],
+  "character_reference": "a woman in her early fifties with short silver-tipped hair, wearing a dark navy wool coat and a knitted scarf",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "For twenty-five years, I managed spreadsheets that dictated profit margins. Tonight, I manage platform four.",
+      "on_screen_text": "PLATFORM FOUR",
+      "duration_hint": 8.0,
+      "visual": "medium shot of a person in a navy coat standing alone on a quiet train station platform under glowing orange overhead lights"
+    },
+    {
+      "narration": "The midnight train brought weary travelers who missed their connections and missed their lives back home.",
+      "on_screen_text": "MIDNIGHT TRAVELERS",
+      "duration_hint": 8.0,
+      "visual": "wide shot of a single passenger train arriving at a dimly lit platform, steam rising from beneath the carriage wheels"
+    },
+    {
+      "narration": "A young man sat on the bench with his head in his hands, staring at a crumpled job rejection letter.",
+      "on_screen_text": "THE REJECTION",
+      "duration_hint": 8.0,
+      "visual": "close-up of hands clutching a crumpled piece of paper on a wooden slatted bench under a flickering station light"
+    },
+    {
+      "narration": "I sat beside him and offered a thermos of hot coffee, telling him about the three times I was fired before finding my footing.",
+      "on_screen_text": "SHARED COFFEE",
+      "duration_hint": 9.0,
+      "visual": "medium close-up of two people sharing a warm drink from a steel thermos on an empty station bench at night"
+    },
+    {
+      "narration": "He looked up, surprised to find someone willing to listen instead of rushing him along to the next destination.",
+      "on_screen_text": "WILLING TO LISTEN",
+      "duration_hint": 8.0,
+      "visual": "profile shot of a person turning their head with a slight look of surprise and gratitude under soft platform illumination"
+    },
+    {
+      "narration": "When his train finally arrived, he stepped on board with a steadier stride than when he first sat down.",
+      "on_screen_text": "STEADIER STRIDE",
+      "duration_hint": 8.0,
+      "visual": "person stepping onto a train carriage doorway, turning back once to offer a small appreciative nod"
+    },
+    {
+      "narration": "We are all just waiting for the right connection to help us get back on track.",
+      "on_screen_text": "BACK ON TRACK",
+      "duration_hint": 8.0,
+      "visual": "train tail lights fading into the dark distance down a pair of parallel steel tracks reflecting moonlight"
+    },
+    {
+      "narration": "Follow along for more stories of strangers finding solace in unexpected places.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 7.0,
+      "visual": "warm shot of a vintage railway clock ticking steadily against a dark brick station wall"
+    }
+  ]
+}

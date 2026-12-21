@@ -1,0 +1,65 @@
+{
+  "id": "the-sketchbook-swap",
+  "title": "The Sketchbook Swap",
+  "description": "An aspiring artist accidentally leaves their sketchbook behind and finds an unexpected response.",
+  "tags": [
+    "art",
+    "connection",
+    "drawing",
+    "teen",
+    "creativity"
+  ],
+  "character_reference": "a young artist with round wire-rimmed glasses and dark hair tied in a loose bun wearing a paint-splattered denim jacket",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Leaving your sketchbook behind is basically broadcasting your soul to strangers.",
+      "on_screen_text": "LOST PAGES",
+      "duration_hint": 4.5,
+      "visual": "close-up of an open paper booklet resting on a wooden tabletop filled with ink drawings"
+    },
+    {
+      "narration": "I realized it was gone halfway across campus and panicked.",
+      "on_screen_text": "SUDDEN PANIC",
+      "duration_hint": 4.0,
+      "visual": "medium shot of someone patting their backpack pockets frantically while standing on a grassy path"
+    },
+    {
+      "narration": "When I ran back to the bench, the book was sitting right there.",
+      "on_screen_text": "THE BENCH",
+      "duration_hint": 4.0,
+      "visual": "wide shot of an empty wooden park bench surrounded by fallen autumn leaves under a shaded tree"
+    },
+    {
+      "narration": "Except, when I flipped it open, there was a brand new drawing on the blank page.",
+      "on_screen_text": "NEW ART",
+      "duration_hint": 4.5,
+      "visual": "close-up of paper turning over to reveal a detailed pencil sketch drawn by an unfamiliar hand"
+    },
+    {
+      "narration": "Someone had answered my doodle with a brilliant sketch of their own.",
+      "on_screen_text": "A REPLY",
+      "duration_hint": 4.0,
+      "visual": "fingers tracing the lines of a neat ink drawing left on the margin of a notebook page"
+    },
+    {
+      "narration": "It felt like a silent conversation between two people who spoke the same visual language.",
+      "on_screen_text": "SILENT DIALOGUE",
+      "duration_hint": 4.5,
+      "visual": "over-the-shoulder shot looking down at two contrasting drawing styles sharing the same paper spread"
+    },
+    {
+      "narration": "I picked up my pencil and added the next line to our ongoing story.",
+      "on_screen_text": "THE NEXT LINE",
+      "duration_hint": 4.0,
+      "visual": "close-up of a graphite pencil adding delicate strokes to a corner of the page"
+    },
+    {
+      "narration": "Sometimes connection comes from the unexpected places. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "smiling portrait looking up from a desk toward the camera with a bright creative expression"
+    }
+  ]
+}

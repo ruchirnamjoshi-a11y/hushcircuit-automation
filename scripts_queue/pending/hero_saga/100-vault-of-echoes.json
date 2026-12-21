@@ -1,0 +1,65 @@
+{
+  "id": "vault-of-echoes",
+  "title": "Neon Pulse — Episode 100: Vault Of Echoes",
+  "description": "Kael breaches the subterranean canyon bunker, uncovering an archive of his own lost memories locked inside a mysterious bio-luminescent vault.",
+  "tags": [
+    "original hero saga",
+    "action adventure",
+    "cyberpunk",
+    "sci-fi",
+    "mystery"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 100,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Heavy blast doors slide open to reveal a cavernous underground chamber humming with residual energy.",
+      "on_screen_text": "THE HIDDEN VAULT",
+      "duration_hint": 4.0,
+      "visual": "close up of heavy metallic vault doors sliding apart into dark canyon wall revealing glowing green interior illumination low angle shot dark and moody atmosphere"
+    },
+    {
+      "narration": "Stepping onto the metallic walkway, the amber circuitry on the jacket brightens in response to the facility's power grid.",
+      "on_screen_text": "AWAKENING POWER",
+      "duration_hint": 4.5,
+      "visual": "medium shot of person walking cautiously across a suspension bridge inside a massive futuristic subterranean cavern filled with hanging cables and pipes"
+    },
+    {
+      "narration": "The golden data core slots smoothly into the central terminal, casting a warm glow across the dark room.",
+      "on_screen_text": "INTERFACE LINK",
+      "duration_hint": 4.0,
+      "visual": "close up of hands inserting a glowing golden artifact into a complex circular alien control console with flickering blue lights"
+    },
+    {
+      "narration": "Holographic projections erupt into the air, displaying schematics of a forgotten past that feel strangely familiar.",
+      "on_screen_text": "LOST MEMORIES",
+      "duration_hint": 4.5,
+      "visual": "wide shot of floating blue holographic displays projecting anatomical maps and architectural diagrams in a dark circular subterranean chamber"
+    },
+    {
+      "narration": "A sharp alarm tone cuts through the silence as the terminal begins downloading classified files from the mainframe.",
+      "on_screen_text": "SECURITY BREACH",
+      "duration_hint": 4.0,
+      "visual": "close up of glowing red warning lights flashing intensely against dark metallic walls casting fast moving crimson shadows"
+    },
+    {
+      "narration": "Shadowy figures emerge from the upper catwalks, locking down every exit with heavy energy weapons drawn.",
+      "on_screen_text": "CORNERED AGAIN",
+      "duration_hint": 4.0,
+      "visual": "low angle shot looking up at armed silhouettes standing on a high industrial gantry aiming glowing rifles downward into the dark abyss"
+    },
+    {
+      "narration": "With nowhere left to run, the glowing circuitry flares to life, charging the next desperate move.",
+      "on_screen_text": "NO WAY OUT",
+      "duration_hint": 4.0,
+      "visual": "medium close up shot of a tense protagonist standing defensively in front of a glowing console ready for combat with determined expression"
+    },
+    {
+      "narration": "Follow along for more of the original hero saga.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 3.0,
+      "visual": "cinematic hero portrait shot looking over shoulder toward camera with dramatic rim lighting and swirling dust particles in dark background"
+    }
+  ]
+}

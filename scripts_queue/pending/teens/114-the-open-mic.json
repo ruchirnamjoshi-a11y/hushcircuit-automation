@@ -1,0 +1,65 @@
+{
+  "id": "the-open-mic",
+  "title": "The Open Mic",
+  "description": "A nervous teen with stage fright takes the microphone for the first time.",
+  "tags": [
+    "music",
+    "stage-fright",
+    "teen",
+    "growth",
+    "courage"
+  ],
+  "character_reference": "a tall teenager with messy curly brown hair wearing an oversized green hoodie",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "You know that heavy feeling in your chest when everyone is staring right at you? That was me.",
+      "on_screen_text": "THE STARE",
+      "duration_hint": 5.0,
+      "visual": "close-up shot of hands trembling tightly around a wooden guitar neck in a dimly lit room"
+    },
+    {
+      "narration": "My hands were shaking so badly I could barely hold the pick.",
+      "on_screen_text": "SHAKING HANDS",
+      "duration_hint": 4.0,
+      "visual": "medium shot looking down at a lap while fingers struggle to grip a small plastic guitar pick"
+    },
+    {
+      "narration": "The crowd blurred into a sea of quiet shadows waiting for the first note.",
+      "on_screen_text": "THE CROWD",
+      "duration_hint": 4.5,
+      "visual": "over-the-shoulder perspective facing a hazy audience seated on wooden chairs under warm glowing fairy lights"
+    },
+    {
+      "narration": "I closed my eyes and whispered to myself to just breathe.",
+      "on_screen_text": "JUST BREATHE",
+      "duration_hint": 4.0,
+      "visual": "profile view of someone with eyes tightly shut taking a deep stabilizing breath near a microphone stand"
+    },
+    {
+      "narration": "My fingers found the familiar frets and struck the first chord.",
+      "on_screen_text": "FIRST CHORD",
+      "duration_hint": 4.0,
+      "visual": "low-angle shot focusing intensely on steel guitar strings vibrating under a swift thumb movement"
+    },
+    {
+      "narration": "The sound filled the quiet room, steady and clear.",
+      "on_screen_text": "THE SOUND",
+      "duration_hint": 3.5,
+      "visual": "wide shot showing a single seated figure illuminated by a spotlight holding an acoustic instrument"
+    },
+    {
+      "narration": "Suddenly, the fear melted away into the rhythm of the song.",
+      "on_screen_text": "RHYTHM TAKES OVER",
+      "duration_hint": 4.0,
+      "visual": "close-up of a relaxed face smiling slightly while eyes open to look toward the front"
+    },
+    {
+      "narration": "If you are waiting for the right moment to step up, this is your sign. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "medium shot looking forward invitingly with an encouraging smile under warm indoor lighting"
+    }
+  ]
+}

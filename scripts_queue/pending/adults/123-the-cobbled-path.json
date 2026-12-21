@@ -1,0 +1,65 @@
+{
+  "id": "the-cobbled-path",
+  "title": "The Cobbled Path",
+  "description": "An aging carpenter restores antique toys, bridging the gap between his distant son and forgotten memories.",
+  "tags": [
+    "fatherhood",
+    "woodworking",
+    "reconciliation",
+    "memory",
+    "craft"
+  ],
+  "character_reference": "an older man with a neatly trimmed silver beard, deep laugh lines around his eyes, wearing a heavy leather work apron over a flannel shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "My workshop smells of linseed oil and pine shavings, the only constants left after my son stopped calling.",
+      "on_screen_text": "SILENT WORKSHOP",
+      "duration_hint": 8.0,
+      "visual": "wide shot of a cluttered woodworking bench covered in wood shavings, hand tools, and jars of old screws under a brass lamp"
+    },
+    {
+      "narration": "A stranger brought in a broken wooden music box from the nineteen-fifties, missing its tiny gears.",
+      "on_screen_text": "THE BROKEN BOX",
+      "duration_hint": 8.0,
+      "visual": "close-up of gnarled hands delicately holding a weathered wooden music box with its tiny interior mechanisms exposed"
+    },
+    {
+      "narration": "As I carved the replacement gear, I remembered teaching my son how to whittle his very first whistle.",
+      "on_screen_text": "OLD MEMORIES",
+      "duration_hint": 8.0,
+      "visual": "extreme close-up of a sharp carving knife shaving a thin curl of wood away from a small pine block"
+    },
+    {
+      "narration": "The phone on the workbench buzzed. It was an unknown number, but my heart skipped a beat anyway.",
+      "on_screen_text": "THE PHONE CALL",
+      "duration_hint": 8.0,
+      "visual": "close-up of an old smartphone vibrating on a dusty wooden workbench beside a pair of safety glasses"
+    },
+    {
+      "narration": "It was him. He was outside, wondering if we could grab a cup of coffee and start over.",
+      "on_screen_text": "STARTING OVER",
+      "duration_hint": 8.0,
+      "visual": "person standing up slowly from a wooden workbench, wiping hands on a leather apron while looking toward an open doorway"
+    },
+    {
+      "narration": "I set down my chisel. Some things in life are worth dropping everything to repair.",
+      "on_screen_text": "DROPPING TOOLS",
+      "duration_hint": 8.0,
+      "visual": "close-up of a steel chisel being laid down carefully beside a half-finished wooden toy on a cluttered workbench"
+    },
+    {
+      "narration": "Bridges aren't built in a single day, but every conversation is a strong new plank.",
+      "on_screen_text": "BUILDING BRIDGES",
+      "duration_hint": 7.0,
+      "visual": "two coffee mugs sitting on a rustic wooden table outdoors with soft blurred greenery in the background"
+    },
+    {
+      "narration": "Follow along for daily stories about mending what time and distance broke.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 7.0,
+      "visual": "warm portrait of an older man smiling warmly while resting his hand on a polished wooden railing"
+    }
+  ]
+}

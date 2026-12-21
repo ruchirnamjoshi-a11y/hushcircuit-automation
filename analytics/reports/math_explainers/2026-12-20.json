@@ -1,0 +1,75 @@
+{
+  "start_date": "2026-12-14",
+  "end_date": "2026-12-20",
+  "channel": {
+    "views": 35,
+    "estimatedMinutesWatched": 2,
+    "averageViewDuration": 15,
+    "averageViewPercentage": 80.47,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+  },
+  "top_videos": [
+    {
+      "video": "4cNW5gQXZUk",
+      "views": 7,
+      "averageViewDuration": 12,
+      "averageViewPercentage": 63.81
+    },
+    {
+      "video": "RXaH55bjm_o",
+      "views": 6,
+      "averageViewDuration": 6,
+      "averageViewPercentage": 36.32
+    },
+    {
+      "video": "I3op3P3SS6c",
+      "views": 3,
+      "averageViewDuration": 30,
+      "averageViewPercentage": 203.33
+    },
+    {
+      "video": "uhrxthAISIQ",
+      "views": 3,
+      "averageViewDuration": 18,
+      "averageViewPercentage": 116.25000000000001
+    },
+    {
+      "video": "G9eW491kODw",
+      "views": 2,
+      "averageViewDuration": 24,
+      "averageViewPercentage": 101.66999999999999
+    },
+    {
+      "video": "KFdWue2vZOc",
+      "views": 2,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0
+    },
+    {
+      "video": "RSFhqHIDThg",
+      "views": 2,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0
+    },
+    {
+      "video": "0rALALtz0Fw",
+      "views": 1,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0
+    },
+    {
+      "video": "92qQlRHsA3Y",
+      "views": 1,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0
+    },
+    {
+      "video": "BfWeqc-yMpc",
+      "views": 1,
+      "averageViewDuration": 0,
+      "averageViewPercentage": 0
+    }
+  ],
+  "queue_pending": 0
+}

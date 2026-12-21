@@ -1,0 +1,65 @@
+{
+  "id": "neon-pulse-ep-96",
+  "title": "Neon Pulse — Episode 96: Red Grid Breach",
+  "description": "Kael faces a lethal red security grid blocking his path inside the syndicate tower, leading to a shocking revelation on the other side.",
+  "tags": [
+    "action",
+    "cyberpunk",
+    "superhero",
+    "scifi",
+    "thriller"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 96,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The red security grid hums with lethal energy, blocking the only forward route through the sealed bulkhead.",
+      "on_screen_text": "THE RED GRID",
+      "duration_hint": 7.0,
+      "visual": "close-up shot of a glowing crimson laser security grid pulsing inside a dark industrial metal corridor, casting deep ruby shadows on damp concrete floors"
+    },
+    {
+      "narration": "Closing my eyes, I channel the kinetic charge humming beneath my skin and steady my breathing against the rising alarm.",
+      "on_screen_text": "CHANNELING ENERGY",
+      "duration_hint": 7.5,
+      "visual": "medium shot of the hero standing before a glowing barrier, eyes closed in intense focus while amber circuit lines on clothing flare brightly in the gloom"
+    },
+    {
+      "narration": "With a sharp exhale, I thrust my palm forward, unleashing a localized shockwave directly into the barrier's core.",
+      "on_screen_text": "SHOCKWAVE STRIKE",
+      "duration_hint": 7.0,
+      "visual": "action shot from a low angle showing a powerful kinetic shockwave erupting from an outstretched hand, shattering the air with visible ripples of blue-white energy"
+    },
+    {
+      "narration": "The energy field crackles violently and splinters outward into thousands of harmless, fading sparks.",
+      "on_screen_text": "GRID COLLAPSE",
+      "duration_hint": 6.5,
+      "visual": "wide dynamic shot of complex energy beams shattering into a cascade of glowing red and amber sparks inside a narrow steel hallway"
+    },
+    {
+      "narration": "Stepping through the threshold, I enter a massive subterranean vault dominated by glowing holographic servers.",
+      "on_screen_text": "THE VAULT",
+      "duration_hint": 6.0,
+      "visual": "wide-angle view of a vast high-tech underground chamber filled with towering vertical computer servers casting dim blue ambient light"
+    },
+    {
+      "narration": "Before me on a central pedestal rests a crystalline device pulsing with an ominous black and gold light.",
+      "on_screen_text": "THE RELIC",
+      "duration_hint": 6.5,
+      "visual": "macro shot of a floating geometric crystal hovering above a pedestal, radiating dark amber light and swirling shadows within its core"
+    },
+    {
+      "narration": "A familiar voice echoes from the shadows behind me, whispering that I was expected all along.",
+      "on_screen_text": "A VOICE BEHIND",
+      "duration_hint": 6.5,
+      "visual": "over-the-shoulder medium shot of the hero spinning around sharply in a dark chamber, hand raised defensively toward an unseen figure lurking in darkness"
+    },
+    {
+      "narration": "Follow along for more of Kael's journey as the syndicate's true master is finally unmasked.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.5,
+      "visual": "cinematic close-up portrait of the determined hero looking directly toward the camera with glowing amber accents reflecting in intense eyes"
+    }
+  ]
+}

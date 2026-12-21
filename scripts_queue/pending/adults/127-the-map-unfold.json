@@ -1,0 +1,65 @@
+{
+  "id": "the-map-unfold",
+  "title": "The Map Unfold",
+  "description": "An aging cartographer redraws old hiking trails, helping his small town recover its lost sense of community.",
+  "tags": [
+    "cartography",
+    "hiking",
+    "community",
+    "nature",
+    "redemption"
+  ],
+  "character_reference": "a tall man in his late fifties with rugged features, wearing a faded canvas field jacket and ink-stained fingers",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The town roads had changed, but the old footpaths through the valley were swallowed by brush and forgotten.",
+      "on_screen_text": "FORGOTTEN PATHS",
+      "duration_hint": 8.0,
+      "visual": "wide shot of an overgrown forest trail choked with ferns and fallen branches under a canopy of tall trees"
+    },
+    {
+      "narration": "I spread out my grandfather's hand-drawn maps across the drafting table, tracing lines that hadn't seen boots in decades.",
+      "on_screen_text": "OLD MAPS",
+      "duration_hint": 9.0,
+      "visual": "overhead shot of weathered yellow parchment maps spread across a wooden desk, covered in faint ink lines and compass roses"
+    },
+    {
+      "narration": "Armed with pruning shears and a brass compass, I set out to clear the trail that led to the summit overlook.",
+      "on_screen_text": "CLEARING THE TRAIL",
+      "duration_hint": 9.0,
+      "visual": "medium shot of a person using pruning shears to cut away thorny brush blocking a narrow dirt woodland path"
+    },
+    {
+      "narration": "Neighbors joined me one by one on the weekends, turning a lonely chore into a community gathering.",
+      "on_screen_text": "WEEKEND HELP",
+      "duration_hint": 8.0,
+      "visual": "group of people of various ages working together to clear logs and rake leaves off a sun-dappled forest trail"
+    },
+    {
+      "narration": "When we finally reached the ridge, we looked down at the rooftops of our town connected by a single green thread.",
+      "on_screen_text": "THE RIDGE VIEW",
+      "duration_hint": 9.0,
+      "visual": "two people standing on a rocky mountain ridge looking down at a distant valley village surrounded by green forests"
+    },
+    {
+      "narration": "We spent years isolating ourselves behind our fences, forgetting we shared the same backyard all along.",
+      "on_screen_text": "SHARED BACKYARD",
+      "duration_hint": 8.0,
+      "visual": "close-up of hands resting on a carved wooden trail marker pointing toward the valley below"
+    },
+    {
+      "narration": "The best maps don't just show you where to go; they show you who is walking beside you.",
+      "on_screen_text": "WALKING BESIDE",
+      "duration_hint": 8.0,
+      "visual": "footprints walking side by side along a damp forest path in the warm afternoon sunlight"
+    },
+    {
+      "narration": "Follow along for daily stories about rediscovering your community and roots.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 7.0,
+      "visual": "warm portrait of a person smiling outdoors in a sunlit forest holding a rolled-up paper map"
+    }
+  ]
+}

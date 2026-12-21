@@ -1,0 +1,65 @@
+{
+  "id": "the-high-country-trail",
+  "title": "The High Country Trail",
+  "description": "An experienced wilderness guide leaves a stifling tour agency to lead her own high-altitude expeditions.",
+  "tags": [
+    "nature",
+    "independence",
+    "adventure",
+    "boundaries",
+    "strength"
+  ],
+  "character_reference": "a woman with braided blonde hair wearing a heavy green wool sweater and a weather-worn canvas backpack",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They told her she was too cautious to lead the treacherous ridge route, keeping her in charge of the gift shop instead.",
+      "on_screen_text": "THE UNDERESTIMATED GUIDE",
+      "duration_hint": 6.5,
+      "visual": "close-up of a weathered leather compass resting on top of a folded topographical paper map outdoors"
+    },
+    {
+      "narration": "For years she mapped the mountain passes on her own time, learning every hidden shortcut and weather shift by heart.",
+      "on_screen_text": "SECRET MAPPING",
+      "duration_hint": 6.0,
+      "visual": "medium shot of hands tracing red ink lines across a large paper map spread over a wooden picnic table"
+    },
+    {
+      "narration": "When the agency director dismissed her route proposal as too demanding, she decided to stop asking for permission.",
+      "on_screen_text": "THE BREAK",
+      "duration_hint": 6.0,
+      "visual": "close-up of a hand unbuckling a heavy canvas pack strap with deliberate, steady movements"
+    },
+    {
+      "narration": "She handed in her keys on a Friday morning and posted her own independent expedition route online by sunset.",
+      "on_screen_text": "GOING SOLO",
+      "duration_hint": 6.0,
+      "visual": "medium shot of a person walking away down a gravel path carrying a tall wooden trekking pole"
+    },
+    {
+      "narration": "Local outfitters warned her that hikers would never trust a guide who broke away from the traditional establishment.",
+      "on_screen_text": "THE WARNING",
+      "duration_hint": 6.0,
+      "visual": "low angle shot of pine tree branches swaying against a vast grey mountain sky backdrop"
+    },
+    {
+      "narration": "Her first group of independent travelers met her at the trailhead at dawn, ready to follow her lead up the steep ascent.",
+      "on_screen_text": "THE FIRST ASCENT",
+      "duration_hint": 6.5,
+      "visual": "wide angle of a winding dirt trail cutting through a dense alpine forest in the early morning light"
+    },
+    {
+      "narration": "Standing at the summit overlook, she watched the sunrise paint the valley below, knowing she built this path entirely herself.",
+      "on_screen_text": "THE SUMMIT",
+      "duration_hint": 7.0,
+      "visual": "medium silhouette shot of a person looking out over a wide mountain range at sunrise"
+    },
+    {
+      "narration": "Create your own trail when the old ones no longer fit. Follow along for more daily inspiration.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.0,
+      "visual": "close-up of a metal water canteen resting on a smooth grey granite rock beside wild ferns"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "the-woodcarvers-bench",
+  "title": "The Woodcarver's Bench",
+  "description": "A furniture maker drops commercial orders to carve intricate rocking chairs that tell stories of family resilience.",
+  "tags": [
+    "woodworking",
+    "artisan",
+    "heritage",
+    "independence",
+    "craft"
+  ],
+  "character_reference": "a woman with chestnut hair tied back in a bandana wearing a sturdy denim utility shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "For years she built mass-market dining sets because the suppliers insisted that artistic woodwork did not pay the bills.",
+      "on_screen_text": "MASS PRODUCTION",
+      "duration_hint": 6.5,
+      "visual": "close-up of a steel sander smoothing down the flat surface of a pine board in a busy workshop"
+    },
+    {
+      "narration": "Her catalog filled up with commercial orders, but her own hands grew tired of making identical, soulless chairs.",
+      "on_screen_text": "THE REPETITION",
+      "duration_hint": 6.0,
+      "visual": "medium shot of stacks of identical wooden chair parts leaning against a concrete workshop wall"
+    },
+    {
+      "narration": "She canceled every factory contract on a Tuesday morning and cleared her workbench for a single custom rocking chair design.",
+      "on_screen_text": "THE CLEAN SLATE",
+      "duration_hint": 7.0,
+      "visual": "close-up of a hand setting aside a stack of commercial invoices on a cluttered wooden counter"
+    },
+    {
+      "narration": "Her business partner warned her that leaving mass production would bankrupt the shop within a single quarter.",
+      "on_screen_text": "THE DOUBT",
+      "duration_hint": 6.0,
+      "visual": "medium close-up of a person holding a wooden mallet with a determined expression in a sunlit room"
+    },
+    {
+      "narration": "She spent weeks hand-carving curved oak armrests and delicate floral patterns that honored her grandmother's garden.",
+      "on_screen_text": "TRUE CRAFT",
+      "duration_hint": 6.5,
+      "visual": "close-up of a curved gouge carving intricate petal shapes into a solid piece of seasoned oak"
+    },
+    {
+      "narration": "When the first heirloom chair was finished, a museum curator saw it online and bought it for their permanent folk collection.",
+      "on_screen_text": "RECOGNITION",
+      "duration_hint": 6.5,
+      "visual": "medium shot of a finished wooden rocking chair glowing under a warm spotlight in an empty studio"
+    },
+    {
+      "narration": "She never went back to the assembly line, proving that meaningful work always finds its rightful audience.",
+      "on_screen_text": "HER OWN TERMS",
+      "duration_hint": 6.0,
+      "visual": "wide angle of a peaceful workshop filled with natural wood grain and sunlight streaming through dust"
+    },
+    {
+      "narration": "Build a life you are proud of from the ground up. Follow along for more daily stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.0,
+      "visual": "close-up of a wooden carpenter's pencil resting on top of a hand-drawn blueprint sketch"
+    }
+  ]
+}

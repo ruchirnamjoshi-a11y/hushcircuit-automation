@@ -1,0 +1,65 @@
+{
+  "id": "the-botanical-journal",
+  "title": "The Botanical Journal",
+  "description": "A greenhouse keeper publishes her secret plant sketches after an academic institution rejected her scientific observations.",
+  "tags": [
+    "science",
+    "botany",
+    "resilience",
+    "publishing",
+    "validation"
+  ],
+  "character_reference": "a woman with dark braided hair wearing a moss-green apron over a simple cream blouse",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They labeled her illustrations as mere decorative hobbies, refusing to publish her discoveries in the official natural history papers.",
+      "on_screen_text": "DISMISSED SCIENCE",
+      "duration_hint": 6.5,
+      "visual": "close-up of a fine-tipped ink pen sketching delicate leaf veins onto heavy cream paper"
+    },
+    {
+      "narration": "For a decade, she cataloged rare alpine flora in her greenhouse journals while professors insisted her methods were unorthodox.",
+      "on_screen_text": "YEARS OF STUDY",
+      "duration_hint": 6.5,
+      "visual": "medium shot of multiple leather-bound notebooks stacked neatly on a wooden potting table"
+    },
+    {
+      "narration": "When the university botanical society rejected her manuscript again, she decided to stop knocking on closed doors.",
+      "on_screen_text": "WALKING AWAY",
+      "duration_hint": 6.0,
+      "visual": "close-up of a hand sliding a rejection letter back into a brown paper envelope"
+    },
+    {
+      "narration": "Instead of hiding her work in a drawer, she partnered with an independent printer to release her complete field notes to the public.",
+      "on_screen_text": "INDEPENDENT PRINT",
+      "duration_hint": 7.0,
+      "visual": "medium shot of pages covered in watercolor plant illustrations resting under warm table lighting"
+    },
+    {
+      "narration": "The academic reviewers scoffed at the self-published volume, predicting it would disappear within a single month.",
+      "on_screen_text": "THE CRITICS",
+      "duration_hint": 6.0,
+      "visual": "low angle shot of tall greenhouse glass panes reflecting soft afternoon clouds overhead"
+    },
+    {
+      "narration": "Botanists around the world began writing to her directly, praising her accuracy and adopting her classification system.",
+      "on_screen_text": "GLOBAL REACH",
+      "duration_hint": 6.0,
+      "visual": "close-up of hands opening a heavy envelope filled with handwritten international letters"
+    },
+    {
+      "narration": "Her self-published journal became the standard reference text for a whole new generation of independent researchers.",
+      "on_screen_text": "TRUE IMPACT",
+      "duration_hint": 6.5,
+      "visual": "wide shot of a sunlit plant nursery table filled with thriving green ferns and botanical books"
+    },
+    {
+      "narration": "Your expertise needs no institutional stamp of approval. Follow along for more inspiring stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 6.0,
+      "visual": "close-up of a small glass magnifying glass resting on top of a green leaf surface"
+    }
+  ]
+}

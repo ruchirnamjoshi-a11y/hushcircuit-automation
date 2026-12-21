@@ -1,0 +1,65 @@
+{
+  "id": "the-ceramic-curve",
+  "title": "The Ceramic Curve",
+  "description": "A pottery student struggles to center a stubborn mound of wet clay on the wheel.",
+  "tags": [
+    "pottery",
+    "craft",
+    "art",
+    "patience",
+    "learning"
+  ],
+  "character_reference": "an artistic young adult with wavy auburn hair tied back in a messy ponytail wearing a clay-dusted apron",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Wet clay has a mind of its own, and it loves to test your patience.",
+      "on_screen_text": "WET CLAY",
+      "duration_hint": 4.0,
+      "visual": "close-up of wet gray clay spinning rapidly on a circular metal pottery wheel head"
+    },
+    {
+      "narration": "My first three attempts spun wildly out of control into lopsided blobs.",
+      "on_screen_text": "LOPSIDED",
+      "duration_hint": 4.0,
+      "visual": "medium shot of hands pressing against a wobbling clay mound that collapses sideways"
+    },
+    {
+      "narration": "The instructor smiled and told me to use my body weight, not just my arms.",
+      "on_screen_text": "LEAN INTO IT",
+      "duration_hint": 4.0,
+      "visual": "profile view of someone leaning their upper body forward with elbows locked firmly against their knees"
+    },
+    {
+      "narration": "I locked my elbows against my hips and squeezed the spinning gray earth.",
+      "on_screen_text": "STABLE GRIP",
+      "duration_hint": 4.0,
+      "visual": "close-up of wet palms clasping a central column of clay until it stops wobbling"
+    },
+    {
+      "narration": "Suddenly, the clay went completely smooth and steady beneath my palms.",
+      "on_screen_text": "CENTERED",
+      "duration_hint": 4.0,
+      "visual": "close-up of a perfectly still clay cylinder spinning symmetrically under a stream of water"
+    },
+    {
+      "narration": "I pressed my thumb gently into the center to open up the base.",
+      "on_screen_text": "THE OPENING",
+      "duration_hint": 3.5,
+      "visual": "thumbs pressing downward into the center of the spinning clay to form a deep hollow bowl"
+    },
+    {
+      "narration": "Pulling up the walls felt like magic happening right between my fingers.",
+      "on_screen_text": "THE PULL",
+      "duration_hint": 4.0,
+      "visual": "fingers gently rising alongside a growing ceramic wall while water glistens on the surface"
+    },
+    {
+      "narration": "Every skill gets easier once you learn to find your center. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "smiling portrait of a creator holding a finished wet ceramic bowl with pride"
+    }
+  ]
+}
