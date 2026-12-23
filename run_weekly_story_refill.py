@@ -23,6 +23,7 @@ from pipeline.doodle_script import to_dict as doodle_to_dict
 from pipeline.feedback import get_recent_lessons
 from pipeline.manifestation_lyrics import GeminiUnavailable, _load_title_history, history_entry, pick_theme, write_song
 from pipeline.manifestation_video import DEFAULT_CHARACTER
+from pipeline.research import ResearchFailed, generate_researched_script
 from pipeline.outlier_research import research_outliers
 from pipeline.story_writer import generate_next_episode, generate_stories, write_stories
 
@@ -51,7 +52,8 @@ def _top_up(track) -> None:
     try:
         for n in range(waiting, TOP_UP_TO[track.content_type]):
             if track.content_type == "doodle":
-                item = doodle_to_dict(generate_doodle_script(track))
+                write = generate_researched_script if track.researched else generate_doodle_script
+                item = doodle_to_dict(write(track))
             else:
                 queued = [json.loads(p.read_text()) for p in queue.glob("*.json")]
                 history = _load_title_history() + [history_entry(s) for s in queued]
@@ -59,7 +61,7 @@ def _top_up(track) -> None:
             path = queue / f"{item['id']}.json"
             path.write_text(json.dumps(item, indent=2, ensure_ascii=False) + "\n")
             print(f"[{track.key}] Wrote {path}")
-    except (GeminiUnavailable, DoodleScriptRejected) as e:
+    except (GeminiUnavailable, DoodleScriptRejected, ResearchFailed) as e:
         # Not a failure: the daily run writes its own when the queue's empty.
         print(f"[{track.key}] Stopped topping up: {e}")
 

@@ -36,7 +36,7 @@ def test_valid_script_passes_and_round_trips():
     ({"narration": "It was 1793 back then.", "kind": "card", "text": "1793"}, "digits"),
     ({"narration": "A scene with nothing.", "kind": "scene"}, "no visual"),
     ({"narration": "A card that overflows.", "kind": "card", "text": "way too long to fit on a card"}, "16 characters"),
-    ({"narration": "Dots.", "kind": "dots", "rows": 40, "cols": 2}, "rows and cols"),
+    ({"narration": "Dots.", "kind": "dots"}, "rows and cols"),
     ({"narration": "Grid.", "kind": "grid", "numbers": [1, 2], "highlights": [9]}, "highlights"),
     ({"narration": "Huh.", "kind": "movie"}, "unknown kind"),
 ])
@@ -45,6 +45,13 @@ def test_bad_shots_are_rejected(bad_shot, complaint):
     data["shots"][-1] = bad_shot
     with pytest.raises(DoodleScriptError, match=complaint):
         doodle_script.validate(data)
+
+
+def test_dot_grid_too_big_to_draw_becomes_a_number_card():
+    data = _data()
+    data["shots"][-1] = {"narration": "That makes a lot of layers.", "kind": "dots", "rows": 16, "cols": 8, "highlight": 128}
+    shot = doodle_script.validate(data).shots[-1]
+    assert (shot.kind, shot.text, shot.rows) == ("card", "16 x 8\n= 128", 0)
 
 
 def test_unsupported_symbols_are_spelled_out():
@@ -296,4 +303,24 @@ def test_days_since_produced(tmp_path):
 
 
 def test_fun_by_math_uses_the_new_format():
-    assert (TRACK.content_type, TRACK.voice, TRACK.videos_per_day, TRACK.must_post) == ("doodle", "am_onyx", 2, True)
+    assert (TRACK.content_type, TRACK.voice, TRACK.videos_per_day, TRACK.must_post) == ("doodle", "am_onyx", 1, True)
+
+
+def test_researched_channel_uses_the_research_writer(tmp_path):
+    import dataclasses
+    script = doodle_script.validate(_data())
+    track = dataclasses.replace(TRACK, key="body", researched=True)
+    token = tmp_path / "token.json"
+    token.write_text("{}")
+    researched = MagicMock(return_value=script)
+    with patch.multiple(
+        "run_daily", youtube_token_path=MagicMock(return_value=token), already_produced_today=MagicMock(side_effect=[False, True]),
+        mark_produced_today=MagicMock(), load_next_pending_doodle=MagicMock(return_value=None),
+        generate_doodle_script=MagicMock(side_effect=AssertionError("maths writer used")),
+        generate_researched_script=researched,
+        make_doodle_video=MagicMock(return_value=(tmp_path / "v.mp4", tmp_path / "t.jpg")),
+        upload_daily_video=MagicMock(return_value={"video": {"video_id": "abc"}}), record_published_video=MagicMock(),
+        QUEUE_USED_DIR=tmp_path / "used", OUTPUT_DIR=tmp_path / "out",
+    ):
+        run_daily.run_doodle_track(track)
+    researched.assert_called_once_with(track)

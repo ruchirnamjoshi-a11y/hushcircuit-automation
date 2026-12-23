@@ -83,6 +83,7 @@ from pipeline.doodle_script import load_next_pending as load_next_pending_doodle
 from pipeline.doodle_script import to_dict as doodle_to_dict
 from pipeline.doodle_video import make_doodle_video
 from pipeline.kokoro_tts import KokoroUnavailable
+from pipeline.research import ResearchFailed, generate_researched_script
 from pipeline.manifestation_lyrics import GeminiUnavailable
 from pipeline.feedback import get_recent_lessons, record_published_video
 from pipeline.manifestation_video import ACEStepUnavailable, ZeroGPUQuotaExhausted
@@ -483,7 +484,8 @@ def _produce_doodle(track: Track, dry_run: bool, privacy_status: str) -> None:
         script_path, script = queued
     else:
         print(f"[{track.key}] Queue empty — writing a new script (Gemini)...")
-        script_path, script = None, generate_doodle_script(track)
+        write = generate_researched_script if track.researched else generate_doodle_script
+        script_path, script = None, write(track)
     print(f"[{track.key}] Producing: {script.title} ({script.id})")
 
     run_dir = OUTPUT_DIR / track.key / script.id
@@ -708,7 +710,7 @@ def run(dry_run: bool = False, privacy_status: str = "private", track_key: Optio
             # timeouts, each an uncaught crash before this existed.
             print(f"[{track.key}] Cloudflare unavailable: {e}")
             print(f"[{track.key}] Aborting this track — will retry on the next scheduled run.")
-        except (KokoroUnavailable, DoodleScriptRejected) as e:
+        except (KokoroUnavailable, DoodleScriptRejected, ResearchFailed) as e:
             print(f"[{track.key}] {type(e).__name__}: {e}")
             print(f"[{track.key}] Aborting this track — will retry on the next scheduled run.")
         except ACEStepUnavailable as e:

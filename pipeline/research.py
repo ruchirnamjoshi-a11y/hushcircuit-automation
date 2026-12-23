@@ -29,6 +29,7 @@ from typing import Optional
 
 import requests
 
+from pipeline.config import ROOT_DIR, Track
 from pipeline.doodle_script import (
     PICTURE_RULES,
     SCRIPT_SCHEMA as DOODLE_SCHEMA,
@@ -37,6 +38,7 @@ from pipeline.doodle_script import (
     DoodleScriptRejected,
     _slug,
     ask,
+    past_titles,
     to_dict,
     validate,
 )
@@ -245,10 +247,22 @@ punchline, not a summary.
 Spell out every number as it's said aloud. No digits or symbols in narration.
 
 """ + PICTURE_RULES + """\
-PICTURES FOR A BODY VIDEO: show the body doing the thing the line is about -- a big cartoon hand \
-pulling a finger, a cutaway of a finger joint with a bubble popping into it, a person mid-yawn -- not \
-a generic lab, scientist, or unrelated hobby. Labs and scientists only for a line that's about the \
-experiment itself. Use dots or pie only for a real quantity from the claims, never as decoration.
+PICTURES FOR A BODY VIDEO -- the most important part. Every `scene` must help the viewer SEE the \
+fact in its line, using exactly one of these:
+  (a) the body part doing it, big and close: "two big cartoon hands, one gently pulling the index \
+finger of the other, a small yellow starburst at the knuckle"
+  (b) a simple cutaway diagram: "cartoon cutaway of one finger joint, two rounded white bone ends \
+inside a pale blue capsule of fluid, one round bubble appearing in the gap"
+  (c) the actual experiment, literally: "a cartoon person lying in a big white MRI tube with one arm \
+stretched out and a second person pulling their finger"
+  (d) an everyday comparison the line makes: "a cartoon hand twisting the cap off a soda bottle, \
+bubbles rushing up"
+One subject, big, centered, plain light background, no busy room. NEVER a person doing something \
+unrelated to the fact (knitting, gardening, typing at a desk), a generic lab, scientists in a lecture \
+hall, or a crowd. If a line is about who was studied ("a study of older people"), show the body \
+part being examined (an old cartoon hand being looked at through a magnifying glass), not the \
+people's hobbies. If no picture can show a line, make it a host or card shot instead.
+Use dots or pie only for a real quantity from the claims, never as decoration.
 Title: under 60 characters, a curiosity question or claim in plain words, no emoji, no hashtags.
 Description: two friendly sentences. (The sources get added automatically.) Tags: 8 short search phrases.
 {fixes}"""
@@ -396,3 +410,68 @@ def save(found: Research, script: DoodleScript, path) -> None:
         "claims": [asdict(c) for c in found.claims],
         "papers": [asdict(p) for p in found.papers],
     }, indent=2, ensure_ascii=False))
+
+
+# --- picking what to make next ---------------------------------------------
+#
+# Questions come from a hand-checked list (scripts_queue/topics/<track>.txt,
+# used top to bottom), so the channel stays on how-the-body-works and never
+# drifts into advice. Only when that runs out does Gemini suggest more.
+
+TOPICS_DIR = ROOT_DIR / "scripts_queue" / "topics"
+TOPICS_TO_TRY = 3
+
+IDEAS_SCHEMA = {
+    "type": "object",
+    "properties": {"questions": {"type": "array", "items": {"type": "string"}}},
+    "required": ["questions"],
+}
+
+IDEAS_PROMPT = """Suggest 10 questions for one-minute cartoon Shorts about how the human body works, \
+the kind people actually wonder about ("why do fingers wrinkle in water?").
+Each must have real research behind it, and be about how the body works -- never advice, diets, \
+supplements, diseases, treatments, or anything a viewer might try at home.
+Already done, so nothing close to these:
+{avoid}"""
+
+
+def _topics_file(track: Track):
+    return TOPICS_DIR / f"{track.key}.txt"
+
+
+def waiting_topics(track: Track) -> list[str]:
+    path = _topics_file(track)
+    if not path.exists():
+        return []
+    return [line.strip() for line in path.read_text().splitlines() if line.strip() and not line.startswith("#")]
+
+
+def _cross_off(track: Track, topic: str) -> None:
+    path = _topics_file(track)
+    if path.exists():
+        lines = path.read_text().splitlines()
+        path.write_text("\n".join(line for line in lines if line.strip() != topic) + "\n")
+
+
+def generate_researched_script(track: Track) -> DoodleScript:
+    """The next topic that has enough real evidence and gets a script past
+    the fact-check. A topic is crossed off the list once it's been made, or
+    once PubMed turns out not to have enough on it."""
+    topics = waiting_topics(track)[:TOPICS_TO_TRY]
+    if not topics:
+        avoid = "\n".join(f"- {t}" for t in past_titles(track.key)) or "- (none yet)"
+        topics = ask(IDEAS_PROMPT.format(avoid=avoid), IDEAS_SCHEMA)["questions"][:TOPICS_TO_TRY]
+    for topic in topics:
+        print(f"[{track.key}] Researching: {topic}")
+        try:
+            script = write_script(research(topic))
+        except ResearchFailed as e:
+            print(f"[{track.key}] Not enough evidence, dropping it: {e}")
+            _cross_off(track, topic)
+            continue
+        except DoodleScriptRejected as e:
+            print(f"[{track.key}] {e} -- trying another question")
+            continue
+        _cross_off(track, topic)
+        return script
+    raise DoodleScriptRejected(f"none of {len(topics)} questions produced a script that passed the fact-check")

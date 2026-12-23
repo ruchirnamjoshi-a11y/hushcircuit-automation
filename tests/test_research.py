@@ -105,3 +105,43 @@ def test_the_writer_is_asked_for_claim_numbers():
     assert "claims" in shot["properties"] and "claims" in shot["required"]
     from pipeline.doodle_script import SCRIPT_SCHEMA as doodle
     assert "claims" not in doodle["properties"]["shots"]["items"]["properties"]  # Fun By Math unchanged
+
+
+
+from pipeline.config import TRACKS as _TRACKS
+BODY = _TRACKS["body_science"]
+
+
+def test_topics_come_from_the_list_and_get_crossed_off(tmp_path):
+    (tmp_path / "body_science.txt").write_text("# comment\nThin evidence?\nRejected?\nGood one?\nLater?\n")
+    script = research.validate({**_draft(1), "id": "x"})
+
+    def fake_write(found):
+        if found.topic == "Rejected?":
+            raise DoodleScriptRejected("nope")
+        return script
+
+    def fake_research(topic):
+        if topic == "Thin evidence?":
+            raise research.ResearchFailed("2 papers")
+        return research.Research(topic, [PAPER], [])
+
+    with patch.object(research, "TOPICS_DIR", tmp_path), patch.object(research, "research", fake_research), \
+         patch.object(research, "write_script", fake_write):
+        assert research.generate_researched_script(BODY) is script
+        assert research.waiting_topics(BODY) == ["Rejected?", "Later?"]  # rejected stays for another day
+
+
+def test_gemini_suggests_questions_once_the_list_runs_out(tmp_path):
+    script = research.validate({**_draft(1), "id": "x"})
+    with patch.object(research, "TOPICS_DIR", tmp_path), patch.object(research, "past_titles", return_value=["Old"]), \
+         patch.object(research, "ask", return_value={"questions": ["Why do we yawn?"]}) as ask, \
+         patch.object(research, "research", return_value=FOUND), patch.object(research, "write_script", return_value=script):
+        assert research.generate_researched_script(BODY) is script
+    assert "- Old" in ask.call_args.args[0]
+
+
+def test_fleshy_facts_is_researched_and_fun_by_math_is_not():
+    from pipeline.config import TRACKS
+    assert TRACKS["body_science"].researched and not TRACKS["math_explainers"].researched
+    assert research.waiting_topics(TRACKS["body_science"])[0].startswith("Why")

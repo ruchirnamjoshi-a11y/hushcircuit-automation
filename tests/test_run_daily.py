@@ -159,7 +159,7 @@ def test_run_continues_past_a_real_failure_on_one_track():
     ok_story = dataclasses.replace(TEENS_TRACK, key="ok-story-fixture", produce_long_form=True)
     ok_short_only = dataclasses.replace(TEENS_TRACK, key="ok-short-fixture", produce_long_form=False)
     canvas_fixture = dataclasses.replace(MATH_TRACK, key="canvas-fixture")
-    song_fixture = dataclasses.replace(TRACKS["manifestation"], key="song-fixture")
+    song_fixture = dataclasses.replace(TRACKS["manifestation"], key="song-fixture", paused=False)
     fixture_tracks = {t.key: t for t in (failing, ok_story, ok_short_only, canvas_fixture, song_fixture)}
 
     def fake_run_track(track, dry_run=False, privacy_status="private", produced_images=None):

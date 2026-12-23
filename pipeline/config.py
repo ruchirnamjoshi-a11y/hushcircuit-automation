@@ -127,6 +127,9 @@ class Track:
     # and retry next run" case shows as a green run forever (Fun By Math
     # went quiet for two weeks that way).
     must_post: bool = False
+    # doodle tracks only: scripts come from pipeline.research (every fact
+    # from a PubMed paper) instead of Fun By Math's writer.
+    researched: bool = False
 
 
 # Category IDs are YouTube's fixed video categories (24 = Entertainment,
@@ -280,8 +283,30 @@ TRACKS: dict[str, Track] = {
         extra_tags=["math", "cool math facts", "math explained", "learn math"],
         produce_long_form=False,
         content_type="doodle",
-        videos_per_day=2,
+        # Was 2. Every channel shares Cloudflare's ~95 free drawings a day,
+        # and three doodle channels plus a song don't fit at 2 each.
+        videos_per_day=1,
         must_post=True,
+    ),
+    "body_science": Track(
+        key="body_science",
+        label="Fleshy Facts",
+        voice="am_onyx",  # Kokoro, see pipeline.kokoro_tts
+        image_style_prefix="",  # unused -- content_type="doodle"
+        image_style_suffix="",
+        made_for_kids=False,
+        category_id="27",  # Education
+        story_guidance=(
+            "How-your-body-works doodle Shorts where every fact comes from a "
+            "PubMed paper -- see pipeline.research."
+        ),
+        extra_tags=["body facts", "how the body works", "science explained", "human body"],
+        produce_long_form=False,
+        content_type="doodle",
+        researched=True,
+        must_post=True,
+        # Paused until its first researched scripts are queued and checked.
+        paused=True,
     ),
     "manifestation": Track(
         key="manifestation",
@@ -304,7 +329,13 @@ TRACKS: dict[str, Track] = {
         extra_tags=["manifestation", "affirmations", "law of attraction", "abundance", "money affirmations"],
         produce_long_form=False,
         content_type="song",
-        paused=False,
+        # Paused 2026-12-22: the free ACE-Step Space was moved from
+        # ACE-Step/ACE-Step to ACE-Music/ACE-Step, and both it and the newer
+        # ACE-Music/Ace-Step-v1.5 now fail inside the Space itself
+        # (RepositoryNotFoundError / "Model not fully initialized") -- nothing
+        # we can fix from here. Its "nothing posted for N days" alarm was
+        # turning every daily run red. Unpause once a test song generates.
+        paused=True,
         must_post=True,
     ),
 }

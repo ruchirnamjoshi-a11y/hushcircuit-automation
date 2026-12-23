@@ -105,12 +105,30 @@ def problems(script: DoodleScript) -> list[str]:
         elif s.kind == "card" and not (0 < len(s.text) and all(len(x) <= 16 for x in s.text.split("\n")) and s.text.count("\n") <= 3):
             found.append(f"shot {i} is a card; its text must be 1-4 lines of at most 16 characters")
         elif s.kind == "dots" and not (1 <= s.rows <= 12 and 1 <= s.cols <= 12 and 0 <= s.highlight <= s.rows * s.cols):
-            found.append(f"shot {i} dots needs rows and cols between 1 and 12")
+            found.append(f"shot {i} dots has rows={s.rows}, cols={s.cols}, highlight={s.highlight}: rows and cols must "
+                         "each be 1-12 and highlight at most rows*cols; for a bigger number use a card instead")
         elif s.kind == "pie" and not (2 <= s.slices <= 24 and 0 <= s.highlight <= s.slices):
             found.append(f"shot {i} pie needs slices between 2 and 24")
         elif s.kind == "grid" and not (2 <= len(s.numbers) <= 50 and set(s.highlights) <= set(s.numbers)):
             found.append(f"shot {i} grid needs 2-50 numbers, and highlights must all be among them")
     return found
+
+
+def _dots_too_big_to_card(shot: Shot) -> None:
+    """Gemini keeps asking for dot grids bigger than 12x12 when a number gets
+    big (128 layers, 1024 people) and doesn't fix it when told to, which
+    sank every draft in the Dec 18-22 runs. Show the number as a card
+    instead; the review step still checks the card agrees with the line."""
+    if shot.kind != "dots" or (1 <= shot.rows <= 12 and 1 <= shot.cols <= 12):
+        return
+    if shot.rows >= 1 and shot.cols >= 1:
+        text = f"{shot.rows} x {shot.cols}\n= {shot.rows * shot.cols:,}"
+    elif shot.highlight >= 1:
+        text = f"{shot.highlight:,}"
+    else:
+        return  # nothing to go on: leave it for problems() to send back
+    if all(len(line) <= 16 for line in text.split("\n")):
+        shot.kind, shot.text, shot.rows, shot.cols, shot.highlight = "card", text, 0, 0, 0
 
 
 def validate(data: dict) -> DoodleScript:
@@ -125,6 +143,7 @@ def validate(data: dict) -> DoodleScript:
     for shot in shots:  # the few maths symbols the handwriting font doesn't have
         for symbol, plain in {"√": "root ", "≈": "~", "π": "pi", "−": "-"}.items():
             shot.text = shot.text.replace(symbol, plain)
+        _dots_too_big_to_card(shot)
     script = DoodleScript(data["id"], data["title"], data["description"], shots, list(data.get("tags", [])))
     found = problems(script)
     if found:
@@ -214,6 +233,9 @@ Give 8 ideas. A good one:
 Mix history of everyday numbers, puzzles that fool people, nature, money, games, sports, and real-life uses.
 Do NOT pitch a lesson ("how to multiply by 9") or anything whose popular story is a myth or is disputed, \
 unless the myth being wrong IS the twist.
+The answer itself must BE maths -- a number, a pattern, a probability, a shape, a calculation. A fun fact \
+about psychology, engineering or everyday life with no maths in the explanation (like whether elevator \
+buttons work) is the wrong channel, however good it is.
 
 Already done, so don't repeat these or anything close to them:
 {avoid}

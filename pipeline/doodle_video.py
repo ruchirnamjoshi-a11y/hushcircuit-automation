@@ -111,7 +111,8 @@ def find_bad_drawings(script: DoodleScript, images: dict[int, Image.Image]) -> d
         "The style is deliberately crude, so simple or wonky is fine. The blue-haired character is our host. "
         "List as bad ONLY drawings a viewer would notice are wrong: any visible letters, words or digits; a "
         "body with extra or missing limbs or heads; the main thing it should show is missing or is the wrong "
-        "thing; it's a photo or realistic instead of a cartoon; it's badly garbled; or it's inappropriate."
+        "thing; it shows something unrelated that wouldn't help a viewer understand the line; it's a photo or "
+        "realistic instead of a cartoon; it's badly garbled; or it's inappropriate."
     )
     result = ask(prompt, REVIEW_SCHEMA, _contact_sheet(images))
     return {b["number"] - 1: b["reason"] for b in result["bad"] if b["number"] - 1 in images}

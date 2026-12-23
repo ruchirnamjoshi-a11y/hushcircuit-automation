@@ -127,7 +127,7 @@ def synthesize_song(lyrics_text: str, style_tags: str, duration_seconds: float, 
     last_error: Optional[Exception] = None
     for attempt in range(ACE_STEP_RETRIES + 1):
         try:
-            client = Client("ACE-Step/ACE-Step", token=HF_TOKEN or None)
+            client = Client("ACE-Music/ACE-Step", token=HF_TOKEN or None)
             result = client.predict(
                 audio_duration=duration_seconds,
                 prompt=style_tags,
