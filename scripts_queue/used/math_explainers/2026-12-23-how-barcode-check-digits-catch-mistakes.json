@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-23-how-barcode-check-digits-catch-mistakes",
+  "title": "How Barcode Check Digits Catch Mistakes",
+  "description": "Discover the hidden math inside grocery barcodes and how computers spot smudged lines. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Look at your bag of chips.",
+      "kind": "host",
+      "visual": "holding a bag of potato chips with a confused face"
+    },
+    {
+      "narration": "Those black stripes seem totally random.",
+      "kind": "scene",
+      "visual": "a cashier staring blankly at a row of black stripes on a box"
+    },
+    {
+      "narration": "Yet the red laser reads them instantly.",
+      "kind": "scene",
+      "visual": "a red laser beam zipping across black and white lines on a soda can"
+    },
+    {
+      "narration": "How does it spot a bad scan?",
+      "kind": "host",
+      "visual": "scratching his blue hair with a puzzled expression"
+    },
+    {
+      "narration": "Every barcode hides a secret check digit at the end.",
+      "kind": "scene",
+      "visual": "a magnifying glass revealing a tiny hidden number at the end of a barcode"
+    },
+    {
+      "narration": "The scanner adds up the first eleven digits.",
+      "kind": "scene",
+      "visual": "a tiny robotic claw pulling numbers out of a candy wrapper and adding them"
+    },
+    {
+      "narration": "It multiplies alternating numbers by three.",
+      "kind": "host",
+      "visual": "tapping a calculator with a smug grin"
+    },
+    {
+      "narration": "Let us take a simple sum like forty-seven.",
+      "kind": "card",
+      "text": "SUM\n=\n47"
+    },
+    {
+      "narration": "Add the final check digit to hit a multiple of ten.",
+      "kind": "card",
+      "text": "47 + 3\n=\n50"
+    },
+    {
+      "narration": "The machine checks if your total ends in zero.",
+      "kind": "scene",
+      "visual": "a glowing green checkmark floating above a grocery cart"
+    },
+    {
+      "narration": "If the math fails, the register stops you to rescan.",
+      "kind": "scene",
+      "visual": "a grocery clerk waiting patiently while a register beeps an error"
+    },
+    {
+      "narration": "But here is the weird part.",
+      "kind": "host",
+      "visual": "leaning in close to the camera with wide eyes"
+    },
+    {
+      "narration": "A messy ink drop smudges one single line.",
+      "kind": "scene",
+      "visual": "a greasy thumbprint smearing black ink across a paper label"
+    },
+    {
+      "narration": "You would think the computer gets confused.",
+      "kind": "scene",
+      "visual": "a little robot holding its head in total panic"
+    },
+    {
+      "narration": "It does not.",
+      "kind": "host",
+      "visual": "shrugging casually with both hands up"
+    },
+    {
+      "narration": "The math instantly flags the flawed digit.",
+      "kind": "scene",
+      "visual": "a target locking red crosshairs onto a single flawed stripe"
+    },
+    {
+      "narration": "So next time you buy a candy bar,",
+      "kind": "host",
+      "visual": "unwrapping a chocolate bar with a tiny smile"
+    },
+    {
+      "narration": "simple arithmetic is keeping your snack line moving.",
+      "kind": "scene",
+      "visual": "giant flying numbers happily pushing a shopping cart down the aisle"
+    }
+  ],
+  "tags": [
+    "barcodes",
+    "math",
+    "check digit",
+    "algebra",
+    "grocery scanner",
+    "fun math",
+    "everyday math",
+    "checksum"
+  ]
+}
