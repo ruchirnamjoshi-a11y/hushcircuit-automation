@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-24-why-you-never-need-napkins-for-a-wobbly-table",
+  "title": "Why you never need napkins for a wobbly table",
+  "description": "Stop ruining dinner with paper napkins under table legs. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "You shoved a napkin under that wobbly table.",
+      "kind": "scene",
+      "visual": "A man sitting at a diner table desperately shoving a white napkin under one short wooden leg."
+    },
+    {
+      "narration": "Why do we always do that?",
+      "kind": "host",
+      "visual": "The blue-haired stick figure with glasses shrugging with a confused face."
+    },
+    {
+      "narration": "When math says you never need any props at all.",
+      "kind": "scene",
+      "visual": "A giant glowing mathematical equal sign floating above a rustic kitchen table."
+    },
+    {
+      "narration": "You just need to rotate the square table.",
+      "kind": "scene",
+      "visual": "A top-down view of a wooden table spinning in a bright sunny room."
+    },
+    {
+      "narration": "Turn it by at most ninety degrees.",
+      "kind": "card",
+      "text": "90\ndegrees"
+    },
+    {
+      "narration": "And something magical happens.",
+      "kind": "host",
+      "visual": "The blue-haired stick figure with glasses waving their hands excitedly."
+    },
+    {
+      "narration": "As long as the floor is continuous.",
+      "kind": "scene",
+      "visual": "A smooth polished stone floor stretching across a clean empty art gallery."
+    },
+    {
+      "narration": "Without a single step or cliff.",
+      "kind": "scene",
+      "visual": "A side view of a flat concrete patio with no stairs or drops anywhere."
+    },
+    {
+      "narration": "All four legs are guaranteed to touch the ground.",
+      "kind": "scene",
+      "visual": "A close up of four wooden table legs pressing firmly against flat tiles."
+    },
+    {
+      "narration": "Every single time.",
+      "kind": "host",
+      "visual": "The blue-haired stick figure with glasses nodding with a knowing smirk."
+    },
+    {
+      "narration": "No folding paper.",
+      "kind": "scene",
+      "visual": "A torn paper napkin resting uselessly on a bright yellow chair."
+    },
+    {
+      "narration": "No matching matchbooks.",
+      "kind": "scene",
+      "visual": "A red matchbox sitting unopened next to a coffee cup."
+    },
+    {
+      "narration": "Just physics and geometry doing the work.",
+      "kind": "scene",
+      "visual": "A giant metal compass drawing a perfect circle on a large drafting desk."
+    },
+    {
+      "narration": "But here is the weird part.",
+      "kind": "host",
+      "visual": "The blue-haired stick figure with glasses leaning forward with wide eyes."
+    },
+    {
+      "narration": "Mathematicians proved this using calculus.",
+      "kind": "scene",
+      "visual": "A chalkboard covered in complex white chalk equations in a quiet lecture hall."
+    },
+    {
+      "narration": "Specifically the intermediate value theorem.",
+      "kind": "card",
+      "text": "Intermediate\nValue\nTheorem"
+    },
+    {
+      "narration": "Which tracks how the wobble height shifts.",
+      "kind": "scene",
+      "visual": "A wavy line moving smoothly up and down across a green grid monitor."
+    },
+    {
+      "narration": "It transitions smoothly from positive to negative.",
+      "kind": "scene",
+      "visual": "A glowing slider moving from a plus sign over to a minus sign."
+    },
+    {
+      "narration": "Forcing it to pass through absolute zero.",
+      "kind": "card",
+      "text": "0"
+    },
+    {
+      "narration": "So next time your coffee cup sloshes around.",
+      "kind": "scene",
+      "visual": "A white ceramic mug spilling dark hot coffee onto a wooden saucer."
+    },
+    {
+      "narration": "Skip the napkins.",
+      "kind": "host",
+      "visual": "The blue-haired stick figure with glasses tossing a napkin over their shoulder."
+    },
+    {
+      "narration": "Just give the table a spin.",
+      "kind": "scene",
+      "visual": "A happy person giving a dining table a quick confident twist."
+    }
+  ],
+  "tags": [
+    "math trick",
+    "wobbly table",
+    "topology",
+    "math proofs",
+    "fun math",
+    "everyday math",
+    "table hack",
+    "geometry"
+  ]
+}
