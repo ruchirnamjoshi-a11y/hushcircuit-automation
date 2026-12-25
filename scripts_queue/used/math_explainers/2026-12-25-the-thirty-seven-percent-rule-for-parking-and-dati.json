@@ -1,0 +1,143 @@
+{
+  "id": "2026-12-25-the-thirty-seven-percent-rule-for-parking-and-dati",
+  "title": "The Thirty Seven Percent Rule For Parking And Dating",
+  "description": "Learn the exact mathematical secret to finding the best parking spot or partner. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "You are circling the block again.",
+      "kind": "host",
+      "visual": "our main character driving a tiny red car with a stressed face"
+    },
+    {
+      "narration": "Every good spot is taken.",
+      "kind": "scene",
+      "visual": "a long city street lined with parked cars and empty spaces"
+    },
+    {
+      "narration": "You pass a great one right away.",
+      "kind": "scene",
+      "visual": "our character driving past a wide open parking spot"
+    },
+    {
+      "narration": "Do you grab it?",
+      "kind": "host",
+      "visual": "our character tapping the steering wheel while looking back"
+    },
+    {
+      "narration": "Or do you keep driving for something better?",
+      "kind": "host",
+      "visual": "our character shrugging with a confused face"
+    },
+    {
+      "narration": "It is the exact same problem as dating.",
+      "kind": "scene",
+      "visual": "two people sitting across from each other at a small diner table"
+    },
+    {
+      "narration": "Imagine ten total partners in a lifetime.",
+      "kind": "card",
+      "visual": "a large card showing the number ten",
+      "text": "10"
+    },
+    {
+      "narration": "You need to pick the absolute best one.",
+      "kind": "host",
+      "visual": "our character holding a magnifying glass with a focused expression"
+    },
+    {
+      "narration": "If you pick too soon, you settle.",
+      "kind": "scene",
+      "visual": "a sad person sitting alone on a park bench"
+    },
+    {
+      "narration": "If you wait too long, they all get taken.",
+      "kind": "scene",
+      "visual": "a dark street with no cars and empty meters"
+    },
+    {
+      "narration": "Math solves this with a strict rule.",
+      "kind": "host",
+      "visual": "our character pointing a pencil at a floating number"
+    },
+    {
+      "narration": "You must reject the first thirty seven percent.",
+      "kind": "pie",
+      "visual": "a pie chart showing thirty seven percent shaded in red",
+      "text": "37%",
+      "slices": 10
+    },
+    {
+      "narration": "You say no to every single one of them.",
+      "kind": "host",
+      "visual": "our character shaking their head firmly"
+    },
+    {
+      "narration": "You do not pick a single partner.",
+      "kind": "scene",
+      "visual": "our character walking past three different people without stopping"
+    },
+    {
+      "narration": "You just watch and learn.",
+      "kind": "host",
+      "visual": "our character squinting with one eye open"
+    },
+    {
+      "narration": "Then comes the twist.",
+      "kind": "host",
+      "visual": "our character jumping back with wide eyes in surprise"
+    },
+    {
+      "narration": "You choose the very next option.",
+      "kind": "scene",
+      "visual": "our character waving hello to a new person on the street"
+    },
+    {
+      "narration": "It just has to beat all previous ones.",
+      "kind": "grid",
+      "visual": "a list of ten numbers with the highest one highlighted",
+      "text": "best",
+      "numbers": [
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    },
+    {
+      "narration": "This strange calculus gives you the highest odds.",
+      "kind": "scene",
+      "visual": "a giant glowing green checkmark floating in the sky"
+    },
+    {
+      "narration": "You land the best choice available every single time.",
+      "kind": "host",
+      "visual": "our character smiling proudly with arms crossed"
+    },
+    {
+      "narration": "So next time you look for a spot,",
+      "kind": "scene",
+      "visual": "our character sitting back down in the driver seat"
+    },
+    {
+      "narration": "skip the first few and trust the math.",
+      "kind": "host",
+      "visual": "our character giving a thumbs up to the viewer"
+    }
+  ],
+  "tags": [
+    "math",
+    "dating",
+    "parking",
+    "probability",
+    "science",
+    "puzzle",
+    "logic",
+    "fun"
+  ]
+}
