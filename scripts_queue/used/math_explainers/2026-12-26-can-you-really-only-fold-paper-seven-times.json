@@ -1,0 +1,112 @@
+{
+  "id": "2026-12-26-can-you-really-only-fold-paper-seven-times",
+  "title": "Can You Really Only Fold Paper Seven Times?",
+  "description": "Everyone says seven folds is the absolute limit for any piece of paper. The real math shows why that rule breaks down and how it leads straight to the stars. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Grab a paper receipt from your pocket.",
+      "kind": "host",
+      "visual": "pulling a long paper receipt out of a jacket pocket with a curious look"
+    },
+    {
+      "narration": "Fold it in half once.",
+      "kind": "scene",
+      "visual": "hands pressing a sharp crease into a single sheet of paper on a sunny kitchen counter"
+    },
+    {
+      "narration": "Fold it five more times.",
+      "kind": "scene",
+      "visual": "hands pressing down on a thick folded paper wedge on a wooden school desk"
+    },
+    {
+      "narration": "Why does it always stop around seven folds?",
+      "kind": "host",
+      "visual": "shrugging with open palms and a questioning expression"
+    },
+    {
+      "narration": "You probably blame your weak thumbs.",
+      "kind": "scene",
+      "visual": "a person resting tired thumbs beside a thick stubborn paper lump on a metal workshop bench"
+    },
+    {
+      "narration": "But folding triggers brutal exponential growth.",
+      "kind": "card",
+      "text": "EXPONENTIAL\nGROWTH\n2^n"
+    },
+    {
+      "narration": "Two layers quickly become four, eight, and sixteen.",
+      "kind": "card",
+      "text": "1 -> 2 -> 4\n8 -> 16 -> 32"
+    },
+    {
+      "narration": "At forty-two folds, the stack passes the moon.",
+      "kind": "scene",
+      "visual": "a gigantic stack of paper stretching upward from Earth toward the glowing surface of the Moon"
+    },
+    {
+      "narration": "The real physical limit is not muscle strength.",
+      "kind": "host",
+      "visual": "wagging an index finger with a knowing grin"
+    },
+    {
+      "narration": "The paper needs enough length to wrap around the bend.",
+      "kind": "scene",
+      "visual": "a long ribbon of white paper rolled out across a vast green meadow"
+    },
+    {
+      "narration": "A clever high school student solved the math.",
+      "kind": "scene",
+      "visual": "a smiling teenage girl standing beside an extremely long strip of paper inside an empty airplane hangar"
+    },
+    {
+      "narration": "She folded a giant paper roll twelve times.",
+      "kind": "card",
+      "text": "RECORD:\n12 FOLDS"
+    },
+    {
+      "narration": "But here's the weird part.",
+      "kind": "host",
+      "visual": "leaning forward with wide eyes and an excited grin"
+    },
+    {
+      "narration": "Take a standard paper dinner napkin.",
+      "kind": "scene",
+      "visual": "a fresh folded paper napkin resting on a red checkered tablecloth in a retro diner"
+    },
+    {
+      "narration": "Fold that napkin in half one hundred and three times.",
+      "kind": "card",
+      "text": "103 FOLDS"
+    },
+    {
+      "narration": "The stacked paper explodes into cosmic scales.",
+      "kind": "scene",
+      "visual": "a colossal tower of white paper rising up past the atmosphere into the darkness of space"
+    },
+    {
+      "narration": "It stretches wider than the entire observable universe.",
+      "kind": "scene",
+      "visual": "a massive beam of paper slicing through a dark expanse filled with spiral galaxies and nebulae"
+    },
+    {
+      "narration": "So next time you fold a small grocery receipt,",
+      "kind": "scene",
+      "visual": "a small white paper receipt resting next to a plastic fruit bowl in a supermarket checkout lane"
+    },
+    {
+      "narration": "remember you are wrestling with the size of the cosmos.",
+      "kind": "host",
+      "visual": "looking down at open empty hands in quiet awe"
+    }
+  ],
+  "tags": [
+    "paper folding myth",
+    "exponential growth",
+    "math puzzles",
+    "folding paper to the moon",
+    "britney gallivan",
+    "fun by math",
+    "geometry facts",
+    "powers of two"
+  ]
+}
