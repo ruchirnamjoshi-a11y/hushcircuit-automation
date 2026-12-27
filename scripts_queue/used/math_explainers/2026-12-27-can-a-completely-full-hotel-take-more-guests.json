@@ -1,0 +1,127 @@
+{
+  "id": "2026-12-27-can-a-completely-full-hotel-take-more-guests",
+  "title": "Can a Completely Full Hotel Take More Guests?",
+  "description": "Infinity plays by completely different rules than normal numbers. Here is how a full hotel makes room for endless guests. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Picture a hotel that never ends.",
+      "kind": "scene",
+      "visual": "A skyscraper with endless glowing balconies stretching up into the starry night sky."
+    },
+    {
+      "narration": "Every single room is already booked.",
+      "kind": "scene",
+      "visual": "A long hotel corridor with endless wooden doors and warm wall lamps."
+    },
+    {
+      "narration": "A tired traveler walks up to the desk.",
+      "kind": "scene",
+      "visual": "A weary backpacker with a duffel bag standing before a grand hotel check-in desk."
+    },
+    {
+      "narration": "Can the manager give them a bed?",
+      "kind": "host",
+      "visual": "tapping chin with a puzzled smirk"
+    },
+    {
+      "narration": "Normal hotels would say no.",
+      "kind": "scene",
+      "visual": "A grumpy hotel clerk sitting behind a plain motel counter shaking their head."
+    },
+    {
+      "narration": "In an infinite hotel, the manager just smiles.",
+      "kind": "host",
+      "visual": "grinning mischievously while holding an old brass key"
+    },
+    {
+      "narration": "He moves the guest in room one to room two.",
+      "kind": "card",
+      "text": "Room 1 -> 2"
+    },
+    {
+      "narration": "And everyone else shifts down one room.",
+      "kind": "card",
+      "text": "Room n -> n + 1"
+    },
+    {
+      "narration": "Every guest just adds one to their room.",
+      "kind": "host",
+      "visual": "pointing one thumb sideways with an easy grin"
+    },
+    {
+      "narration": "Room one is suddenly empty.",
+      "kind": "scene",
+      "visual": "A hotel room door swinging open to reveal a freshly made bed and fluffy pillows."
+    },
+    {
+      "narration": "The new traveler sleeps like a baby.",
+      "kind": "scene",
+      "visual": "A sleeping backpacker tucked peacefully under blankets on a soft hotel mattress."
+    },
+    {
+      "narration": "The problem is solved in seconds.",
+      "kind": "scene",
+      "visual": "A brass desk bell sitting on a wooden lobby counter beside an empty key hook."
+    },
+    {
+      "narration": "But here's the weird part.",
+      "kind": "host",
+      "visual": "leaning forward toward the camera with wide curious eyes"
+    },
+    {
+      "narration": "An endless line of buses pulls up outside.",
+      "kind": "scene",
+      "visual": "A dark highway outside the hotel packed with a long line of yellow tour buses."
+    },
+    {
+      "narration": "And every bus holds infinite tourists.",
+      "kind": "scene",
+      "visual": "Crowded bus windows filled with waving tourists wearing sun hats."
+    },
+    {
+      "narration": "The manager pulls out prime numbers.",
+      "kind": "card",
+      "text": "Primes:\n2, 3, 5, 7..."
+    },
+    {
+      "narration": "He does not even blink.",
+      "kind": "host",
+      "visual": "holding up hands in a relaxed, confident shrug"
+    },
+    {
+      "narration": "Existing guests move to powers of two.",
+      "kind": "card",
+      "text": "Guests:\n2^n"
+    },
+    {
+      "narration": "Each bus takes powers of the next prime.",
+      "kind": "card",
+      "text": "Bus 1: 3^n\nBus 2: 5^n"
+    },
+    {
+      "narration": "Since primes never share factors, nobody shares a key.",
+      "kind": "host",
+      "visual": "spinning a shiny brass key on one finger with a triumphant grin"
+    },
+    {
+      "narration": "Every single person gets their own room.",
+      "kind": "scene",
+      "visual": "A giant wooden mail cubby wall stuffed with shiny brass keys."
+    },
+    {
+      "narration": "So a fully booked infinite hotel is never truly full.",
+      "kind": "scene",
+      "visual": "A bustling hotel lobby where endless happy guests roll suitcases across plush carpet."
+    }
+  ],
+  "tags": [
+    "math paradox",
+    "infinite hotel",
+    "hilbert hotel",
+    "infinity explained",
+    "fun math",
+    "math riddle",
+    "primes",
+    "math shorts"
+  ]
+}
