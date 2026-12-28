@@ -1,0 +1,33 @@
+{
+  "start_date": "2026-12-21",
+  "end_date": "2026-12-27",
+  "channel": {
+    "views": 711,
+    "estimatedMinutesWatched": 161,
+    "averageViewDuration": 24,
+    "averageViewPercentage": 56.45,
+    "subscribersGained": 0,
+    "subscribersLost": 0
+  },
+  "top_videos": [
+    {
+      "video": "PTlgxt0on0w",
+      "views": 428,
+      "averageViewDuration": 29,
+      "averageViewPercentage": 63.44
+    },
+    {
+      "video": "loLxBMzmMoI",
+      "views": 167,
+      "averageViewDuration": 15,
+      "averageViewPercentage": 40.55
+    },
+    {
+      "video": "wGyUq5FnnIU",
+      "views": 118,
+      "averageViewDuration": 18,
+      "averageViewPercentage": 46.34
+    }
+  ],
+  "queue_pending": 0
+}

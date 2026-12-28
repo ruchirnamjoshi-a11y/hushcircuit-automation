@@ -1,0 +1,152 @@
+{
+  "id": "2026-12-28-can-a-full-hotel-fit-one-more-guest",
+  "title": "Can a full hotel fit one more guest?",
+  "description": "Learn how infinite rooms work with a simple hallway shift. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Picture a hotel.",
+      "kind": "host",
+      "visual": "our blue-haired host pointing a finger upward with a neutral face"
+    },
+    {
+      "narration": "Every single room is taken.",
+      "kind": "scene",
+      "visual": "a tall cartoon hotel with every single window glowing with a warm yellow light"
+    },
+    {
+      "narration": "It is one hundred percent full.",
+      "kind": "card",
+      "text": "FULL"
+    },
+    {
+      "narration": "Can it still fit one more guest?",
+      "kind": "host",
+      "visual": "our blue-haired host scratching her chin with a puzzled frown"
+    },
+    {
+      "narration": "Yes.",
+      "kind": "card",
+      "text": "YES"
+    },
+    {
+      "narration": "You just ask everyone to move.",
+      "kind": "scene",
+      "visual": "cartoon guests walking out of their hotel room doors with small suitcases"
+    },
+    {
+      "narration": "Guest in room one goes to room two.",
+      "kind": "grid",
+      "visual": "a list of rooms with arrows pointing right",
+      "rows": 1,
+      "numbers": [
+        1,
+        2,
+        3
+      ]
+    },
+    {
+      "narration": "Guest in room two goes to room three.",
+      "kind": "grid",
+      "visual": "a list of rooms shifting down the hall",
+      "rows": 1,
+      "numbers": [
+        2,
+        3,
+        4
+      ]
+    },
+    {
+      "narration": "Every person shifts up by one room.",
+      "kind": "host",
+      "visual": "our blue-haired host sliding her hand horizontally to the right"
+    },
+    {
+      "narration": "Now room one is completely empty.",
+      "kind": "card",
+      "text": "ROOM 1\nEMPTY"
+    },
+    {
+      "narration": "The new arrival takes it.",
+      "kind": "scene",
+      "visual": "a cheerful new guest walking into room one carrying a backpack"
+    },
+    {
+      "narration": "No one was kicked out.",
+      "kind": "host",
+      "visual": "our blue-haired host shaking her head with a tiny smirk"
+    },
+    {
+      "narration": "But here is the weird part.",
+      "kind": "scene",
+      "visual": "a cartoon hotel sign glowing and blinking wildly in red and blue"
+    },
+    {
+      "narration": "An infinite number of buses arrive.",
+      "kind": "scene",
+      "visual": "an endless line of yellow buses parked outside the hotel doors"
+    },
+    {
+      "narration": "Each bus holds infinite passengers.",
+      "kind": "dots",
+      "visual": "a grid of glowing blue dots representing endless crowds",
+      "rows": 2,
+      "cols": 5,
+      "highlight": 5
+    },
+    {
+      "narration": "Can you fit them all inside?",
+      "kind": "host",
+      "visual": "our blue-haired host throwing her arms up in total disbelief"
+    },
+    {
+      "narration": "You tell every current guest to double their room number.",
+      "kind": "card",
+      "text": "ROOM x 2"
+    },
+    {
+      "narration": "Room one moves to room two.",
+      "kind": "grid",
+      "visual": "room one jumping to room two on a tiny screen",
+      "rows": 1,
+      "numbers": [
+        1,
+        2
+      ]
+    },
+    {
+      "narration": "Room two moves to room four.",
+      "kind": "grid",
+      "visual": "room two jumping to room four on a tiny screen",
+      "rows": 1,
+      "numbers": [
+        2,
+        4
+      ]
+    },
+    {
+      "narration": "Now all the odd numbered rooms are empty.",
+      "kind": "host",
+      "visual": "our blue-haired host pointing a finger at a blank notepad"
+    },
+    {
+      "narration": "And infinite guests fill the odd rooms.",
+      "kind": "scene",
+      "visual": "endless happy travelers filing into every alternate doorway"
+    },
+    {
+      "narration": "Never trust a full hotel.",
+      "kind": "host",
+      "visual": "our blue-haired host pointing directly at the camera with a grin"
+    }
+  ],
+  "tags": [
+    "math",
+    "hotel",
+    "infinity",
+    "puzzle",
+    "logic",
+    "animation",
+    "fun",
+    "science"
+  ]
+}

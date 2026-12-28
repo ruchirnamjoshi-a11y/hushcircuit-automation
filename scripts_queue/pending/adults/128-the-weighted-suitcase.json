@@ -1,0 +1,65 @@
+{
+  "id": "the-weighted-suitcase",
+  "title": "The Weighted Suitcase",
+  "description": "A middle-aged accountant leaves behind a lifetime of unfulfilled expectations to finally pursue his passion for restoration carpentry.",
+  "tags": [
+    "career change",
+    "middle-aged",
+    "midlife crisis",
+    "woodworking",
+    "new beginnings"
+  ],
+  "character_reference": "a tired middle-aged man with thinning gray hair, round wire-rimmed spectacles, wearing a worn beige cardigan over a flannel shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "At forty-five, Arthur finally realized he was building someone else's life entirely out of numbers and spreadsheets.",
+      "on_screen_text": "THE TURNING POINT",
+      "duration_hint": 5.0,
+      "visual": "close-up of a tired man staring blankly at a glowing computer screen filled with columns of numbers in a dim office at night"
+    },
+    {
+      "narration": "The monthly salary was reliable, but the heavy ache in his chest every Monday morning became impossible to ignore.",
+      "on_screen_text": "THE HEAVY COST",
+      "duration_hint": 5.0,
+      "visual": "medium shot of the man rubbing his temples while sitting alone at a cluttered wooden desk under harsh fluorescent lighting"
+    },
+    {
+      "narration": "He packed his single leather suitcase not with clothes, but with the hand tools he had secretly collected for decades.",
+      "on_screen_text": "PACKING DREAMS",
+      "duration_hint": 5.0,
+      "visual": "close-up of hands carefully placing vintage wooden chisels and steel planes into a battered brown leather suitcase"
+    },
+    {
+      "narration": "Leaving the corporate tower behind felt terrifying, yet stepping out into the crisp afternoon air brought an unexpected breath.",
+      "on_screen_text": "STEPPING OUT",
+      "duration_hint": 5.0,
+      "visual": "low angle shot of the man walking out through heavy glass doors into bright daylight carrying a worn leather case"
+    },
+    {
+      "narration": "He rented a small, drafty barn at the edge of town where sawdust danced in the golden shafts of evening sunlight.",
+      "on_screen_text": "THE NEW WORKSHOP",
+      "duration_hint": 5.0,
+      "visual": "wide shot of a dusty rustic barn interior illuminated by warm sunbeams filtering through wide wooden doors"
+    },
+    {
+      "narration": "Restoring an abandoned oak table reminded him that broken things often just needed patience and steady hands to heal.",
+      "on_screen_text": "HEALING TIMBER",
+      "duration_hint": 5.0,
+      "visual": "close-up of hands gently sanding the rough surface of an old wooden tabletop with warm light falling across the grain"
+    },
+    {
+      "narration": "He wasn't rich, and his hands were rough, but for the first time in his life, Arthur truly owned his days.",
+      "on_screen_text": "TRUE OWNERSHIP",
+      "duration_hint": 5.0,
+      "visual": "medium shot of the man smiling softly while holding a polished wooden block, looking out a dusty barn window"
+    },
+    {
+      "narration": "If you are standing at your own crossroads, follow along for more quiet stories of reinvention.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "warm peaceful close-up of the man looking directly toward the camera with a calm and reassuring expression"
+    }
+  ]
+}

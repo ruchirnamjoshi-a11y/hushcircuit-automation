@@ -1,0 +1,132 @@
+{
+  "id": "2026-12-28-can-a-full-infinite-hotel-take-more-guests",
+  "title": "Can a full infinite hotel take more guests?",
+  "description": "Explore the mind-bending logic of Hilbert's Grand Hotel and infinite buses. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Picture a hotel lobby at midnight.",
+      "kind": "scene",
+      "visual": "A grand hotel lobby with a large glowing reception desk under a flickering chandelier."
+    },
+    {
+      "narration": "Every single room is full.",
+      "kind": "host",
+      "visual": "The blue haired host with glasses spreading arms wide with a weary smile."
+    },
+    {
+      "narration": "No empty beds anywhere.",
+      "kind": "scene",
+      "visual": "A hallway lined with closed wooden doors and red occupied signs hanging from every knob."
+    },
+    {
+      "narration": "Can you still fit one new guest?",
+      "kind": "host",
+      "visual": "The host scratching his chin with a puzzled look on his face."
+    },
+    {
+      "narration": "Yes you can.",
+      "kind": "host",
+      "visual": "The host snapping his fingers and nodding confidently."
+    },
+    {
+      "narration": "You ask the guest in room one to move to room two.",
+      "kind": "scene",
+      "visual": "A man carrying a suitcase walking out of room one down the hallway."
+    },
+    {
+      "narration": "Then the guest in room two moves to room three.",
+      "kind": "scene",
+      "visual": "Another person stepping out of room two and walking towards room three."
+    },
+    {
+      "narration": "This domino shift rolls on forever.",
+      "kind": "scene",
+      "visual": "A long line of hotel guests marching down the endless hallway carrying bags."
+    },
+    {
+      "narration": "Room one is empty.",
+      "kind": "card",
+      "text": "ROOM 1\nFREE"
+    },
+    {
+      "narration": "The new arrival checks right in.",
+      "kind": "scene",
+      "visual": "A smiling traveler placing a suitcase down on the floor of the empty room."
+    },
+    {
+      "narration": "Infinite rooms handled a brand new person.",
+      "kind": "host",
+      "visual": "The host holding up one finger with a triumphant smirk."
+    },
+    {
+      "narration": "But here is the weird part.",
+      "kind": "host",
+      "visual": "The host leaning in closely with wide eyes and a serious expression."
+    },
+    {
+      "narration": "What if an infinite number of buses arrive?",
+      "kind": "scene",
+      "visual": "An endless line of bright yellow buses parked outside the hotel entrance."
+    },
+    {
+      "narration": "Each bus packed with infinite passengers.",
+      "kind": "scene",
+      "visual": "Crowds of cartoon people pouring out of the bus doors carrying luggage."
+    },
+    {
+      "narration": "That sounds completely impossible.",
+      "kind": "host",
+      "visual": "The host shaking his head with both hands raised in disbelief."
+    },
+    {
+      "narration": "Math still saves the day.",
+      "kind": "host",
+      "visual": "The host giving a thumbs up with a cheerful grin."
+    },
+    {
+      "narration": "You use prime numbers.",
+      "kind": "card",
+      "text": "2, 3, 5, 7\nPRIME"
+    },
+    {
+      "narration": "Existing guests shift into powers of two.",
+      "kind": "card",
+      "text": "2, 4, 8\n16, 32"
+    },
+    {
+      "narration": "Bus one passengers take powers of three.",
+      "kind": "card",
+      "text": "3, 9, 27\n81, 243"
+    },
+    {
+      "narration": "Every single person gets their own private room.",
+      "kind": "scene",
+      "visual": "Happy travelers relaxing inside brightly lit rooms waving out the windows."
+    },
+    {
+      "narration": "Bus two fits into powers of five.",
+      "kind": "card",
+      "text": "5, 25\n125, 625"
+    },
+    {
+      "narration": "Infinity just fits inside infinity.",
+      "kind": "host",
+      "visual": "The host shrugging while floating cartoon question marks surround his head."
+    },
+    {
+      "narration": "Never check out.",
+      "kind": "host",
+      "visual": "The host holding a hotel room key card and winking at the camera."
+    }
+  ],
+  "tags": [
+    "math",
+    "infinity",
+    "hotel paradox",
+    "hilbert hotel",
+    "prime numbers",
+    "logic",
+    "puzzles",
+    "animation"
+  ]
+}

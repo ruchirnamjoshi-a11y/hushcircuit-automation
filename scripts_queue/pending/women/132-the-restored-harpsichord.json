@@ -1,0 +1,71 @@
+{
+  "id": "the-restored-harpsichord",
+  "title": "The Restored Harpsichord",
+  "description": "An instrument repair technician brings an eighteenth-century keyboard back to life after an antique dealer called it unsalvageable junk.",
+  "tags": [
+    "music",
+    "restoration",
+    "history",
+    "patience",
+    "craft"
+  ],
+  "character_reference": "a woman with sharp features, short dark curly hair, wearing a dark green utility vest over a black t-shirt and small silver hoop earrings",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The auction house owner called the warped wooden instrument a pile of firewood and told her to haul it away for scraps.",
+      "on_screen_text": "THE WRITE-OFF",
+      "duration_hint": 13.0,
+      "visual": "close-up of a cracked wooden soundboard covered in thick dust and cobwebs inside a dim storage room"
+    },
+    {
+      "narration": "He assumed a young technician lacked the historical knowledge required to rebuild a complex French double-manual mechanism.",
+      "on_screen_text": "THE DOUBT",
+      "duration_hint": 13.0,
+      "visual": "medium shot of a person kneeling beside a damaged wooden antique keyboard in a cluttered workshop"
+    },
+    {
+      "narration": "She spent weeks steaming the warped spruce frame, aligning each brass pin and replacing the dried leather plectra one by one.",
+      "on_screen_text": "THE REBUILD",
+      "duration_hint": 14.0,
+      "visual": "close-up of tweezers adjusting a tiny leather quill inside the intricate wooden hopper mechanism of a keyboard"
+    },
+    {
+      "narration": "Every delicate adjustment required steady hands and absolute silence to hear the subtle resonance of the wood.",
+      "on_screen_text": "THE TUNING",
+      "duration_hint": 13.0,
+      "visual": "close-up of a tuning hammer turning a brass tuning pin on a wooden pinblock, warm side lighting"
+    },
+    {
+      "narration": "When the dealer returned to collect his storage fee, he expected to find the workshop empty and the pieces discarded.",
+      "on_screen_text": "THE RETURN",
+      "duration_hint": 13.0,
+      "visual": "medium shot of a doorway with warm light spilling across a rustic wooden floorboards inside a studio"
+    },
+    {
+      "narration": "Instead, she sat at the bench, pressed her fingers to the boxwood keys, and filled the room with a brilliant, shimmering eighteenth-century suite.",
+      "on_screen_text": "THE FIRST NOTE",
+      "duration_hint": 15.0,
+      "visual": "close-up of fingers pressing polished light-colored wooden keys on an ornate vintage keyboard"
+    },
+    {
+      "narration": "The dealer stopped dead in his tracks, staring at the fully restored instrument with utter disbelief.",
+      "on_screen_text": "SPEECHLESS",
+      "duration_hint": 11.0,
+      "visual": "medium close-up of a person playing a keyboard with a calm, serene expression, soft lighting"
+    },
+    {
+      "narration": "She finished the final cadence, let the last harmonic ring out, and offered him a polite smile.",
+      "on_screen_text": "THE CADENCE",
+      "duration_hint": 12.0,
+      "visual": "close-up of hands resting gently on the edge of a polished wooden keyboard lid"
+    },
+    {
+      "narration": "Never let someone else's lack of vision define your potential. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 13.0,
+      "visual": "close-up of polished brass tuning pins aligned neatly on a dark wooden soundblock"
+    }
+  ]
+}

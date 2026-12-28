@@ -1,0 +1,71 @@
+{
+  "id": "the-woodcarvers-mallet",
+  "title": "The Woodcarver's Mallet",
+  "description": "A master carpenter's daughter takes over her family's workshop after years of being told furniture making is too physically demanding for her.",
+  "tags": [
+    "craftsmanship",
+    "woodworking",
+    "tradition",
+    "independence",
+    "strength"
+  ],
+  "character_reference": "a woman in her late twenties with curly reddish-brown hair tied in a messy bun, wearing a heavy canvas apron dusted with fine sawdust and sturdy leather boots",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They told her the family workshop required a heavy hand and broad shoulders that only men could provide.",
+      "on_screen_text": "THE DOUBTERS",
+      "duration_hint": 11.0,
+      "visual": "close-up of calloused hands running along the rough edge of a heavy oak beam inside a dusty workshop filled with natural light"
+    },
+    {
+      "narration": "For years, she swept the sawdust, sharpened the chisels, and quietly absorbed every technique her uncles used to shape stubborn timber.",
+      "on_screen_text": "THE OBSERVATION",
+      "duration_hint": 13.0,
+      "visual": "medium shot of someone carefully organizing steel woodcarving gouges in a wooden drawer, dust motes dancing in a beam of sunlight"
+    },
+    {
+      "narration": "When her uncle tried to sell off the grandfather's vintage lathe to clear space for modern automated machinery, she stepped directly in front of the console.",
+      "on_screen_text": "THE INTERVENTION",
+      "duration_hint": 14.0,
+      "visual": "close-up of a hand resting firmly on the heavy iron handwheel of a vintage wood lathe, dramatic side lighting highlighting metal texture"
+    },
+    {
+      "narration": "He laughed and asked if she even knew how to balance the heavy oak blocks without destroying the motor.",
+      "on_screen_text": "THE CHALLENGE",
+      "duration_hint": 11.0,
+      "visual": "medium close-up of a person looking slightly upward with a calm, unimpressed expression, workshop interior softly blurred behind"
+    },
+    {
+      "narration": "Without a word, she mounted a dense burl of walnut onto the spindle, secured the tailstock, and set the speed dial.",
+      "on_screen_text": "THE SETUP",
+      "duration_hint": 11.0,
+      "visual": "close-up of hands tightening a metal chuck key around a piece of raw dark wood on a lathe spindle"
+    },
+    {
+      "narration": "As the machine whirred to life, she guided the gouge against the spinning timber, shaving away ribbons of fragrant wood with absolute precision.",
+      "on_screen_text": "THE CRAFT",
+      "duration_hint": 14.0,
+      "visual": "close-up of a sharp chisel cutting into swirling dark wood grain, sending delicate tan wood curls flying through the air"
+    },
+    {
+      "narration": "The curl of walnut fell away to reveal a perfectly balanced bowl, smooth as glass and free of a single flaw.",
+      "on_screen_text": "THE RESULT",
+      "duration_hint": 13.0,
+      "visual": "close-up of hands wiping fine dust from the polished surface of a freshly turned wooden bowl resting on a workbench"
+    },
+    {
+      "narration": "Her uncle looked at the finished piece, then at her steady hands, and silently walked away from the switch.",
+      "on_screen_text": "THE RESPECT",
+      "duration_hint": 12.0,
+      "visual": "medium shot of an empty workshop aisle with sunlight cutting diagonally across wood shavings scattered on the concrete floor"
+    },
+    {
+      "narration": "True strength comes from mastering your craft from the ground up. Follow along for more stories of self-belief.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 13.0,
+      "visual": "close-up of a wooden mallet resting on a workbench next to a collection of gleaming steel chisels"
+    }
+  ]
+}

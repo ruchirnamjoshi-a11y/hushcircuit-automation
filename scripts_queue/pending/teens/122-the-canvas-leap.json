@@ -1,0 +1,65 @@
+{
+  "id": "the-canvas-leap",
+  "title": "The Canvas Leap",
+  "description": "An anxious art student learns to embrace messy brushstrokes after ruining a painting.",
+  "tags": [
+    "art",
+    "perfectionism",
+    "painting",
+    "growth",
+    "student"
+  ],
+  "character_reference": "a young man with messy blonde hair wearing a paint-splattered black t-shirt and a silver ring on his thumb",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Wait for the exact moment my hyper-fixation on perfectionism completely destroyed my final project.",
+      "on_screen_text": "THE HUGE MISTAKE",
+      "duration_hint": 4.5,
+      "visual": "close-up of a heavy glob of wet ultramarine blue paint dripping down the center of an otherwise pristine white canvas"
+    },
+    {
+      "narration": "I had spent three weeks trying to make every single line mathematically straight and photorealistic.",
+      "on_screen_text": "HOURS OF WORK",
+      "duration_hint": 4.5,
+      "visual": "medium shot of an art student staring wide-eyed at a canvas with a very thin paintbrush frozen in his trembling right hand"
+    },
+    {
+      "narration": "One accidental slip of the wrist and the whole portrait was smeared beyond any possible recognition.",
+      "on_screen_text": "RUINED INSTANTLY",
+      "duration_hint": 4.0,
+      "visual": "close-up of the smeared charcoal and oil paint smudged across the eye section of a detailed canvas portrait"
+    },
+    {
+      "narration": "Instead of throwing it away in tears, I grabbed a palette knife loaded with thick crimson paint.",
+      "on_screen_text": "A CRAZY CHOICE",
+      "duration_hint": 4.5,
+      "visual": "close-up of a metal palette knife scooping up a thick mound of bright red oil paint from a wooden palette"
+    },
+    {
+      "narration": "I started aggressively slashing texture across the mistakes, letting the paint mix and run organically.",
+      "on_screen_text": "BREAKING THE RULES",
+      "duration_hint": 4.5,
+      "visual": "medium shot of the artist sweeping a palette knife across the canvas with bold, confident arm movements"
+    },
+    {
+      "narration": "What emerged was chaotic and weird, but it had a raw emotional energy my sterile drafts lacked.",
+      "on_screen_text": "PURE EMOTION",
+      "duration_hint": 4.5,
+      "visual": "close-up of rich textured paint layers catching the side light from a large studio window, showing vibrant depth"
+    },
+    {
+      "narration": "Sometimes letting go of control is the only way to actually make something worth looking at.",
+      "on_screen_text": "LET GO",
+      "duration_hint": 4.0,
+      "visual": "wide shot of an art studio filled with easels and natural sunlight, with the artist stepping back to admire his work"
+    },
+    {
+      "narration": "Follow along for more stories about overcoming creative fear every single day.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.0,
+      "visual": "close-up of a hand signing a signature in dark ink at the bottom corner of a textured abstract canvas"
+    }
+  ]
+}

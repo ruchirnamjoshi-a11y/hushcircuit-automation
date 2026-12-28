@@ -1,0 +1,122 @@
+{
+  "id": "2026-12-28-can-thirty-one-dominoes-cover-this-chessboard",
+  "title": "Can thirty-one dominoes cover this chessboard?",
+  "description": "Discover the surprising math proof behind the classic mutilated chessboard puzzle. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Picture a standard chessboard.",
+      "kind": "host",
+      "visual": "holding a wooden chessboard with a deadpan stare"
+    },
+    {
+      "narration": "Sixty-four squares of alternating colors.",
+      "kind": "scene",
+      "visual": "a giant chessboard rests on a wooden table in an empty room"
+    },
+    {
+      "narration": "Cut off two opposite corner squares.",
+      "kind": "scene",
+      "visual": "giant scissors snip off two opposite corner squares from the board"
+    },
+    {
+      "narration": "Can thirty-one dominoes cover the rest?",
+      "kind": "host",
+      "visual": "scratching his blue hair with a puzzled grin"
+    },
+    {
+      "narration": "Every single domino covers two squares.",
+      "kind": "scene",
+      "visual": "a black and white rectangular domino rests flat on two adjacent squares"
+    },
+    {
+      "narration": "One domino must always touch one black square.",
+      "kind": "host",
+      "visual": "pointing one finger up while explaining carefully"
+    },
+    {
+      "narration": "And one white square right next to it.",
+      "kind": "host",
+      "visual": "nodding slowly with eyes wide open"
+    },
+    {
+      "narration": "Thirty-one dominoes need an exact split.",
+      "kind": "card",
+      "text": "31 DOMINOES\n62 SQUARES"
+    },
+    {
+      "narration": "They need thirty-one black and thirty-one white squares.",
+      "kind": "card",
+      "text": "31 BLACK\n31 WHITE"
+    },
+    {
+      "narration": "But look at what the corners did.",
+      "kind": "scene",
+      "visual": "a giant magnifying glass zooms in on the missing corner holes"
+    },
+    {
+      "narration": "Both opposite corners are the exact same color.",
+      "kind": "host",
+      "visual": "holding up both hands in total disbelief"
+    },
+    {
+      "narration": "So you just removed two squares of that color.",
+      "kind": "scene",
+      "visual": "two matching colored squares pop out and float away into the air"
+    },
+    {
+      "narration": "Now count what is left on the board.",
+      "kind": "card",
+      "text": "32 OF ONE\n30 OF OTHER"
+    },
+    {
+      "narration": "Thirty-two squares of one color.",
+      "kind": "card",
+      "text": "32 SQUARES"
+    },
+    {
+      "narration": "And thirty squares of the other color.",
+      "kind": "card",
+      "text": "30 SQUARES"
+    },
+    {
+      "narration": "But here is the weird part.",
+      "kind": "host",
+      "visual": "leaning in close to the camera with a sneaky smile"
+    },
+    {
+      "narration": "No matter how you rotate the dominoes.",
+      "kind": "scene",
+      "visual": "domino pieces spin frantically around in midair above the board"
+    },
+    {
+      "narration": "You cannot change the colors underneath them.",
+      "kind": "host",
+      "visual": "shrugging helplessly with both palms facing upward"
+    },
+    {
+      "narration": "Simple math parity proves it won't work.",
+      "kind": "card",
+      "text": "MATH SAYS\nIMPOSSIBLE"
+    },
+    {
+      "narration": "So every single attempt is totally doomed.",
+      "kind": "host",
+      "visual": "watching a pile of dominoes collapse in a sad heap"
+    },
+    {
+      "narration": "You cannot tile a chessboard with missing corners.",
+      "kind": "scene",
+      "visual": "a frustrated stick figure drops his head onto the chessboard table"
+    }
+  ],
+  "tags": [
+    "math",
+    "puzzle",
+    "chessboard",
+    "dominoes",
+    "parity",
+    "logic",
+    "geometry",
+    "fun"
+  ]
+}

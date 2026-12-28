@@ -1,0 +1,65 @@
+{
+  "id": "neon-pulse-ep-105",
+  "title": "Neon Pulse — Episode 105: Cloned Horizon",
+  "description": "Kael faces his own identical clone on a collapsing orbital station as self-destruct protocols lock down.",
+  "tags": [
+    "scifi",
+    "action",
+    "clone",
+    "space",
+    "suspense"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 105,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Red alarm lights pulse against the shattered glass of the observation deck as the countdown reaches its final minutes.",
+      "on_screen_text": "RED ALERT",
+      "duration_hint": 4.5,
+      "visual": "Wide angle interior shot of a ruined orbital station observation deck illuminated by flashing crimson hazard beacons, with jagged glass shards littering the metallic floor."
+    },
+    {
+      "narration": "The exact duplicate of myself steps through the debris, eyes glowing with the exact same amber energy.",
+      "on_screen_text": "THE EXACT MATCH",
+      "duration_hint": 4.0,
+      "visual": "Medium close-up of an identical twin adversary emerging from smoke and rubble, staring forward with intense glowing amber eyes."
+    },
+    {
+      "narration": "I dodge a blinding burst of energy that scorches the bulkhead right beside my shoulder.",
+      "on_screen_text": "NARROW DODGE",
+      "duration_hint": 3.8,
+      "visual": "Low angle action shot of the hero diving violently to the side as a searing beam of amber plasma blasts against a steel wall."
+    },
+    {
+      "narration": "There is no time to question how this anomaly was created. Survival demands every ounce of my focus.",
+      "on_screen_text": "NO TIME",
+      "duration_hint": 4.2,
+      "visual": "Close-up of the protagonist gritting their teeth with intense determination, sweat gleaming on their brow amid flying sparks."
+    },
+    {
+      "narration": "I channel the amber circuitry in my sleeves, unleashing a powerful shockwave directly toward my adversary.",
+      "on_screen_text": "ENERGY BLAST",
+      "duration_hint": 4.0,
+      "visual": "Dynamic medium shot of glowing energy rippling down the arms and erupting outward in a blinding flash of golden plasma."
+    },
+    {
+      "narration": "The shockwave shatters the remaining supports, sending us both tumbling backward into the escape bay.",
+      "on_screen_text": "FLOOR COLLAPSE",
+      "duration_hint": 4.1,
+      "visual": "Action perspective looking down as metal grating gives way beneath two struggling figures falling into a lower chamber."
+    },
+    {
+      "narration": "An automated escape pod launches into the dark void just as the station erupts in a silent ball of fire.",
+      "on_screen_text": "NARROW ESCAPE",
+      "duration_hint": 4.3,
+      "visual": "Exterior deep space shot of a sleek metallic escape capsule rocketing away from a massive orbital station explosion."
+    },
+    {
+      "narration": "If you want to see what lies beyond the wreckage, follow along for the next chapter of the journey.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.2,
+      "visual": "Close-up interior shot inside a dimly lit cockpit with amber instrument panels reflecting on the glass."
+    }
+  ]
+}

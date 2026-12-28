@@ -1,0 +1,71 @@
+{
+  "id": "the-ceramic-glaze",
+  "title": "The Ceramic Glaze",
+  "description": "A ceramicist tests a high-temperature reduction kiln formula that her studio mentor claimed was completely impossible to achieve.",
+  "tags": [
+    "ceramics",
+    "pottery",
+    "art",
+    "experimentation",
+    "perseverance"
+  ],
+  "character_reference": "a woman with freckled skin, bright hazel eyes, wavy auburn hair pulled back with a wooden hair stick, wearing an indigo denim smock dusted with white clay",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "They told her that copper red reduction glazes were too volatile for a community kiln and she should stick to safe, predictable blues.",
+      "on_screen_text": "SAFE CHOICES",
+      "duration_hint": 14.0,
+      "visual": "close-up of hands pouring pale blue liquid glaze from a ceramic pitcher into a bucket inside a bright studio"
+    },
+    {
+      "narration": "Every test fire she ran came out dull and grey, prompting laughter from the studio manager who urged her to give up the costly experiment.",
+      "on_screen_text": "THE MOCKERY",
+      "duration_hint": 15.0,
+      "visual": "close-up of a failed grey ceramic tile sitting inside a dark, sooty metal kiln shelf"
+    },
+    {
+      "narration": "Instead of throwing away her trial batches, she adjusted the silica ratio and calibrated the oxygen flow during the peak heat curve.",
+      "on_screen_text": "THE ADJUSTMENT",
+      "duration_hint": 13.0,
+      "visual": "close-up of a hand turning a brass dial on a gas kiln burner, blue flame flickering against dark firebrick"
+    },
+    {
+      "narration": "She spent three sleepless nights monitoring the pyrometric cones through the tiny brick peephole.",
+      "on_screen_text": "THE NIGHT SHIFT",
+      "duration_hint": 11.0,
+      "visual": "close-up of an eye peering intently through a small circular opening in a glowing orange kiln wall"
+    },
+    {
+      "narration": "When morning arrived, the kiln had cooled enough to open the heavy steel door.",
+      "on_screen_text": "THE COOLING",
+      "duration_hint": 10.0,
+      "visual": "medium shot of a person wearing heavy heat-resistant gloves pulling open a large industrial kiln door"
+    },
+    {
+      "narration": "Waving away the residual heat, she reached inside and lifted out a porcelain vase that shimmered with deep, flashing copper crimson.",
+      "on_screen_text": "THE REDUCTION",
+      "duration_hint": 14.0,
+      "visual": "close-up of hands lifting a glossy red ceramic vase out from a dark kiln shelf under natural morning light"
+    },
+    {
+      "narration": "The studio manager walked over, stared at the rich metallic sheen, and asked how she managed the atmospheric shift.",
+      "on_screen_text": "THE QUESTION",
+      "duration_hint": 13.0,
+      "visual": "medium close-up of a person holding a glossy pottery piece with a neutral, calm smile"
+    },
+    {
+      "narration": "She placed the glowing piece on her own shelf and simply told him she trusted her own chemistry.",
+      "on_screen_text": "HER OWN FORMULA",
+      "duration_hint": 12.0,
+      "visual": "close-up of a ceramic vase being placed gently onto a clean wooden display shelf lined with linen fabric"
+    },
+    {
+      "narration": "Breakthroughs happen the moment you stop listening to the doubters. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 13.0,
+      "visual": "close-up of a small clay pottery bowl sitting beside a wooden modeling tool on a sunny workbench"
+    }
+  ]
+}

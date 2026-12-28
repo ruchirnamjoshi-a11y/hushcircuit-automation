@@ -1,0 +1,71 @@
+{
+  "id": "the-rooftop-apiary",
+  "title": "The Rooftop Apiary",
+  "description": "An urban gardener establishes a thriving honey harvest on an office building roof despite the property manager's constant resistance.",
+  "tags": [
+    "nature",
+    "bees",
+    "urban",
+    "gardening",
+    "resilience"
+  ],
+  "character_reference": "a woman with warm olive skin, wavy dark brown hair tied in a braid, wearing a white canvas beekeeping jacket and round protective glasses",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The property manager called her rooftop beehives a liability and demanded she clear the containers off the concrete ledge within forty-eight hours.",
+      "on_screen_text": "THE EVICTION NOTICE",
+      "duration_hint": 15.0,
+      "visual": "close-up of a gloved hand holding a clipboard with white paper on a windy outdoor rooftop"
+    },
+    {
+      "narration": "He argued that urban bees would disrupt the tenants and that insects simply couldn't thrive in the middle of a concrete downtown core.",
+      "on_screen_text": "THE EXCUSE",
+      "duration_hint": 14.0,
+      "visual": "medium shot of tall modern glass office buildings blurred in the background under an overcast grey sky"
+    },
+    {
+      "narration": "Instead of packing up her colonies, she pulled out city pollination data and a detailed botanical survey of the surrounding rooftop gardens.",
+      "on_screen_text": "THE RESEARCH",
+      "duration_hint": 14.0,
+      "visual": "close-up of hands flipping through a colorful binder filled with handwritten plant notes and insect diagrams"
+    },
+    {
+      "narration": "She proved that her hives were actually boosting the fruit yields of every community garden plot within a three-block radius.",
+      "on_screen_text": "THE IMPACT",
+      "duration_hint": 13.0,
+      "visual": "close-up of honeybees gathering pollen on vibrant purple lavender blossoms in a rooftop planter box"
+    },
+    {
+      "narration": "When the manager brought a city inspector to shut her down, she opened the top super box to reveal thousands of healthy, productive workers.",
+      "on_screen_text": "THE INSPECTION",
+      "duration_hint": 15.0,
+      "visual": "close-up of a wooden hive frame covered in golden honeycomb and active bees under bright sunlight"
+    },
+    {
+      "narration": "Using her smoker gently, she lifted a heavy frame dripping with pale amber honey and handed him a clean wooden tasting spoon.",
+      "on_screen_text": "THE TASTE OF SUCCESS",
+      "duration_hint": 15.0,
+      "visual": "close-up of a wooden honey dipper dripping thick, golden honey over a rustic wooden board"
+    },
+    {
+      "narration": "The inspector tasted the raw wildflower honey, smiled, and immediately signed off on her permanent rooftop permit.",
+      "on_screen_text": "THE PERMIT",
+      "duration_hint": 13.0,
+      "visual": "close-up of a metal hive tool resting on top of a painted white wooden bee box"
+    },
+    {
+      "narration": "The manager walked back down the stairwell without another word, leaving her to tend her bees in peace.",
+      "on_screen_text": "GROUNDED PEACE",
+      "duration_hint": 12.0,
+      "visual": "medium shot of a person standing calmly beside a white wooden beehive on a sunny urban rooftop"
+    },
+    {
+      "narration": "Create your own space to thrive, no matter where you are. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 13.0,
+      "visual": "close-up of a glass jar filled with golden honey sitting on a wooden table with soft morning light"
+    }
+  ]
+}

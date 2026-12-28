@@ -1,0 +1,71 @@
+{
+  "id": "stellar-coordinates",
+  "title": "Neon Pulse — Episode 102: Stellar Coordinates",
+  "description": "Kael decodes the holographic star map aboard the speeding mag-train only to realize the syndicate is tracking the signal.",
+  "tags": [
+    "action",
+    "scifi",
+    "superhero",
+    "cyberpunk",
+    "thriller"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 102,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The mag-train rockets through the subterranean dark, its engines humming a desperate tune. In the dimly lit compartment, the golden core projects a glowing star map into the stale air.",
+      "on_screen_text": "THE HOLOGRAPHIC MAP",
+      "duration_hint": 14.0,
+      "visual": "interior of a speeding futuristic train compartment, glowing golden holographic star map projecting from a small device, dim moody blue lighting casting shadows on metal walls, low angle medium shot"
+    },
+    {
+      "narration": "Kael tracks the floating constellations with his fingertips, watching the amber light pulse in time with his racing heartbeat. The coordinates point to a forgotten sector far beyond the desert borders.",
+      "on_screen_text": "UNKNOWN SECTOR",
+      "duration_hint": 14.0,
+      "visual": "close up of hands interacting with glowing floating holographic star charts, amber light illuminating focused facial features, dark metallic interior background, shallow depth of field"
+    },
+    {
+      "narration": "Suddenly, the smooth hum of the mag-train stutters into a harsh screech of grinding metal. Red warning lights flash violently along the cabin ceiling, shattering the quiet focus.",
+      "on_screen_text": "EMERGENCY BRAKES",
+      "duration_hint": 14.0,
+      "visual": "bright crimson emergency strobe lights flashing inside a dark metallic corridor, sparks flying from overhead conduits, dramatic high contrast lighting, wide angle action shot"
+    },
+    {
+      "narration": "He stumbles against the bulkhead as the heavy doors hiss open to reveal a boarding ramp. Syndicate drones hover in the gap, their weapon systems locked onto his position.",
+      "on_screen_text": "AMBUSH AT SPEED",
+      "duration_hint": 14.0,
+      "visual": "sleek autonomous combat drones hovering in an open train doorway, weapon barrels glowing with lethal red energy, smoke drifting through the wind, tense over the shoulder perspective"
+    },
+    {
+      "narration": "With no time to hesitate, Kael channels the dormant surge through his arms. The amber patterns on his jacket flare blindingly bright against the approaching threat.",
+      "on_screen_text": "SURGE OF POWER",
+      "duration_hint": 14.0,
+      "visual": "person standing defensively in a narrow corridor, glowing amber energy swirling around forearms and fists, intense backlighting casting a strong silhouette, dynamic motion blur"
+    },
+    {
+      "narration": "He unleashes a devastating shockwave of kinetic force right down the carriage aisle. The blast shatters the drones into a storm of glowing metallic shrapnel.",
+      "on_screen_text": "KINETIC BLAST",
+      "duration_hint": 13.0,
+      "visual": "explosive wave of amber energy bursting forward through a narrow metallic tunnel, debris and sparks flying outward in slow motion, dramatic wide shot capturing the raw destructive force"
+    },
+    {
+      "narration": "As the smoke clears, the train surges back up toward the surface into an uncharted valley. A massive orbital station hangs silently in the night sky above.",
+      "on_screen_text": "THE ORBITAL TOWER",
+      "duration_hint": 14.0,
+      "visual": "view through a shattered window looking out at a colossal futuristic orbital station hovering above rugged dark mountains under a starry night sky, epic wide angle landscape view"
+    },
+    {
+      "narration": "The core pulses erratically, confirming the coordinates match the station's security grid. The real hunt is only just beginning.",
+      "on_screen_text": "THE REAL HUNT",
+      "duration_hint": 12.0,
+      "visual": "extreme close up of a glowing data artifact pulsing with warm amber light on a dark metal table, moody atmospheric lighting, shallow focus with blurred background"
+    },
+    {
+      "narration": "Follow along to see where the star map leads next.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.0,
+      "visual": "minimalist dark cinematic end screen with subtle amber glowing geometric particle effects floating slowly in a deep void, centered composition"
+    }
+  ]
+}

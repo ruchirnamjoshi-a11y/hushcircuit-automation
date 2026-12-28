@@ -1,0 +1,65 @@
+{
+  "id": "the-attic-projector",
+  "title": "The Attic Projector",
+  "description": "A grieving widower finds forgotten home movies in his attic and learns how to cherish memories without living in the past.",
+  "tags": [
+    "grief",
+    "memory",
+    "family",
+    "healing",
+    "acceptance"
+  ],
+  "character_reference": "an older man with deeply lined cheeks and white hair, wearing a loose navy blue sweater over a collared shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "For three years, David kept the upstairs attic locked, unable to face the boxes of his late wife's life.",
+      "on_screen_text": "LOCKED ATTIC",
+      "duration_hint": 5.0,
+      "visual": "medium shot of an older man holding an old brass key in front of a dark wooden door under dim hallway light"
+    },
+    {
+      "narration": "When a water leak forced his hand, he finally turned the brass key and stepped into the dust.",
+      "on_screen_text": "THE BRASS KEY",
+      "duration_hint": 5.0,
+      "visual": "close-up of a hand inserting an old brass key into a stubborn lock and turning it firmly"
+    },
+    {
+      "narration": "Buried beneath winter coats, he found a dusty 8mm film projector and a stack of small silver tins.",
+      "on_screen_text": "SILVER TINS",
+      "duration_hint": 5.0,
+      "visual": "close-up of hands brushing dust off a metal film reel canister in a sunlit dusty attic room"
+    },
+    {
+      "narration": "Setting up the squeaky machine against a bare white wall felt like conjuring ghosts from the air.",
+      "on_screen_text": "THE PROJECTOR",
+      "duration_hint": 5.0,
+      "visual": "close-up of film threading through the metal gears of a vintage projector with warm light bouncing off the reels"
+    },
+    {
+      "narration": "Moving images of laughter, summer beaches, and young faces flickered alive across the darkened room.",
+      "on_screen_text": "MOVING LIGHT",
+      "duration_hint": 5.0,
+      "visual": "medium shot of the older man sitting in a dark room watching flickering light cast shadows on a white wall"
+    },
+    {
+      "narration": "Tears fell, not from bitter sorrow, but from the sudden, overwhelming gratitude for having loved so deeply.",
+      "on_screen_text": "GRATEFUL TEARS",
+      "duration_hint": 5.0,
+      "visual": "close-up of a tear glistening on the man's cheek while a warm, nostalgic light illuminates his face"
+    },
+    {
+      "narration": "He realized that memories were not anchors holding him down, but lanterns lighting his way forward.",
+      "on_screen_text": "LANTERNS AHEAD",
+      "duration_hint": 5.0,
+      "visual": "medium shot of the man smiling softly while holding an old film reel in his lap under soft lamp light"
+    },
+    {
+      "narration": "Follow along for more tender stories about love, loss, and carrying memories forward.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "close-up of the older man looking warmly and peacefully into the camera lens"
+    }
+  ]
+}

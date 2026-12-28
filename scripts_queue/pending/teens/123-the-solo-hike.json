@@ -1,0 +1,65 @@
+{
+  "id": "the-solo-hike",
+  "title": "The Solo Hike",
+  "description": "A nervous hiker tackles a challenging mountain trail alone and discovers inner resilience.",
+  "tags": [
+    "hiking",
+    "nature",
+    "anxiety",
+    "adventure",
+    "growth"
+  ],
+  "character_reference": "a young woman with a long auburn braid wearing a teal windbreaker and a dusty grey daypack",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Do you ever feel completely out of your depth the second you try something entirely by yourself?",
+      "on_screen_text": "TOTAL DOUBT",
+      "duration_hint": 4.5,
+      "visual": "wide shot of a steep, rocky mountain trail winding up through dense pine trees under an overcast gray sky"
+    },
+    {
+      "narration": "Standing at the trailhead, my phone battery dying was the least of my sudden panic attacks.",
+      "on_screen_text": "THE STARTING LINE",
+      "duration_hint": 4.5,
+      "visual": "close-up of hiking boots standing on a wooden trail marker post with an arrow pointing upward into the fog"
+    },
+    {
+      "narration": "Every rustle in the brush made me want to turn right back around to the safety of my car.",
+      "on_screen_text": "WANTING TO QUIT",
+      "duration_hint": 4.5,
+      "visual": "medium shot of a hiker pausing to catch her breath while looking anxiously into a dark thicket of ferns"
+    },
+    {
+      "narration": "I forced myself to take it one single switchback at a time, focusing purely on my rhythmic breathing.",
+      "on_screen_text": "ONE STEP AT A TIME",
+      "duration_hint": 4.5,
+      "visual": "close-up of trekking poles planting firmly into gravel and pine needles on an incline path"
+    },
+    {
+      "narration": "An hour in, the trees cleared away and the vast valley opened up below in golden morning sunlight.",
+      "on_screen_text": "THE BREAKTHROUGH",
+      "duration_hint": 4.5,
+      "visual": "wide scenic view of mountain ridges stretching into the horizon with morning mist rolling through green valleys"
+    },
+    {
+      "narration": "My legs were shaking, but the panoramic view made every steep, scary step completely worth it.",
+      "on_screen_text": "STANDING TALL",
+      "duration_hint": 4.5,
+      "visual": "medium shot of the hiker standing on a high rocky summit with arms slightly outstretched, smiling toward the horizon"
+    },
+    {
+      "narration": "The hardest part of any journey is just convincing yourself that you are capable of finishing.",
+      "on_screen_text": "CAPABLE",
+      "duration_hint": 4.0,
+      "visual": "close-up of water splashing from a reusable metal bottle against the backdrop of bright mountain peaks"
+    },
+    {
+      "narration": "Hit subscribe for daily stories about finding your inner strength when things get tough.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.0,
+      "visual": "close-up of a hand packing a trail map into a side pocket of a rugged canvas backpack"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "drifting-echoes",
+  "title": "Neon Pulse — Episode 106: Drifting Echoes",
+  "description": "Kael drifts through the void in a damaged escape pod only to detect a matching amber frequency echoing from a nearby derelict hull.",
+  "tags": [
+    "scifi",
+    "action",
+    "hero",
+    "suspense",
+    "animation"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 106,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Silence suffocates the small escape pod as it tumbles endlessly through the cold vacuum of deep space. Sparks flicker across the shattered dashboard, illuminating a face etched with exhaustion and unyielding resolve.",
+      "on_screen_text": "THE COLD VOID",
+      "duration_hint": 14.0,
+      "visual": "interior of a dark metal escape pod cabin, shattered instrument panels glowing with faint orange warning lights, close-up on a tense face illuminated by a small head-up display, cinematic, moody lighting"
+    },
+    {
+      "narration": "A sudden piercing alarm shatters the quiet, flashing a jagged amber signature across the cracked navigational screen. Someone else survived the detonation, and their trajectory is intersecting directly with mine.",
+      "on_screen_text": "AN UNKNOWN SIGNAL",
+      "duration_hint": 13.5,
+      "visual": "blinking amber radar screen in a cramped cockpit, extreme close-up of anxious eyes reflecting flashing interface lights, sparks drifting in zero gravity, dramatic cinematic perspective"
+    },
+    {
+      "narration": "The automated docking clamps lock onto a massive, derelict freighter drifting silently in the shadows of an ice ring. I step through the airlock breach, weapon drawn, entering a tomb of twisted steel.",
+      "on_screen_text": "THE DERELICT HULL",
+      "duration_hint": 13.5,
+      "visual": "dark industrial airlock corridor of an abandoned spaceship, heavy steel doors partially forced open, dust floating in zero gravity illuminated by a single handheld beam, wide angle shot"
+    },
+    {
+      "narration": "Footsteps echo from the upper catwalks, defying the dead silence of the abandoned vessel. That unmistakable pulse of energy reverberates through the deck plating beneath my boots, warning me I am not alone.",
+      "on_screen_text": "ECHOES IN THE DARK",
+      "duration_hint": 14.3,
+      "visual": "looking up a towering, rusted multi-level industrial shaft inside a dead freighter, faint orange circuit traces pulsing far above in the shadows, tense low-angle perspective"
+    },
+    {
+      "narration": "I round a rusted corner and stop dead in my tracks as the amber glow illuminates a terminal screen. The cloning logs are open, and every single entry points to a terrifying, planetary network.",
+      "on_screen_text": "THE CLONE NETWORK",
+      "duration_hint": 13.9,
+      "visual": "lit console screen casting an orange hue over a tense expression in a dark chamber, glowing digital blueprints floating in the air, moody atmosphere, cinematic framing"
+    },
+    {
+      "narration": "Before I can process the data, a familiar voice cuts through the static of my comms. My double steps out from the shadows, weapon raised, smiling with the exact same arrogance I despise in myself.",
+      "on_screen_text": "FACE TO FACE",
+      "duration_hint": 14.8,
+      "visual": "dark industrial corridor, silhouette emerging from thick steam vents into a bright amber beam, holding a heavy energy pistol, aggressive posture, cinematic action shot"
+    },
+    {
+      "narration": "There is nowhere left to run across these dead stars, and this rivalry must finally end. As our powers flare to life simultaneously, the entire superstructure trembles beneath our feet.",
+      "on_screen_text": "THE FINAL STAND",
+      "duration_hint": 13.5,
+      "visual": "two figures standing thirty feet apart in a massive zero-gravity cargo bay, hands glowing with intense amber fire, metallic debris floating around them, dramatic low-angle shot"
+    },
+    {
+      "narration": "Follow along for the next chapter of this original hero saga as the battle for survival continues.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.5,
+      "visual": "close-up of an intense gaze looking directly forward, hands crackling with bright amber energy against a dark, smokey interstellar background, epic cinematic portrait"
+    }
+  ]
+}

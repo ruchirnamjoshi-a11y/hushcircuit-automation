@@ -1,0 +1,65 @@
+{
+  "id": "the-vinyl-crate",
+  "title": "The Vinyl Crate",
+  "description": "A young music lover digs through dusty record bins and finds a forgotten vintage gem.",
+  "tags": [
+    "music",
+    "vinyl",
+    "vintage",
+    "discovery",
+    "hobby"
+  ],
+  "character_reference": "a young woman with short platinum blonde hair wearing a vintage leather jacket and a striped thrift store t-shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Do you ever spend hours flipping through dusty thrift store bins hoping to find a hidden treasure?",
+      "on_screen_text": "CRATE DIGGING",
+      "duration_hint": 4.5,
+      "visual": "close-up of hands rapidly flipping through cardboard sleeves of old vinyl records in a dim, cozy record shop"
+    },
+    {
+      "narration": "My fingers were covered in decades of grey dust, and my back was aching from squatting down.",
+      "on_screen_text": "DUSTY FINDS",
+      "duration_hint": 4.5,
+      "visual": "medium shot of a record collector rubbing her sore lower back while looking down at rows of cardboard crates"
+    },
+    {
+      "narration": "Most of the crates were filled with scratched-up holiday albums and dusty easy-listening compilations.",
+      "on_screen_text": "NOTHING GOOD",
+      "duration_hint": 4.5,
+      "visual": "close-up of worn cardboard record jackets with faded vintage typography and yellowed paper sleeves"
+    },
+    {
+      "narration": "Then I pulled out a plain sleeve tucked quietly near the very back corner of the bottom crate.",
+      "on_screen_text": "THE HIDDEN GEM",
+      "duration_hint": 4.5,
+      "visual": "close-up of a hand pulling a plain white paper record sleeve out from between two heavy cardboard cases"
+    },
+    {
+      "narration": "It was a rare independent 1970s soul record with a handwritten tracklist on the back cover.",
+      "on_screen_text": "RARE FIND",
+      "duration_hint": 4.5,
+      "visual": "close-up of fingers tracing handwritten black ink notes on the back of an aged cardboard record jacket"
+    },
+    {
+      "narration": "Putting it on the turntable at home and hearing that warm, crackling intro made the hunt worth it.",
+      "on_screen_text": "WARM CRACKLE",
+      "duration_hint": 4.5,
+      "visual": "close-up of a spinning black vinyl record on a wooden turntable with a silver needle resting gently in the groove"
+    },
+    {
+      "narration": "The best discoveries are always the ones you weren't actually expecting to stumble across.",
+      "on_screen_text": "THE SURPRISE",
+      "duration_hint": 4.5,
+      "visual": "wide cozy shot of a record player resting on a mid-century wooden cabinet with warm lamp light glowing beside it"
+    },
+    {
+      "narration": "Hit subscribe for daily stories about finding beauty in unexpected places.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.0,
+      "visual": "close-up of a hand placing a protective outer plastic sleeve over a vintage record cover"
+    }
+  ]
+}

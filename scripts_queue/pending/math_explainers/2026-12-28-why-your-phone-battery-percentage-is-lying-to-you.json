@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-28-why-your-phone-battery-percentage-is-lying-to-you",
+  "title": "Why Your Phone Battery Percentage Is Lying to You",
+  "description": "Discover why your phone battery percentage is actually a clever mathematical trick. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Watch your phone battery sit at one hundred percent.",
+      "kind": "host",
+      "visual": "holding a smartphone and tapping the screen with a bored expression"
+    },
+    {
+      "narration": "It stays there for hours.",
+      "kind": "scene",
+      "visual": "a desk with a smartphone resting under a ticking wall clock"
+    },
+    {
+      "narration": "Then you drop to one percent.",
+      "kind": "card",
+      "text": "1%"
+    },
+    {
+      "narration": "And that single percent lasts forever.",
+      "kind": "host",
+      "visual": "pointing at the phone with wide eyes in disbelief"
+    },
+    {
+      "narration": "Why does the battery percentage lie?",
+      "kind": "host",
+      "visual": "shrugging with palms up and a questioning smile"
+    },
+    {
+      "narration": "It is not a linear measurement at all.",
+      "kind": "scene",
+      "visual": "a graph paper notebook with a crooked curved line drawn across it"
+    },
+    {
+      "narration": "Engineers program a curve on purpose.",
+      "kind": "host",
+      "visual": "holding a pencil and sketching a curved line in the air"
+    },
+    {
+      "narration": "One hundred percent holds extra physical charge.",
+      "kind": "card",
+      "text": "EXTRA\nCHARGE"
+    },
+    {
+      "narration": "That stops you from panicking too soon.",
+      "kind": "host",
+      "visual": "wiping sweat from his forehead with a relieved sigh"
+    },
+    {
+      "narration": "And one percent is stretched using math.",
+      "kind": "scene",
+      "visual": "a small toy phone attached to a rubber band being pulled very far"
+    },
+    {
+      "narration": "They map voltage drop to hide the truth.",
+      "kind": "card",
+      "text": "VOLTAGE\nDROP"
+    },
+    {
+      "narration": "But here is the weird part.",
+      "kind": "host",
+      "visual": "leaning in close to the camera with a mischievous grin"
+    },
+    {
+      "narration": "A true linear battery would betray you instantly.",
+      "kind": "scene",
+      "visual": "a cartoon battery running fast across a wooden floor and tripping over"
+    },
+    {
+      "narration": "Open a big game and voltage crashes.",
+      "kind": "host",
+      "visual": "tapping a smartphone screen frantically with both thumbs"
+    },
+    {
+      "narration": "Your phone would shut down with zero warning.",
+      "kind": "scene",
+      "visual": "a television screen suddenly turning completely black with a loud pop"
+    },
+    {
+      "narration": "So the lie keeps your phone on.",
+      "kind": "host",
+      "visual": "smiling and holding up a smartphone with a green battery icon"
+    },
+    {
+      "narration": "You are trusting a tiny mathematical fiction.",
+      "kind": "scene",
+      "visual": "a tiny fairy wearing glasses sitting on top of a smartphone battery"
+    },
+    {
+      "narration": "Every single time you check your battery.",
+      "kind": "host",
+      "visual": "nodding slowly while looking directly at the viewer"
+    }
+  ],
+  "tags": [
+    "math",
+    "phones",
+    "battery",
+    "science",
+    "software",
+    "engineers",
+    "technology",
+    "funbymath"
+  ]
+}

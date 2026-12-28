@@ -1,0 +1,65 @@
+{
+  "id": "the-night-shift-press",
+  "title": "The Night Shift Press",
+  "description": "A veteran printing press operator runs the final newspaper edition before the facility transitions to digital-only.",
+  "tags": [
+    "journalism",
+    "tradition",
+    "industry change",
+    "nostalgia",
+    "craftsmanship"
+  ],
+  "character_reference": "a grizzled man in his late fifties with smudges of black ink on his forehead, wearing a heavy canvas work jacket",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "For thirty-five years, Frank fed mountains of newsprint into the roaring belly of the massive rotary press.",
+      "on_screen_text": "THE ROARING PRESS",
+      "duration_hint": 5.0,
+      "visual": "wide shot of a massive industrial printing press machinery filling a cavernous factory hall with warm lighting"
+    },
+    {
+      "narration": "Tonight's edition was different; the screens had finally won, and this was the very last ink run.",
+      "on_screen_text": "THE LAST RUN",
+      "duration_hint": 5.0,
+      "visual": "close-up of a man's fingers covered in black ink checking a metal printing plate on a heavy machine"
+    },
+    {
+      "narration": "The noise was deafening, a rhythmic thunder that had served as the heartbeat of his entire adult life.",
+      "on_screen_text": "RHYTHMIC THUNDER",
+      "duration_hint": 5.0,
+      "visual": "medium shot of the operator shouting slightly over machinery noise while watching paper roll through rollers"
+    },
+    {
+      "narration": "He caught a fresh, warm copy straight off the folder, smelling the sharp scent of fresh ink and paper.",
+      "on_screen_text": "FRESH INK",
+      "duration_hint": 5.0,
+      "visual": "close-up of hands catching a freshly printed newspaper sheet rolling off a metal conveyor belt"
+    },
+    {
+      "narration": "When the massive motors finally powered down, the sudden silence in the hall felt heavy and profound.",
+      "on_screen_text": "THE SILENCE",
+      "duration_hint": 5.0,
+      "visual": "medium shot of the operator standing still as giant industrial belts slowly come to a complete stop"
+    },
+    {
+      "narration": "He washed the thick black ink from his hands, knowing the stories would continue in new ways.",
+      "on_screen_text": "WASHING THE INK",
+      "duration_hint": 5.0,
+      "visual": "close-up of water swirling down a metal sink drain carrying dark streaks of printer's ink"
+    },
+    {
+      "narration": "Progress marches on, but the dedication we pour into our life's work is never truly lost.",
+      "on_screen_text": "TRUE DEDICATION",
+      "duration_hint": 5.0,
+      "visual": "medium shot of the man walking toward heavy exit doors into the cool blue light of dawn"
+    },
+    {
+      "narration": "Follow along for more reflections on changing times and enduring human craft.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "close-up of the ink-smudged man smiling warmly toward the camera in early morning light"
+    }
+  ]
+}

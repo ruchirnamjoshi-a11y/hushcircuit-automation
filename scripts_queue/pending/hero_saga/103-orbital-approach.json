@@ -1,0 +1,71 @@
+{
+  "id": "orbital-approach",
+  "title": "Neon Pulse — Episode 103: Orbital Approach",
+  "description": "Kael breaches the hidden orbital station using the golden data core's star map, only to activate a deadly defensive grid and confront a looming new threat.",
+  "tags": [
+    "action",
+    "sci-fi",
+    "hero",
+    "original",
+    "suspense"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 103,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The magnetic docking clamp locks into place with a deafening groan. Debris from the shattered drone fleet drifts silently against the viewport of the airlock.",
+      "on_screen_text": "DOCKING CLAMP ENGAGED",
+      "duration_hint": 10.0,
+      "visual": "interior of a cramped spaceship airlock looking out through a circular reinforced glass window at distant swirling nebula and floating metallic debris, high contrast cinematic lighting"
+    },
+    {
+      "narration": "Stepping out onto the rusted metal grating, the golden data core hums intensely in my palm. Its holographic map projects a glowing pathway deep into the darkened station.",
+      "on_screen_text": "THE HIDDEN PATH",
+      "duration_hint": 11.5,
+      "visual": "gloved hand holding a glowing golden geometric artifact casting warm light upward onto a face in shadow, standing on an industrial catwalk inside a cavernous abandoned space station"
+    },
+    {
+      "narration": "Warning klaxons suddenly pierce the silence as red emergency lights flood the corridor. The syndicate automated defense grid has just locked onto my exact bio-signature.",
+      "on_screen_text": "RED ALERT",
+      "duration_hint": 11.0,
+      "visual": "dim industrial hallway strobing with harsh crimson emergency lights, sparks flying from an overhead electrical conduit, low angle shot looking down a long metallic corridor"
+    },
+    {
+      "narration": "Turrets emerge from the ceiling panels, tracking my movement with lethal precision. I leap behind a heavy steel bulkhead just as plasma fire scorches the floor.",
+      "on_screen_text": "EVASIVE MANEUVERS",
+      "duration_hint": 11.5,
+      "visual": "dynamic action shot of a man diving sideways behind a thick steel pillar while glowing blue energy blasts explode against the metal floor creating bright sparks and smoke"
+    },
+    {
+      "narration": "Channeling the pulsing energy through my sleeves, I unleash a blinding shockwave of amber light. The automated turrets shatter into a thousand useless metallic fragments.",
+      "on_screen_text": "ENERGY SURGE",
+      "duration_hint": 11.5,
+      "visual": "close up of arms outstretched with bright amber electrical arcs bursting from the sleeves, shockwave ripple distorting the air in a dark industrial interior"
+    },
+    {
+      "narration": "Smoke clears to reveal the central terminal at the end of the hall. The star map pulses in sync with the console, unlocking a massive blast door ahead.",
+      "on_screen_text": "THE CENTRAL VAULT",
+      "duration_hint": 11.5,
+      "visual": "heavy circular vault door slowly splitting open with internal blue lights glowing from the crack, wisps of white smoke drifting across the metallic floor"
+    },
+    {
+      "narration": "Stepping through the threshold, the air grows freezing cold and heavy with static. A towering figure shrouded in shadows stands waiting by the core console.",
+      "on_screen_text": "UNWELCOME GUEST",
+      "duration_hint": 11.0,
+      "visual": "silhouette of a massive armored figure standing beside a glowing holographic terminal inside a vast circular observatory room overlooking a distant planet"
+    },
+    {
+      "narration": "The stranger turns slowly, revealing eyes that burn with the exact same amber luminescence as my own jacket. The true architect of the syndicate steps out of the dark.",
+      "on_screen_text": "THE MIRROR",
+      "duration_hint": 12.0,
+      "visual": "close up profile of a tense face lit by dual glowing amber light sources reflecting in widened eyes, dramatic shadows, shallow depth of field"
+    },
+    {
+      "narration": "Follow along for more chapters of the Neon Pulse saga as the ultimate confrontation begins.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 8.0,
+      "visual": "minimalist dark sci-fi interface design with glowing amber accents and subtle particle effects floating in a dark vertical composition"
+    }
+  ]
+}

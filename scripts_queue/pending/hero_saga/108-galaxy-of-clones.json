@@ -1,0 +1,65 @@
+{
+  "id": "galaxy-of-clones",
+  "title": "Neon Pulse — Episode 108: Galaxy Of Clones",
+  "description": "Kael tracks coordinates to a hidden cloning facility and uncovers a massive interstellar threat.",
+  "tags": [
+    "scifi",
+    "action",
+    "hero",
+    "clone",
+    "space"
+  ],
+  "character_reference": "a tall, lean man with messy dark hair, wearing a worn charcoal-grey tactical jacket with glowing amber circuitry patterns running down his sleeves",
+  "episode_number": 108,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The navigation console glows brightly in the dark cockpit, painting the walls with starlight. Coordinate after coordinate fills the display, revealing a massive web of hidden cloning facilities spanning the entire galaxy.",
+      "on_screen_text": "THE WEBPAGE OF STARS",
+      "duration_hint": 14.0,
+      "visual": "close-up of glowing holographic navigation map illuminating dark control room with floating star charts and green coordinate grids filling wide curved monitors"
+    },
+    {
+      "narration": "Kael taps the primary target on the glowing map. It sits deep within an asteroid belt orbiting a dying star.",
+      "on_screen_text": "TARGET LOCKED",
+      "duration_hint": 9.0,
+      "visual": "medium shot pointing finger toward glowing amber holographic interface casting warm light across cockpit dashboard during intense deep space mission"
+    },
+    {
+      "narration": "He engages the hyperdrive engines as the freighter shudders violently. Streaks of blue light warp through the viewport, accelerating into the deep void.",
+      "on_screen_text": "HYPERDRIVE ENGAGED",
+      "duration_hint": 11.0,
+      "visual": "interior cockpit view showing pilot bracing against shaking console while bright blue light streaks past front windshield creating intense sense of speed"
+    },
+    {
+      "narration": "Emerging from warp, the massive clandestine facility looms ahead like a rusted metal crescent. Silent and heavily shielded, it hides countless horrors within.",
+      "on_screen_text": "THE HIDDEN STATION",
+      "duration_hint": 11.0,
+      "visual": "wide exterior view from cockpit window revealing gigantic rusted metallic space station shaped like jagged crescent floating against backdrop of distant nebula"
+    },
+    {
+      "narration": "Kael breaches the rusted airlock with a pulsed plasma charge. Sparks cascade onto the grated metallic floor as heavy automated doors slide open.",
+      "on_screen_text": "FORCED ENTRY",
+      "duration_hint": 11.0,
+      "visual": "low angle shot of heavy metal door sparking violently after cutting charge explosion with bright orange sparks showering down onto dark grated floor"
+    },
+    {
+      "narration": "Stepping inside the cavernous chamber, rows upon rows of suspension pods stretch into darkness. Inside each pod, identical bodies float silently in amniotic fluid.",
+      "on_screen_text": "ENDLESS ROWS",
+      "duration_hint": 12.0,
+      "visual": "wide interior view down massive dark industrial corridor lined with glowing vertical glass incubation pods containing shadowy silhouettes floating in liquid"
+    },
+    {
+      "narration": "A sudden alarm echoes through the silent facility as red emergency lights begin to flash. The automated defenses have detected his intrusion.",
+      "on_screen_text": "RED ALERT",
+      "duration_hint": 10.0,
+      "visual": "close-up of flashing red warning strobe lights mounted on industrial steel wall casting harsh crimson shadows across metallic hallways"
+    },
+    {
+      "narration": "Kael draws his weapon as dozens of armed security drones drop from the ceiling overhead. Follow along for more of this ongoing saga.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 11.0,
+      "visual": "medium action shot aiming sidearm upward toward dark industrial ceiling while mechanical spider drones descend rapidly on thin glowing cables"
+    }
+  ]
+}

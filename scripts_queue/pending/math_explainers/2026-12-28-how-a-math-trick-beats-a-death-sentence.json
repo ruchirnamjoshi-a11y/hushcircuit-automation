@@ -1,0 +1,136 @@
+{
+  "id": "2026-12-28-how-a-math-trick-beats-a-death-sentence",
+  "title": "How a math trick beats a death sentence",
+  "description": "One hundred prisoners face a brutal game of chance, until graph theory steps in to save them. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "One hundred prisoners walk into a room.",
+      "kind": "scene",
+      "visual": "One hundred identical stick figure prisoners stand inside a stark concrete room."
+    },
+    {
+      "narration": "Each person gets a hidden number.",
+      "kind": "host",
+      "visual": "The blue-haired host holding up a blank wooden box with a puzzled expression."
+    },
+    {
+      "narration": "They must find their own number inside fifty boxes.",
+      "kind": "host",
+      "visual": "The host pointing frantically at fifty small closed cardboard boxes stacked on a table."
+    },
+    {
+      "narration": "If every single one guesses right, they all live.",
+      "kind": "scene",
+      "visual": "All one hundred prisoners cheer together with big smiling faces under bright lights."
+    },
+    {
+      "narration": "If even one person fails, everybody dies.",
+      "kind": "scene",
+      "visual": "The entire room of prisoners drops their heads in sudden despair."
+    },
+    {
+      "narration": "What are their odds if everyone just guesses randomly?",
+      "kind": "host",
+      "visual": "The host scratching their chin with a questioning look on a plain white background."
+    },
+    {
+      "narration": "Zero.",
+      "kind": "card",
+      "visual": "A large handwritten zero percent drawn on a card.",
+      "text": "0 %"
+    },
+    {
+      "narration": "The odds are practically nothing.",
+      "kind": "host",
+      "visual": "The host shrugging defensively with empty hands."
+    },
+    {
+      "narration": "Independent guesses multiply against you.",
+      "kind": "card",
+      "visual": "A fraction multiplied over and over on a card.",
+      "text": "0.5 ^ 100"
+    },
+    {
+      "narration": "One half multiplied one hundred times vanishes into thin air.",
+      "kind": "host",
+      "visual": "The host blowing away tiny dust particles that represent fading numbers."
+    },
+    {
+      "narration": "So they are completely doomed.",
+      "kind": "scene",
+      "visual": "A solitary prisoner sits alone on a stool in a dark corner."
+    },
+    {
+      "narration": "But here is the weird part.",
+      "kind": "host",
+      "visual": "The host leaning in close to the camera with wide wide eyes."
+    },
+    {
+      "narration": "They can jump their survival odds to over thirty percent.",
+      "kind": "card",
+      "visual": "A bold thirty-one percent written on a card.",
+      "text": "31 %"
+    },
+    {
+      "narration": "How?",
+      "kind": "host",
+      "visual": "The host throwing their arms up in total disbelief."
+    },
+    {
+      "narration": "By following a cycle strategy.",
+      "kind": "scene",
+      "visual": "Arrows drawn in a circle connecting a row of random boxes together on a chalkboard."
+    },
+    {
+      "narration": "You open the box matching your own number first.",
+      "kind": "scene",
+      "visual": "A prisoner opening a box that has a matching tag attached to the lid."
+    },
+    {
+      "narration": "Then you follow the trail inside to the next box.",
+      "kind": "scene",
+      "visual": "A glowing red line loops from the inside of an open box to another closed box."
+    },
+    {
+      "narration": "Instead of independent guesses, your fates are linked together.",
+      "kind": "scene",
+      "visual": "A chain made of metal links connects multiple prisoner figures in a row."
+    },
+    {
+      "narration": "Either all loops are small, or someone hits a giant loop.",
+      "kind": "pie",
+      "visual": "A pie chart showing a third of the circle colored in bright red.",
+      "slices": 3
+    },
+    {
+      "narration": "And that single loop changes everything.",
+      "kind": "host",
+      "visual": "The host snapping their fingers with a triumphant grin."
+    },
+    {
+      "narration": "Graph theory just beat basic multiplication.",
+      "kind": "scene",
+      "visual": "A complex network of connected dots crushes a simple multiplication symbol under its weight."
+    },
+    {
+      "narration": "Math saves them.",
+      "kind": "scene",
+      "visual": "All one hundred prisoners walking out the front doors into bright sunlight."
+    },
+    {
+      "narration": "Even when the odds say walk away.",
+      "kind": "host",
+      "visual": "The host waving goodbye with a warm smile on a white background."
+    }
+  ],
+  "tags": [
+    "math puzzle",
+    "probability",
+    "hundred prisoners",
+    "graph theory",
+    "logic puzzle",
+    "fun by math",
+    "brain teaser",
+    "math trick"
+  ]
+}

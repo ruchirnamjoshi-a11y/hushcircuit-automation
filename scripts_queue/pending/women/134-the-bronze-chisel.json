@@ -1,0 +1,71 @@
+{
+  "id": "the-bronze-chisel",
+  "title": "The Bronze Chisel",
+  "description": "A metal sculptor refuses to let a gallery owner dictate the scale and subject of her monumental foundry pieces.",
+  "tags": [
+    "sculpture",
+    "metalwork",
+    "art",
+    "boundaries",
+    "autonomy"
+  ],
+  "character_reference": "a woman with muscular arms, short platinum blonde hair, wearing a heavy leather welding apron and protective safety goggles pushed up on her forehead",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "The gallery director told her massive bronze sculptures were too aggressive for his collectors and demanded she craft smaller, decorative tabletop pieces instead.",
+      "on_screen_text": "THE DEMAND",
+      "duration_hint": 16.0,
+      "visual": "medium shot of a person standing inside a dark industrial foundry workshop with sparks flying in the background"
+    },
+    {
+      "narration": "He assumed she would compromise her artistic vision just to secure her first major gallery exhibition.",
+      "on_screen_text": "THE ASSUMPTION",
+      "duration_hint": 11.0,
+      "visual": "close-up of a heavy metal welding torch casting bright blue light across dark steel rods"
+    },
+    {
+      "narration": "Instead of scaling down her work, she fired up the foundry furnace and began pouring an even larger, more ambitious six-foot bronze casting.",
+      "on_screen_text": "THE ESCALATION",
+      "duration_hint": 14.0,
+      "visual": "close-up of molten orange metal glowing brightly as it flows from a clay crucible into a sand mold"
+    },
+    {
+      "narration": "She spent weeks grinding the welded seams and polishing the raw metal until the towering sculpture caught every ray of studio light.",
+      "on_screen_text": "THE POLISH",
+      "duration_hint": 13.0,
+      "visual": "close-up of an angle grinder sending a fan of golden sparks flying against a dark metallic surface"
+    },
+    {
+      "narration": "When the director arrived to inspect the compromise pieces, he found her monumental sculpture dominating the center of the floor.",
+      "on_screen_text": "THE EXHIBIT",
+      "duration_hint": 13.0,
+      "visual": "wide shot of a towering abstract bronze sculpture standing in the center of a spacious industrial loft with large windows"
+    },
+    {
+      "narration": "He stammered that no collector would ever buy a piece of that scale for a private home.",
+      "on_screen_text": "THE PUSHBACK",
+      "duration_hint": 11.0,
+      "visual": "medium close-up of a person wiping soot from their forehead with a calm, unimpressed expression"
+    },
+    {
+      "narration": "She handed him her phone, which already displayed three acquisition offers from independent museum curators who loved the bold vision.",
+      "on_screen_text": "THE OFFERS",
+      "duration_hint": 14.0,
+      "visual": "close-up of hands holding a smartphone displaying bright email notifications against a dark workshop backdrop"
+    },
+    {
+      "narration": "The director stared at the screen in silence, realizing he had lost an artist who didn't need his permission to succeed.",
+      "on_screen_text": "HER OWN TERMS",
+      "duration_hint": 13.0,
+      "visual": "close-up of a polished bronze metal texture catching warm sunlight from a nearby window"
+    },
+    {
+      "narration": "Never shrink your dreams to fit someone else's gallery. Follow along for more stories of self-worth.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 13.0,
+      "visual": "close-up of a heavy bronze sculptor's hammer resting on a sturdy workbench next to iron clamps"
+    }
+  ]
+}

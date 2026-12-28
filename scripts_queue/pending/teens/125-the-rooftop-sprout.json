@@ -1,0 +1,65 @@
+{
+  "id": "the-rooftop-sprout",
+  "title": "The Rooftop Sprout",
+  "description": "An urban gardener struggles to keep delicate seedlings alive on a windy concrete balcony.",
+  "tags": [
+    "gardening",
+    "plants",
+    "patience",
+    "urban",
+    "hobby"
+  ],
+  "character_reference": "a young woman with curly black hair tied up in a messy bun, wearing a dirt-smudged denim apron over a striped shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Have you ever tried growing something from seed only to watch the wind knock them all over?",
+      "on_screen_text": "WINDY BALCONY",
+      "duration_hint": 4.5,
+      "visual": "close-up of frail green tomato seedlings shivering violently inside plastic containers on a gray concrete ledge"
+    },
+    {
+      "narration": "Living on the sixth floor of a concrete building meant brutal gusts and zero sheltered ground space.",
+      "on_screen_text": "CONCRETE JUNGLE",
+      "duration_hint": 4.5,
+      "visual": "wide shot of a sparse city balcony surrounded by towering brick apartment buildings under a hazy afternoon sky"
+    },
+    {
+      "narration": "My first batch of delicate basil sprouts withered away in two days because I underestimated the heat.",
+      "on_screen_text": "FIRST FAILURE",
+      "duration_hint": 4.5,
+      "visual": "close-up of drooping, dried-up brown stems resting inside cracked dry potting soil"
+    },
+    {
+      "narration": "Instead of giving up, I built a makeshift wooden windbreak out of salvaged crates and chicken wire.",
+      "on_screen_text": "THE FIX",
+      "duration_hint": 4.5,
+      "visual": "medium shot of gardener hammering a small wooden slat into place on a DIY greenhouse box with focused determination"
+    },
+    {
+      "narration": "I tucked sturdy little staking sticks next to every stem and adjusted their watering schedule carefully.",
+      "on_screen_text": "PROTECTING THE GROWTH",
+      "duration_hint": 4.5,
+      "visual": "close-up of hands gently tying soft twine around a tiny green tomato stem and a thin wooden skewer"
+    },
+    {
+      "narration": "Two weeks later, vibrant new leaves unfurled, proving that resilience applies to plants just as much.",
+      "on_screen_text": "NEW LIFE",
+      "duration_hint": 4.5,
+      "visual": "close-up of healthy, bright green leaves glistening with tiny water droplets under direct warm sunlight"
+    },
+    {
+      "narration": "Good things take time, patience, and a willingness to protect what you are trying to build.",
+      "on_screen_text": "GROWING PATIENCE",
+      "duration_hint": 4.5,
+      "visual": "wide shot of a thriving mini garden box filled with herbs and small vegetables on a sunny balcony"
+    },
+    {
+      "narration": "Hit subscribe for daily stories about growing through everyday challenges.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 3.5,
+      "visual": "close-up of a gardening trowel scooping dark rich compost into a clean terracotta pot"
+    }
+  ]
+}

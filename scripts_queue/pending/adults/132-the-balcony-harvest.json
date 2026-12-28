@@ -1,0 +1,65 @@
+{
+  "id": "the-balcony-harvest",
+  "title": "The Balcony Harvest",
+  "description": "A city dweller transforms a tiny concrete balcony into a flourishing garden to reconnect with childhood memories.",
+  "tags": [
+    "gardening",
+    "urban farming",
+    "memory",
+    "mindfulness",
+    "growth"
+  ],
+  "character_reference": "a woman in her late forties with shoulder-length chestnut hair flecked with gray, wearing a green corduroy shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Living ten floors above the noisy asphalt jungle left Elena hungry for the smell of damp earth.",
+      "on_screen_text": "TENTH FLOOR",
+      "duration_hint": 5.0,
+      "visual": "medium shot of a woman looking out a glass sliding door at a cramped, empty concrete balcony high above a city"
+    },
+    {
+      "narration": "She dragged home wooden crates, bags of compost, and packets of heirloom seeds salvaged from her grandfather.",
+      "on_screen_text": "HEIRLOOM SEEDS",
+      "duration_hint": 5.0,
+      "visual": "close-up of hands tearing open a small paper seed packet over a dark pile of damp potting soil"
+    },
+    {
+      "narration": "Neighbors thought she was eccentric, coaxing tomatoes and herbs to climb up the iron railings.",
+      "on_screen_text": "IRON RAILS",
+      "duration_hint": 5.0,
+      "visual": "close-up of hands gently tying green tomato vines to metal balcony railings using soft twine"
+    },
+    {
+      "narration": "Watering the plants every sunrise became her quiet meditation before the chaos of the workday began.",
+      "on_screen_text": "MORNING WATER",
+      "duration_hint": 5.0,
+      "visual": "close-up of water droplets falling from a green watering can onto young leafy green sprouts in a wooden box"
+    },
+    {
+      "narration": "When the first ripe red cherry tomato finally appeared, it tasted like her grandfather's summer garden.",
+      "on_screen_text": "FIRST FRUIT",
+      "duration_hint": 5.0,
+      "visual": "close-up of fingers picking a small red cherry tomato off a leafy vine bathed in golden morning light"
+    },
+    {
+      "narration": "Her concrete box in the sky had turned into a thriving sanctuary against the gray city walls.",
+      "on_screen_text": "SKY SANCTUARY",
+      "duration_hint": 5.0,
+      "visual": "wide shot of a lush green balcony overflowing with plants against a backdrop of distant urban rooftops at sunrise"
+    },
+    {
+      "narration": "Nurturing even a tiny patch of life can heal the spaces we thought were barren inside us.",
+      "on_screen_text": "HEALING GREEN",
+      "duration_hint": 5.0,
+      "visual": "medium shot of the woman smiling softly while gently touching the leaves of a thriving potted herb plant"
+    },
+    {
+      "narration": "Follow along for more stories about growing peace in unexpected spaces.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "close-up of the smiling woman looking toward the camera with soft natural sunlight on her face"
+    }
+  ]
+}

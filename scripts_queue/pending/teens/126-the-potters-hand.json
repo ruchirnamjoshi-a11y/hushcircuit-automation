@@ -1,0 +1,65 @@
+{
+  "id": "the-potters-hand",
+  "title": "The Potter's Hand",
+  "description": "A ceramics student learns to accept asymmetrical pottery instead of forcing uniform perfection.",
+  "tags": [
+    "pottery",
+    "ceramics",
+    "craft",
+    "patience",
+    "art"
+  ],
+  "character_reference": "a young man with short curly dark hair, wearing a grey t-shirt dusted with white clay powder and a canvas waist apron",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Watch what happens when you try to force wet clay to do something it absolutely refuses to do.",
+      "on_screen_text": "CLAY REBELLION",
+      "duration_hint": 4.5,
+      "visual": "close-up of a lump of grey clay wobbling wildly off-center and collapsing sideways on a spinning pottery wheel"
+    },
+    {
+      "narration": "I spent my entire first ceramics class trying to throw perfectly symmetrical cylinder vases.",
+      "on_screen_text": "PERFECTIONIST URGE",
+      "duration_hint": 4.5,
+      "visual": "medium shot of a pottery student frowning intensely while pressing both wet hands against a lopsided clay pot"
+    },
+    {
+      "narration": "Every time I applied too much pressure on one side, the whole shape warped into a sad pancake.",
+      "on_screen_text": "TOTAL COLLAPSE",
+      "duration_hint": 4.5,
+      "visual": "close-up of wet clay twisting awkwardly between fingers splattered with white slip and water"
+    },
+    {
+      "narration": "My instructor smiled and told me to stop fighting the material and start listening to its weight.",
+      "on_screen_text": "LISTENING TO CLAY",
+      "duration_hint": 4.5,
+      "visual": "close-up of an experienced hand gently guiding a younger student's palms to center the spinning clay mass"
+    },
+    {
+      "narration": "I relaxed my grip, letting the wheel guide my hands into a curved, organic bowl shape instead.",
+      "on_screen_text": "THE CURVE",
+      "duration_hint": 4.5,
+      "visual": "close-up of fingers carving a smooth, flowing contour into the side of a rotating clay bowl"
+    },
+    {
+      "narration": "It came out slightly wavy and asymmetrical, but it had character that mass-produced cups never have.",
+      "on_screen_text": "UNIQUE CHARACTER",
+      "duration_hint": 4.5,
+      "visual": "medium shot of the potter holding up a finished, rustic ceramic bowl with a proud, genuine grin"
+    },
+    {
+      "narration": "Embracing your flaws often leads to results that are far more interesting than perfection ever was.",
+      "on_screen_text": "EMBRACE FLAWS",
+      "duration_hint": 4.5,
+      "visual": "wide shot of a sunlit pottery studio filled with wooden shelves stacked with drying ceramic pots and tools"
+    },
+    {
+      "narration": "Follow along for daily stories about learning new skills from scratch.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.0,
+      "visual": "close-up of a sponge wiping away excess clay slurry from a metallic pottery wheel splash pan"
+    }
+  ]
+}

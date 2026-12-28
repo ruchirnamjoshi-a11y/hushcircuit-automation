@@ -1,0 +1,65 @@
+{
+  "id": "the-late-draft",
+  "title": "The Late Draft",
+  "description": "An overthinking writer learns to hit publish on an imperfect newsletter after weeks of hesitation.",
+  "tags": [
+    "writing",
+    "perfectionism",
+    "newsletter",
+    "publishing",
+    "creator"
+  ],
+  "character_reference": "a young man with short messy dark hair wearing a wrinkled grey cardigan and round tortoiseshell glasses",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Wait for the moment I almost deleted an entire month of writing because I thought it sounded dumb.",
+      "on_screen_text": "THE DRAFT FEAR",
+      "duration_hint": 4.5,
+      "visual": "close-up of blinking cursor flashing endlessly on a blank white word processor screen in a dark room"
+    },
+    {
+      "narration": "I had rewritten the opening paragraph fourteen times, searching for some profound literary masterpiece.",
+      "on_screen_text": "ENDLESS EDITING",
+      "duration_hint": 4.5,
+      "visual": "medium shot of a writer rubbing his tired eyes with both hands while staring at a laptop keyboard"
+    },
+    {
+      "narration": "My self-doubt whispered that nobody would care anyway, so why bother putting myself out there?",
+      "on_screen_text": "THE INNER CRITIC",
+      "duration_hint": 4.5,
+      "visual": "close-up of a steaming ceramic mug sitting on a wooden table next to scattered crumpled notes of paper"
+    },
+    {
+      "narration": "Then I realized waiting for perfection was just a fancy excuse to stay safely inside my comfort zone.",
+      "on_screen_text": "THE EXCUSE",
+      "duration_hint": 4.5,
+      "visual": "close-up of fingers hovering nervously above the enter key on a mechanical keyboard with glowing white backlighting"
+    },
+    {
+      "narration": "I took a deep breath, scrolled to the bottom of the page, and clicked send to all subscribers.",
+      "on_screen_text": "HITTING SEND",
+      "duration_hint": 4.5,
+      "visual": "close-up of a mouse arrow clicking a bright blue publish button on a digital newsletter dashboard"
+    },
+    {
+      "narration": "Within ten minutes, kind replies started rolling in from people who related to the exact struggle.",
+      "on_screen_text": "THE RESPONSE",
+      "duration_hint": 4.5,
+      "visual": "medium shot of the writer reading his screen with a surprised, relieved smile as notification badges light up"
+    },
+    {
+      "narration": "Done is infinitely better than perfect when you are sharing your genuine voice with the world.",
+      "on_screen_text": "DONE IS BETTER",
+      "duration_hint": 4.5,
+      "visual": "wide warm shot of a desk illuminated by a brass reading lamp with an open notebook and fountain pen"
+    },
+    {
+      "narration": "Follow along for daily stories about putting your work out into the world without fear.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 4.0,
+      "visual": "close-up of a bookmark sliding into the pages of a thick paperback book resting on a wooden shelf"
+    }
+  ]
+}

@@ -1,0 +1,65 @@
+{
+  "id": "the-late-route",
+  "title": "The Late Route",
+  "description": "A veteran bus driver takes time to notice the quiet struggles of his regular late-night passengers.",
+  "tags": [
+    "empathy",
+    "night shift",
+    "connection",
+    "urban life",
+    "kindness"
+  ],
+  "character_reference": "a stout middle-aged man with short curly dark hair, wearing a dark wool transit jacket and a knitted scarf",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Driving the midnight bus across the sleeping city meant listening to the quiet sighs of everyone left behind.",
+      "on_screen_text": "MIDNIGHT ROUTE",
+      "duration_hint": 5.0,
+      "visual": "medium shot of a bus driver looking into his rearview mirror inside a dimly lit dashboard cockpit at night"
+    },
+    {
+      "narration": "Most drivers kept their eyes straight ahead, but Marcus made a habit of looking closer at his riders.",
+      "on_screen_text": "A CLOSER LOOK",
+      "duration_hint": 5.0,
+      "visual": "close-up of the driver's eyes reflecting orange streetlights through the large windshield of a moving bus"
+    },
+    {
+      "narration": "There was the tired nurse riding home after a double shift, resting her forehead against the cold glass.",
+      "on_screen_text": "THE TIRED NURSE",
+      "duration_hint": 5.0,
+      "visual": "medium shot of a passenger sleeping with her head leaning against the window of a dark transit bus"
+    },
+    {
+      "narration": "Instead of just driving past, Marcus started offering a hot thermos cup of tea at the final terminus.",
+      "on_screen_text": "HOT TEA",
+      "duration_hint": 5.0,
+      "visual": "close-up of pouring steaming amber tea from a metal thermos into a small paper cup inside a dark bus"
+    },
+    {
+      "narration": "Those three minutes of shared warmth beneath a flickering streetlamp began to transform strangers into a community.",
+      "on_screen_text": "SHARED WARMTH",
+      "duration_hint": 5.0,
+      "visual": "medium shot of two people talking quietly next to the open doors of a bus under a glowing amber streetlight"
+    },
+    {
+      "narration": "He realized that the heaviest burdens in life often became lighter simply when someone noticed them.",
+      "on_screen_text": "LIGHTER LOADS",
+      "duration_hint": 5.0,
+      "visual": "close-up of the driver nodding understandingly with a gentle, compassionate expression on his face"
+    },
+    {
+      "narration": "Every route has its weary travelers, and every journey is better when we look out for one another.",
+      "on_screen_text": "EVERY JOURNEY",
+      "duration_hint": 5.0,
+      "visual": "wide shot of a single bus driving down a wet, glistening city street reflecting neon lights at night"
+    },
+    {
+      "narration": "Follow along for more heartwarming reminders of everyday human kindness.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "close-up of the bus driver smiling gently into the camera lens with a soft interior glow"
+    }
+  ]
+}

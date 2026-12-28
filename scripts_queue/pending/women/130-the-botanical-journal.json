@@ -1,0 +1,71 @@
+{
+  "id": "the-botanical-journal",
+  "title": "The Botanical Journal",
+  "description": "An overlooked archival assistant proves her botanical illustrations are scientifically accurate after a visiting professor dismisses her research.",
+  "tags": [
+    "science",
+    "botany",
+    "illustration",
+    "validation",
+    "determination"
+  ],
+  "character_reference": "a young woman with straight black hair cut into a sharp bob, wearing a sage green cotton button-down shirt and a brass pendant necklace",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "He assumed her role in the university herbarium was simply pressing leaves and dusting glass display cases.",
+      "on_screen_text": "THE ASSUMPTION",
+      "duration_hint": 11.0,
+      "visual": "close-up of gloved hands carefully turning the brittle, yellowed paper page of an old leather-bound specimen book"
+    },
+    {
+      "narration": "For months, Professor Vance ignored her field notes on the rare alpine fern specimens she had personally cataloged in the high ranges.",
+      "on_screen_text": "THE DISMISSAL",
+      "duration_hint": 13.0,
+      "visual": "medium shot of a person leaning over a wooden lab counter, examining dried plant leaves under the warm light of a brass desk lamp"
+    },
+    {
+      "narration": "At the annual faculty symposium, he stood before the auditorium and claimed the newly discovered spore pattern was entirely unprecedented in that region.",
+      "on_screen_text": "THE LECTURE",
+      "duration_hint": 15.0,
+      "visual": "wide shot of a dimly lit lecture hall with a bright projector screen displaying blurry botanical diagrams"
+    },
+    {
+      "narration": "She sat in the third row, quietly opening her personal leather journal to a detailed watercolor plate dated two years prior.",
+      "on_screen_text": "THE PROOF",
+      "duration_hint": 13.0,
+      "visual": "close-up of watercolor paints and fine-tipped paintbrushes resting on a wooden tabletop next to a botanical sketch"
+    },
+    {
+      "narration": "When the floor opened for questions, she raised her hand and asked if he had cross-referenced his sample with page forty-two of the archive's uncredited field logs.",
+      "on_screen_text": "THE QUESTION",
+      "duration_hint": 16.0,
+      "visual": "medium close-up of a person speaking calmly with a composed expression in a quiet room"
+    },
+    {
+      "narration": "The professor faltered, flipping through his printed notes while murmuring that assistant observations rarely constituted primary research.",
+      "on_screen_text": "THE BACKTRACK",
+      "duration_hint": 13.0,
+      "visual": "close-up of restless fingers flipping rapidly through loose pages of typed academic notes"
+    },
+    {
+      "narration": "She walked to the projector desk, laid her exact color plates beside his slides, and pointed out the micro-spore structures he had overlooked.",
+      "on_screen_text": "THE CORRECTION",
+      "duration_hint": 15.0,
+      "visual": "close-up of a hand pointing a wooden pencil tip at fine pencil sketches of plant cell structures on white paper"
+    },
+    {
+      "narration": "The department chair leaned forward in his seat, immediately requesting her full portfolio for publication.",
+      "on_screen_text": "ACCLAIM",
+      "duration_hint": 11.0,
+      "visual": "close-up of a fountain pen signing a clean white piece of cardstock on a polished wooden desktop"
+    },
+    {
+      "narration": "Never let someone else take credit for the work you poured your soul into. Follow along for more stories.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 14.0,
+      "visual": "close-up of pressed green fern leaves preserved between two clean glass panes resting on a windowsill"
+    }
+  ]
+}

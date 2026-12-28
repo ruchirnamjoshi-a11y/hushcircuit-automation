@@ -1,0 +1,65 @@
+{
+  "id": "the-orphan-pottery",
+  "title": "The Orphan Pottery",
+  "description": "A retired art teacher finds unexpected purpose by teaching pottery to recovering stroke patients at a community center.",
+  "tags": [
+    "healing",
+    "art therapy",
+    "second act",
+    "community",
+    "resilience"
+  ],
+  "character_reference": "a tall retired man with a neatly trimmed gray beard and warm brown eyes, wearing a clay-stained denim shirt",
+  "episode_number": 0,
+  "source_script_id": "",
+  "scenes": [
+    {
+      "narration": "Retirement felt less like freedom and more like a quiet hallway with no doors left to open.",
+      "on_screen_text": "QUIET HALLWAY",
+      "duration_hint": 5.0,
+      "visual": "medium shot of a man staring thoughtfully out a tall window into a quiet courtyard while holding a mug"
+    },
+    {
+      "narration": "Until a local clinic asked if he might share his pottery wheel with people learning to use their hands again.",
+      "on_screen_text": "A NEW CALL",
+      "duration_hint": 5.0,
+      "visual": "close-up of hands opening a heavy cardboard box filled with pottery tools on a wooden workshop table"
+    },
+    {
+      "narration": "In the studio, clumsy fingers wrestled with wet clay, often collapsing into shapeless heaps of mud.",
+      "on_screen_text": "CLUMSY MUD",
+      "duration_hint": 5.0,
+      "visual": "close-up of trembling hands trying to center a lump of wet gray clay on a spinning pottery wheel"
+    },
+    {
+      "narration": "He never rushed them, knowing that frustration was simply part of the stubborn process of healing.",
+      "on_screen_text": "PATIENT GUIDANCE",
+      "duration_hint": 5.0,
+      "visual": "medium shot of the man placing his warm hands gently over another person's hands on the spinning clay"
+    },
+    {
+      "narration": "Slowly, wobbly bowls and lopsided mugs began to emerge from the spinning gray earth under warm studio lights.",
+      "on_screen_text": "RISING SHAPES",
+      "duration_hint": 5.0,
+      "visual": "close-up of a damp clay pot slowly rising upward as the potter's wheel spins steadily in a warm studio"
+    },
+    {
+      "narration": "They laughed at their imperfections, realizing that crooked pottery held just as much water as perfection.",
+      "on_screen_text": "BEAUTIFUL FLAWS",
+      "duration_hint": 5.0,
+      "visual": "medium shot of several people smiling warmly around a wooden table inspecting various uneven clay vessels"
+    },
+    {
+      "narration": "Teaching others how to shape the clay ultimately helped him mold a brand new purpose for his own life.",
+      "on_screen_text": "NEW PURPOSE",
+      "duration_hint": 5.0,
+      "visual": "close-up of the man's hands covered in fine white clay dust as he gently wipes them on his apron"
+    },
+    {
+      "narration": "Follow along for more inspiring stories about finding meaning in unexpected places.",
+      "on_screen_text": "SUBSCRIBE",
+      "duration_hint": 5.0,
+      "visual": "close-up of the man smiling warmly with kind eyes while looking directly at the camera"
+    }
+  ]
+}
