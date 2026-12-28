@@ -1,0 +1,107 @@
+{
+  "id": "2026-12-28-why-cut-your-sandwich-diagonally",
+  "title": "Why Cut Your Sandwich Diagonally?",
+  "description": "Discover the secret geometry behind your favorite lunch. New math doodles every day.",
+  "shots": [
+    {
+      "narration": "Look at your lunch.",
+      "kind": "host",
+      "visual": "holding a turkey sandwich with a blank stare"
+    },
+    {
+      "narration": "A square of white bread and cheddar.",
+      "kind": "scene",
+      "visual": "a wooden kitchen table holding a square sandwich on a blue plate"
+    },
+    {
+      "narration": "You slice it straight across.",
+      "kind": "scene",
+      "visual": "a metal knife cutting a sandwich down the middle into two rectangles"
+    },
+    {
+      "narration": "Why do sandwich shops never do that?",
+      "kind": "host",
+      "visual": "shrugging with a confused face and tilting his head"
+    },
+    {
+      "narration": "They always cut it corner to corner.",
+      "kind": "scene",
+      "visual": "a person in a red apron slicing a sandwich diagonally on a wooden counter"
+    },
+    {
+      "narration": "It is not just for looks.",
+      "kind": "host",
+      "visual": "wagging a finger with a knowing smile"
+    },
+    {
+      "narration": "That slice makes two right triangles.",
+      "kind": "scene",
+      "visual": "two triangular sandwich halves resting next to each other on parchment paper"
+    },
+    {
+      "narration": "The long edge has a special name.",
+      "kind": "host",
+      "visual": "tapping his chin while looking up thoughtfully"
+    },
+    {
+      "narration": "The hypotenuse.",
+      "kind": "card",
+      "text": "HYPOTENUSE"
+    },
+    {
+      "narration": "That slanted edge is forty one percent longer.",
+      "kind": "card",
+      "text": "+41%\nLONGER"
+    },
+    {
+      "narration": "Meaning you get a wider first bite.",
+      "kind": "scene",
+      "visual": "a cartoon mouth taking a huge bite out of a pointy triangle corner"
+    },
+    {
+      "narration": "That changes everything about eating.",
+      "kind": "host",
+      "visual": "spreading his hands wide with excitement"
+    },
+    {
+      "narration": "But here is the weird part.",
+      "kind": "scene",
+      "visual": "a glowing question mark floating above a kitchen counter"
+    },
+    {
+      "narration": "That extra length reduces structural collapse.",
+      "kind": "scene",
+      "visual": "a sandwich staying completely intact while being held by one corner"
+    },
+    {
+      "narration": "The fillings are mathematically forced to stay inside.",
+      "kind": "scene",
+      "visual": "mayonnaise and lettuce trapped neatly between two triangles of bread"
+    },
+    {
+      "narration": "Instead of squeezing out the back.",
+      "kind": "scene",
+      "visual": "mustard oozing out the back of a rectangular sandwich cut straight across"
+    },
+    {
+      "narration": "So every time you order lunch,",
+      "kind": "host",
+      "visual": "nodding at the camera with glasses sliding down his nose"
+    },
+    {
+      "narration": "you are trusting geometry with your turkey.",
+      "kind": "scene",
+      "visual": "a sandwich resting on top of a giant glowing math textbook"
+    }
+  ],
+  "tags": [
+    "math",
+    "sandwich",
+    "geometry",
+    "fun math",
+    "food math",
+    "triangles",
+    "physics",
+    "animation"
+  ]
+}
